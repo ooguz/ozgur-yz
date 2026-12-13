@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: "Oğuz"
     given-names: "Özcan"
+    orcid: "https://orcid.org/0009-0009-6500-5738"
     affiliation: "Independent Researcher"
     email: "ozcan@oyd.org.tr"
 repository-code: "https://github.com/ooguz/ozgur-yz"

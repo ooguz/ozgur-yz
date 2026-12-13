@@ -79,6 +79,6 @@ The repository follows the [REUSE](https://reuse.software) specification (`REUSE
 
 Citation metadata is in [CITATION.cff](CITATION.cff). <!-- arXiv/Zenodo once the paper is out -->
 
-Özcan Oğuz, *Özgür Yapay Zeka*, 2026. https://github.com/ooguz/ozgur-yz
+Özcan Oğuz ([ORCID 0009-0009-6500-5738](https://orcid.org/0009-0009-6500-5738)), *Özgür Yapay Zeka*, 2026. https://github.com/ooguz/ozgur-yz
 
 Contact: ozcan@oyd.org.tr

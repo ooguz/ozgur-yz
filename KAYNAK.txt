@@ -5,7 +5,7 @@ Biçim: açık yol ← özel yol, sha256
 .github/ISSUE_TEMPLATE/hak_sahibi.yml ← yayin_taslak/.github/ISSUE_TEMPLATE/hak_sahibi.yml, a1e12c7b7355829c4b35ec00df26a58363b60c02d3b75a4d7b495eb24c22722b
 .gitignore ← .gitignore, 6d06651304d4e4783b304ec24aaa0a75e90a885fd343bfcffec88d9f69b8d8e8
 .gitleaksignore ← yayin_taslak/.gitleaksignore, c3b44b6990d1973144b5a8bc92a456539cb46de7e649cb979ec14caa88084813 (KAYNAK.txt satır numaraları güncellendi)
-CITATION.cff ← yayin_taslak/CITATION.cff, 638bc5646ce283ea4377bca0be8bebaeea72062541abf48270016678ff5ef87e
+CITATION.cff ← yayin_taslak/CITATION.cff, 061e61f92501e5c3d5455082c0751e9cee04a3213aeffad35c9ea2fc5fd4c593
 LICENSE ← LICENSE, 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
 LICENSE-AGIRLIKLAR ← LICENSE-AGIRLIKLAR, 28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5
 LICENSES/Apache-2.0.txt ← (üretildi), 074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff
@@ -15,8 +15,8 @@ LICENSES/CC-BY-SA-4.0.txt ← (üretildi), 28a9529c7d0bb4dc51f4bf5c116a3d16ef247
 LICENSES/GPL-3.0-or-later.txt ← (üretildi), 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
 LICENSES/MIT.txt ← (üretildi), b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5
 MODEL_KARTI.md ← yayin_taslak/MODEL_KARTI.md, 51f5b9391c1f4a3ebc9e5aa0cbb4ff9cf2377a4143537969b22a6eda85fa612c
-README.en.md ← yayin_taslak/README.en.md, a8813dd39866a633e86a8fcfb039fecbbb382cc917220ae1c7704a03d66f285e
-README.md ← yayin_taslak/README.md, de57c71cc0ee90226b1e8b1d478dc2b5bfe4ec7129b5a76008dd182ca0f0ab9a
+README.en.md ← yayin_taslak/README.en.md, 25ed8fba1d66428bc6880d70dc142bf986fc1dca779a6544dcbaca0cf6c8395b
+README.md ← yayin_taslak/README.md, 71cb0021ffea66cbb4344f39ddf53daeae9708cfc50fb1f7132db8825cd49be8
 REUSE.toml ← (üretildi), 1431767bb235fec067bdb55cc9337f18bbc7104d243e24cd6b776444e56b3ce0
 TANIM.en.md ← yayin_taslak/TANIM.en.md, 8ba68cbe1bed6401062c049a4aec4e3fa9cb85d6b6833b4709f708c27f201d49
 TANIM.md ← yayin_taslak/TANIM.md, d2300fd5c5b94882d6408f8b59cab08cf1f0b4506d67597392154b0fd0c464ca
@@ -290,12 +290,12 @@ kod_sft/veri/veri_tldr.py ← kod_sft/veri/veri_tldr.py, b479afe1cb724d742398be1
 requirements-macos-arm64.lock ← requirements-macos-arm64.lock, 6cd89c58245e5b808b61ba51cd43c67657a936eb0ab7c28cd7662d8242b450f7
 requirements.lock ← requirements.lock, 65023e3313f4f8532c97427e48076cea99ffb2b26a3f1b289f302f57a554ef06
 requirements.txt ← requirements.txt, 781aa63001ed990231504a7e65f0eab2b451de453390d3359739874447764bfa
-site/dogrula.html ← yayin_taslak/site/dogrula.html, 5e56cae0fac9b08be9913024f05d22900159a9c34b42150e4f0d36dc5ad81fed
-site/en/dogrula.html ← yayin_taslak/site/en/dogrula.html, 261dbf4ea4e617da02e4dc184ae9a6484b32ddd620a30ae1c9398507459a6efa
-site/en/index.html ← yayin_taslak/site/en/index.html, e69b35bf75221468ad36ca8cc862758d2fd15a9b7f875d58664b887cffd48589
-site/en/modeller.html ← yayin_taslak/site/en/modeller.html, fef95eccaee10973c4661d030d29678cf7ba8155c045a34b1089049ae66cfe57
-site/en/tanim.html ← yayin_taslak/site/en/tanim.html, 684a27addcdeb5f6e64b5f615eea521c548b68a9647919d408df28ca690a60c8
-site/en/veri.html ← yayin_taslak/site/en/veri.html, ad846808ce427237b86392370889c8a0b92de8316548a9aaaa8349f70ada47f6
+site/dogrula.html ← yayin_taslak/site/dogrula.html, 8afbbdfd55b77d6e110492b28823ebbf59182b0a12847400ee24fe92d569d124
+site/en/dogrula.html ← yayin_taslak/site/en/dogrula.html, 60297fc24445f733934f1dad84f8174ceb0ec5fa1d06382b21bee460425644c0
+site/en/index.html ← yayin_taslak/site/en/index.html, a67a5c43f3a479f30d4dbe778807ebb784e843854e6301c5e8a68ec81da1a157
+site/en/modeller.html ← yayin_taslak/site/en/modeller.html, ac4330609df46c883e7f9fddba0f36c9f3791b0421c469a7df3b577d1cce0116
+site/en/tanim.html ← yayin_taslak/site/en/tanim.html, 2832e080131e7e90429c032671b21e6223e2f76b47da838f4925a8952a9f272a
+site/en/veri.html ← yayin_taslak/site/en/veri.html, 1b1363a8a4f8fdb57aed7e1b8ef4df9aad9fda0393a63bd9c382750a9a8e883d
 site/hak-sahipleri/index.html ← yayin_taslak/site/hak-sahipleri/index.html, 7c8564c9e1a8feea100bb6735f0fc9273fa347b997f10c169cb06c35335042c7
 site/hak-sahipleri/vendor/KAYNAK.txt ← yayin_taslak/site/hak-sahipleri/vendor/KAYNAK.txt, a50ca579925f9fea820cd06c2ca800a29c61e020af9d5f9decf5b612cd3d62e4
 site/hak-sahipleri/vendor/LICENSE-sql.js-httpvfs ← yayin_taslak/site/hak-sahipleri/vendor/LICENSE-sql.js-httpvfs, cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
@@ -303,11 +303,11 @@ site/hak-sahipleri/vendor/SHA256SUMS ← yayin_taslak/site/hak-sahipleri/vendor/
 site/hak-sahipleri/vendor/index.js ← yayin_taslak/site/hak-sahipleri/vendor/index.js, 02747547b5354312e6db8446c3258f672ec7916817b97292ef4deb6cd0c221e9
 site/hak-sahipleri/vendor/sql-wasm.wasm ← yayin_taslak/site/hak-sahipleri/vendor/sql-wasm.wasm, f71cee54ad1d4cccb781aad1fa79aa245a47fd3bd5172bb9f0d0897d47c7df15
 site/hak-sahipleri/vendor/sqlite.worker.js ← yayin_taslak/site/hak-sahipleri/vendor/sqlite.worker.js, e48eea05c22fb0a9eee181c249488ac498899d58ccde20c17d223218416ef49d
-site/index.html ← yayin_taslak/site/index.html, 44dd3c73627f82d67f85b28ec0d199de690250c25511244b47382788a50310f1
-site/modeller.html ← yayin_taslak/site/modeller.html, 786cbd1d3dfced6b9fba6116778fac3cca2fee2660b6b79a985b7950e324d265
+site/index.html ← yayin_taslak/site/index.html, d4bfc12402671578b604e15e01944a20aa39c344f697b08232b5503d8ade71eb
+site/modeller.html ← yayin_taslak/site/modeller.html, e420b6ccf517a40dce98db3d903b86c333e99b78384ae2289a4dd76de10abf09
 site/stil.css ← yayin_taslak/site/stil.css, 44551bbe1d4a171da1f7225cbb0f0350c4d1aa1dceacef0aa9fbdef8ec89eda1
-site/tanim.html ← yayin_taslak/site/tanim.html, 2f10dcc4ab419b47c618e25019cbc64d11c3c85b8fa3adc63f5cb558a476ff32
-site/veri.html ← yayin_taslak/site/veri.html, 5b87b69b7ee1d1737b967d71e6995139a511612af0a8bd92f77d223b6a8c6183
+site/tanim.html ← yayin_taslak/site/tanim.html, 475407e7d12892e84500535ac6c7e005b92b5c8a092d9b7b9a04b3222319f12c
+site/veri.html ← yayin_taslak/site/veri.html, c1a99984096770fe68ec3955eb2a9a13f1b435bf62cc2b9eff3f54196d49dc8c
 sohbet.py ← sohbet.py, ff97ae36b4e7d0c6c42df0261ca8299896a55d257b57b8002af22cc961813c1a
 sonuclar/coklu_tohum.json ← sonuclar/coklu_tohum.json, 523179ef76c76962717d957d8cca2f6f0752c7a02c3076e7d5620d22191dc586
 sonuclar/colab_a100_v2/DEFTER_BENIOKU.md ← sonuclar/colab_a100_v2/DEFTER_BENIOKU.md (depo adı ooguz/ozgur-yapay-zeka → ooguz/ozgur-yz), 14ff148430e19a4895ee652c4c84bd67f5a97c31f8f2e5114013a686b8dd76bd

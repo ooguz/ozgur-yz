@@ -77,6 +77,6 @@ Belgelerin çoğu Türkçedir; dosya adları da Türkçedir (`egit` = eğit, `ve
 
 Atıf bilgisi [CITATION.cff](CITATION.cff) dosyasında. <!-- makale yayımlanınca arXiv/Zenodo -->
 
-Özcan Oğuz, *Özgür Yapay Zeka*, 2026. https://github.com/ooguz/ozgur-yz
+Özcan Oğuz ([ORCID 0009-0009-6500-5738](https://orcid.org/0009-0009-6500-5738)), *Özgür Yapay Zeka*, 2026. https://github.com/ooguz/ozgur-yz
 
 İletişim: ozcan@oyd.org.tr

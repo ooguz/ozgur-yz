@@ -1,0 +1,8 @@
+# gitleaks yanlış pozitifleri (generic-api-key, "kapi" içindeki "api" + sha256 karması)
+sunum_modeli/planlayici/defter_yap_v2.py:generic-api-key:70
+68eb6b03d8eb9fe47473411d49f4f4591dca636e:sunum_modeli/planlayici/defter_yap_v2.py:generic-api-key:70
+# tldr-pages örnek yer tutucusu "tskey-api-abc123" (pages/common/wishlist.md, CC BY 4.0), gerçek anahtar değil
+kod_sft/cikti/tldr.jsonl:generic-api-key:23381
+a9b5a91e7d5b29aa19e8f6ba7da641a20f912092:kod_sft/cikti/tldr.jsonl:generic-api-key:23381
+KAYNAK.txt:generic-api-key:423
+KAYNAK.txt:generic-api-key:424

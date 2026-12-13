@@ -1,0 +1,7 @@
+# sha256  dosya  satır  son_adım
+cbe85325a8b7042eedfbc8660cee272d57da3879013ff642bab7e3706a2d2d13  kosu_v3_218m_qkn_1234b_log_kesinti_49955.jsonl  49956  49955
+938797d6d1b0206b98f90bd61bc49386a51beb61c022fb602b64b9bcc8de15b7  kosu_v3_218m_qkn_1234b_log_kesinti_59503.jsonl  59504  59503
+e4e311cd2a0499fb8bf72dc395d9c442a0c24eda8c9b2b215da28164904abb26  kosu_v3_218m_qkn_1234b/log.jsonl  76294  76293
+e4e311cd2a0499fb8bf72dc395d9c442a0c24eda8c9b2b215da28164904abb26  kosu_v3_218m_qkn_1234/log.jsonl  76294  76293
+# kesinti_49955: 49956 satır, 1234 log.jsonl'in ilk 49956 satırıyla bayt bayt AYNI
+# kesinti_59503: 59504 satır, 1234 log.jsonl'in ilk 59504 satırıyla bayt bayt AYNI

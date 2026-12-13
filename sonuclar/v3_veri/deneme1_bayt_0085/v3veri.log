@@ -1,0 +1,16 @@
+2026-11-09 03:14:30 başlıyor: v3veri
+2026-11-09 03:14:30 dogrula başlıyor (boş 162 GB)
+2026-11-09 03:18:43 dogrula bitti
+2026-11-09 03:18:43 debian başlıyor (boş 162 GB)
+2026-11-09 03:49:32 debian bitti
+2026-11-09 03:49:32 hazirla başlıyor (boş 156 GB)
+2026-11-09 04:05:02 hazirla bitti
+2026-11-09 04:05:02 bpe başlıyor (boş 155 GB)
+2026-11-09 04:07:42 BPE 1: d0827b2654ef0d898164758447d287d90df338b169fa1542ef5b3888f3df9595
+2026-11-09 04:07:42 BPE 2: d0827b2654ef0d898164758447d287d90df338b169fa1542ef5b3888f3df9595
+2026-11-09 04:07:42 MERGES_AYNI
+2026-11-09 04:07:42 kodla başlıyor (boş 155 GB)
+2026-11-09 08:11:01 kodlama bitti
+2026-11-09 08:13:38 bitir bitti
+HAT_BITTI
+2026-11-09 08:13:38 bitti: v3veri, çıkış kodu 0

@@ -1,0 +1,100 @@
+version = 1
+
+# Sonraki kayıt öncekini ezer (REUSE.toml kuralı).
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Özcan Oğuz <ozcan@oyd.org.tr>"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+# Veri, ölçüm ve kanıt dosyaları
+[[annotations]]
+path = [
+  "sonuclar/**",
+  "egitim/**/sonuc*/**",
+  "**/*manifest*.json",
+  "**/*rapor*.json",
+  "**/*.jsonl",
+  "**/*.jsonl.xz",
+  "bpe16k_*/**",
+  "sunum_modeli/test_atif.tsv",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Özcan Oğuz <ozcan@oyd.org.tr>"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+# UD Turkish-BOUN r2.18 (yanındaki UD_Turkish-BOUN_LICENSE.txt: CC BY-SA 4.0)
+[[annotations]]
+path = ["degerlendirme/kaynak/UD_Turkish-BOUN.txt", "degerlendirme/kaynak/UD_Turkish-BOUN_LICENSE.txt",
+        "degerlendirme/kaynak/UD_Turkish-BOUN_KATKICILAR.txt"]
+precedence = "override"
+SPDX-FileCopyrightText = "Marşan, Büşra; Akkurt, Furkan; Türk, Utku; Atmaca, Furkan; Özateş, Şaziye Betül; Berk, Gözde; Bedir, Seyyit Talha; Köksal, Abdullatif; Öztürk Başaran, Balkız; Güngör, Tunga; Özgür, Arzucan"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+# Belebele (README kartı: license cc-by-sa-4.0; telif yerine citation author alanı)
+[[annotations]]
+path = "degerlendirme/kaynak/belebele/**"
+precedence = "override"
+SPDX-FileCopyrightText = "Bandarkar, Lucas and Liang, Davis and Muller, Benjamin and Artetxe, Mikel and Shukla, Satya Narayan and Husa, Donald and Goyal, Naman and Krishnan, Abhinandan and Zettlemoyer, Luke and Khabsa, Madian"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+# Özgür YZ tanımı (taslak) ve ondan üretilen site sayfası: CC BY-SA 4.0 (TANIM.md başlığındaki SPDX ile aynı)
+[[annotations]]
+path = ["TANIM.md", "TANIM.en.md", "site/tanim.html", "site/en/tanim.html"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Özcan Oğuz"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+# Hak sahipleri arama sayfası: sql.js-httpvfs 0.8.12 dağıtım dosyaları (npm, Apache-2.0; LICENSE-sql.js-httpvfs ve KAYNAK.txt yanında)
+[[annotations]]
+path = "site/hak-sahipleri/vendor/**"
+precedence = "override"
+SPDX-FileCopyrightText = "phiresky ve sql.js-httpvfs katkıcıları"
+SPDX-License-Identifier = "Apache-2.0"
+
+# Sunum modeli test ana hatları: kayıtların "lisans" alanlarının birleşimi
+[[annotations]]
+path = "sunum_modeli/test_v1.jsonl"
+precedence = "override"
+SPDX-FileCopyrightText = "her kaydın hak sahipleri: sunum_modeli/test_atif.tsv'ye bakınız"
+SPDX-License-Identifier = "BSD-3-Clause AND CC-BY-4.0 AND CC-BY-SA-4.0 AND MIT"
+
+# Sunum modeli test ana hatları: kayıtların "lisans" alanlarının birleşimi
+[[annotations]]
+path = "sunum_modeli/test_v2.jsonl"
+precedence = "override"
+SPDX-FileCopyrightText = "her kaydın hak sahipleri: sunum_modeli/test_atif.tsv'ye bakınız"
+SPDX-License-Identifier = "BSD-3-Clause AND CC-BY-4.0 AND CC-BY-SA-4.0 AND MIT"
+
+# Sunum modeli test ana hatları: kayıtların "lisans" alanlarının birleşimi
+[[annotations]]
+path = "sunum_modeli/test_v3.jsonl"
+precedence = "override"
+SPDX-FileCopyrightText = "her kaydın hak sahipleri: sunum_modeli/test_atif.tsv'ye bakınız"
+SPDX-License-Identifier = "BSD-3-Clause AND CC-BY-4.0 AND CC-BY-SA-4.0 AND MIT"
+
+# Sunum modeli test ana hatları: kayıtların "lisans" alanlarının birleşimi
+[[annotations]]
+path = "sunum_modeli/test_v4.jsonl"
+precedence = "override"
+SPDX-FileCopyrightText = "her kaydın hak sahipleri: sunum_modeli/test_atif.tsv'ye bakınız"
+SPDX-License-Identifier = "BSD-3-Clause AND CC-BY-4.0 AND CC-BY-SA-4.0 AND MIT"
+
+# Bu dosyalar metin içinde SPDX örneği geçirir (başlık değil); override ile içerik taranmaz
+[[annotations]]
+path = [
+  "egitim/sft/colab_pilot.ipynb",
+  "sonuclar/colab_a100_v2/defter_uret.py",
+  "sonuclar/sft_pilot/uretim/README.md",
+  "spark/README.md",
+  "sunum_modeli/planlayici/planlayici_colab.ipynb",
+  "sunum_modeli/planlayici/planlayici_colab_v2.ipynb",
+  "sunum_modeli/sunum_sft_colab.ipynb",
+  "sunum_modeli/sunum_sft_colab_v2.ipynb",
+  "sunum_modeli/sunum_sft_colab_v3.ipynb",
+  "sunum_modeli/sunum_sft_colab_v4.ipynb",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Özcan Oğuz <ozcan@oyd.org.tr>"
+SPDX-License-Identifier = "GPL-3.0-or-later"

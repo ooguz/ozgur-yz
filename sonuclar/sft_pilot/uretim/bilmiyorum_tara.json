@@ -1,0 +1,17 @@
+{
+ "dokum": "trwiki-20251229-cirrussearch-content.json.gz",
+ "dokum_sha256": "1a109a5c7c0a6d94107c3e39795c2d57e7857ec2237dd3ee0fc29c16f32b9dae",
+ "madde": 657578,
+ "kesik": false,
+ "vikiveri": {
+  "varliklar.jsonl.gz": "7ebf07abb8ea2d5da2373c032cdd8d76bd5e4c26bd09f9f46376482ab1b66f9a",
+  "etiketler.jsonl.gz": "42b3bcbca5c673d38a95017cdfe2f09a78df366f0da347cd5eb1bbfef92258d5"
+ },
+ "aday": {
+  "soyad": 240,
+  "yer": 150,
+  "kavram": 120,
+  "eser": 108
+ },
+ "bulunan": {}
+}

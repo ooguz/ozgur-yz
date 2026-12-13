@@ -1,0 +1,53 @@
+{
+  "agirlik_sha256": "df0ebf468f4b65be6d05cfa0936220e109df3c21f672202929825f7b338094cf",
+  "son_adim": 76294,
+  "son_kayip": 2.12876595556736,
+  "son_dogrulama_kaybi": 2.3672148287296295,
+  "parametre": 220420096,
+  "bf16": true,
+  "sdpa": "flash",
+  "adim_basina_token": 131072,
+  "config": {
+    "seed": 1234,
+    "threads": 4,
+    "model": {
+      "vocab_size": 16384,
+      "ctx": 2048,
+      "n_layer": 16,
+      "n_head": 16,
+      "d_model": 1024,
+      "dropout": 0.0,
+      "qk_norm": true
+    },
+    "train": {
+      "batch_size": 8,
+      "grad_accum": 8,
+      "steps": 76294,
+      "lr": 0.0002,
+      "min_lr": 2e-05,
+      "warmup": 2000,
+      "weight_decay": 0.1,
+      "grad_clip": 1.0,
+      "eval_every": 5000,
+      "eval_batches": 20,
+      "ckpt_every": 1000
+    }
+  },
+  "kod_sha256": "ec96fe173e92e79f7b233ade55da3189851381ca18b3900aee42679b9ba129ba",
+  "veri_manifest_sha256": "55f97edb0d2b746bd4e4fd8a670e60df31de15c9e316af2fa843b9f01e35152f",
+  "ortam": {
+    "python": "3.12.3",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.5.3",
+    "makine": "aarch64",
+    "islemci": "aarch64",
+    "os": "Linux-7.0.0-1024-nvidia-aarch64-with-glibc2.39",
+    "cuda": "13.0",
+    "cudnn": 92400,
+    "gpu": "NVIDIA GB10",
+    "yetenek": [
+      12,
+      1
+    ]
+  }
+}

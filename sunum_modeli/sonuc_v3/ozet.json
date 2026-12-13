@@ -1,0 +1,157 @@
+{
+  "rapor": {
+    "agirlik_sha256": "fcf7383cc61df06abd909d113b756b7ab1f427cb241ada02b118225f67facf48",
+    "baslangic_agirlik_sha256": "fc5b02ab0bc778787f4606148d4bfcf55f545cbd2a1ae1160243415ab16613d6",
+    "son_adim": 2484,
+    "son_kayip": 0.00011530704937555414,
+    "son_dogrulama_kaybi": 0.0013235504918781022,
+    "kod_sha256": {
+      "egit_sft_kod.py": "171d3be7e289af1b7a9dce51d19691e1ee0ddd57cfb6f0b120a051f10761d842",
+      "kod_model.py": "1f55ab4971858be2a2f7526c93f110f6c0bac25155b37f7c1e2831afd6a085d4"
+    },
+    "veri_manifest_sha256": "8c025f92f3339c7705b6dded1eff374dc908215edbd3a65b7ebafce66cf3df65"
+  },
+  "agirlik_dosyasi_sha256": "6deeff6c17169fc1ec14cd38f3d7f49ba47296b566ef34fb8f31b53c4b27e19c",
+  "testler": {
+    "t20_a": "540f27fab36594a8ebc41599c571c598f48abf9bdb7649719aa949aadcfe2d45",
+    "t20_b": "540f27fab36594a8ebc41599c571c598f48abf9bdb7649719aa949aadcfe2d45",
+    "agirlik_ayni": true,
+    "log_ayni": true,
+    "baslangic": "fc5b02ab0bc778787f4606148d4bfcf55f545cbd2a1ae1160243415ab16613d6"
+  },
+  "olcum": {
+    "sunum": {
+      "n": 381,
+      "derlenme": 0.968503937007874,
+      "frame_ayni": 1.0,
+      "madde_korunma": 0.9946929492039424,
+      "birebir": 0.9212598425196851,
+      "on_bilgi_ayni": 0.989501312335958,
+      "enumerate_ayni": 1.0
+    },
+    "temel20": {
+      "n": 20,
+      "derlenme": 0.05,
+      "frame_ayni": 0.0,
+      "madde_korunma": 0.0,
+      "birebir": 0.0,
+      "on_bilgi_ayni": 0.6,
+      "enumerate_ayni": 0.85
+    },
+    "sunum_debian_baslikli": {
+      "n": 58,
+      "derlenme": 0.9482758620689655,
+      "frame_ayni": 1.0,
+      "madde_korunma": 0.9867424242424242,
+      "birebir": 0.8620689655172413,
+      "on_bilgi_ayni": 1.0,
+      "enumerate_ayni": 1.0
+    },
+    "sunum_debian_basliksiz": {
+      "n": 42,
+      "derlenme": 0.9523809523809523,
+      "frame_ayni": 1.0,
+      "madde_korunma": 0.9858657243816255,
+      "birebir": 0.9285714285714286,
+      "on_bilgi_ayni": 1.0,
+      "enumerate_ayni": 1.0
+    },
+    "sunum_elle_ornek": {
+      "n": 1,
+      "derlenme": 0.0,
+      "frame_ayni": 1.0,
+      "madde_korunma": 1.0,
+      "birebir": 0.0,
+      "on_bilgi_ayni": 1.0,
+      "enumerate_ayni": 1.0
+    },
+    "sunum_v2_basliksiz": {
+      "n": 20,
+      "derlenme": 1.0,
+      "frame_ayni": 1.0,
+      "madde_korunma": 1.0,
+      "birebir": 1.0,
+      "on_bilgi_ayni": 1.0,
+      "enumerate_ayni": 1.0
+    },
+    "sunum_v2_karma_sutun": {
+      "n": 40,
+      "derlenme": 1.0,
+      "frame_ayni": 1.0,
+      "madde_korunma": 1.0,
+      "birebir": 1.0,
+      "on_bilgi_ayni": 1.0,
+      "enumerate_ayni": 1.0
+    },
+    "sunum_v2_tablo": {
+      "n": 40,
+      "derlenme": 0.85,
+      "frame_ayni": 1.0,
+      "madde_korunma": 1.0,
+      "birebir": 0.775,
+      "on_bilgi_ayni": 1.0,
+      "enumerate_ayni": 1.0
+    },
+    "sunum_v3_on_bilgi": {
+      "n": 40,
+      "derlenme": 1.0,
+      "frame_ayni": 1.0,
+      "madde_korunma": 1.0,
+      "birebir": 0.9,
+      "on_bilgi_ayni": 0.925,
+      "enumerate_ayni": 1.0
+    },
+    "sunum_v3_sirali": {
+      "n": 40,
+      "derlenme": 1.0,
+      "frame_ayni": 1.0,
+      "madde_korunma": 0.9974747474747475,
+      "birebir": 0.975,
+      "on_bilgi_ayni": 1.0,
+      "enumerate_ayni": 1.0
+    },
+    "sunum_viki": {
+      "n": 100,
+      "derlenme": 1.0,
+      "frame_ayni": 1.0,
+      "madde_korunma": 0.9965095986038395,
+      "birebir": 0.96,
+      "on_bilgi_ayni": 0.99,
+      "enumerate_ayni": 1.0
+    },
+    "sunum_v1_200": {
+      "n": 200,
+      "derlenme": 0.975,
+      "frame_ayni": 1.0,
+      "madde_korunma": 0.990606936416185,
+      "birebir": 0.925,
+      "on_bilgi_ayni": 0.995,
+      "enumerate_ayni": 1.0
+    },
+    "sunum_v2_300": {
+      "n": 300,
+      "derlenme": 0.9633333333333334,
+      "frame_ayni": 1.0,
+      "madde_korunma": 0.9934508816120907,
+      "birebir": 0.92,
+      "on_bilgi_ayni": 0.9966666666666667,
+      "enumerate_ayni": 1.0
+    },
+    "sahne_olcutu": true
+  },
+  "ornek_iki_uretim_ayni": true,
+  "gguf": {
+    "cikti": "/content/drive/MyDrive/ozgur_yz_sunum_v3/ozgur_sunum_f16.gguf",
+    "bayt": 479419520,
+    "sha256": "b8e0906ea15b9f0305ee1cdb22237aeb46251a1782e23f1d3d025e91ec560a5b",
+    "tensor": 178
+  },
+  "ortam": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "torch_cuda": "13.0",
+    "numpy": "2.5.3",
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39"
+  }
+}

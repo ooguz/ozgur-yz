@@ -1,0 +1,120 @@
+{
+  "sunum": {
+    "n": 381,
+    "derlenme": 0.968503937007874,
+    "frame_ayni": 1.0,
+    "madde_korunma": 0.9946929492039424,
+    "birebir": 0.9212598425196851,
+    "on_bilgi_ayni": 0.989501312335958,
+    "enumerate_ayni": 1.0
+  },
+  "temel20": {
+    "n": 20,
+    "derlenme": 0.05,
+    "frame_ayni": 0.0,
+    "madde_korunma": 0.0,
+    "birebir": 0.0,
+    "on_bilgi_ayni": 0.6,
+    "enumerate_ayni": 0.85
+  },
+  "sunum_debian_baslikli": {
+    "n": 58,
+    "derlenme": 0.9482758620689655,
+    "frame_ayni": 1.0,
+    "madde_korunma": 0.9867424242424242,
+    "birebir": 0.8620689655172413,
+    "on_bilgi_ayni": 1.0,
+    "enumerate_ayni": 1.0
+  },
+  "sunum_debian_basliksiz": {
+    "n": 42,
+    "derlenme": 0.9523809523809523,
+    "frame_ayni": 1.0,
+    "madde_korunma": 0.9858657243816255,
+    "birebir": 0.9285714285714286,
+    "on_bilgi_ayni": 1.0,
+    "enumerate_ayni": 1.0
+  },
+  "sunum_elle_ornek": {
+    "n": 1,
+    "derlenme": 0.0,
+    "frame_ayni": 1.0,
+    "madde_korunma": 1.0,
+    "birebir": 0.0,
+    "on_bilgi_ayni": 1.0,
+    "enumerate_ayni": 1.0
+  },
+  "sunum_v2_basliksiz": {
+    "n": 20,
+    "derlenme": 1.0,
+    "frame_ayni": 1.0,
+    "madde_korunma": 1.0,
+    "birebir": 1.0,
+    "on_bilgi_ayni": 1.0,
+    "enumerate_ayni": 1.0
+  },
+  "sunum_v2_karma_sutun": {
+    "n": 40,
+    "derlenme": 1.0,
+    "frame_ayni": 1.0,
+    "madde_korunma": 1.0,
+    "birebir": 1.0,
+    "on_bilgi_ayni": 1.0,
+    "enumerate_ayni": 1.0
+  },
+  "sunum_v2_tablo": {
+    "n": 40,
+    "derlenme": 0.85,
+    "frame_ayni": 1.0,
+    "madde_korunma": 1.0,
+    "birebir": 0.775,
+    "on_bilgi_ayni": 1.0,
+    "enumerate_ayni": 1.0
+  },
+  "sunum_v3_on_bilgi": {
+    "n": 40,
+    "derlenme": 1.0,
+    "frame_ayni": 1.0,
+    "madde_korunma": 1.0,
+    "birebir": 0.9,
+    "on_bilgi_ayni": 0.925,
+    "enumerate_ayni": 1.0
+  },
+  "sunum_v3_sirali": {
+    "n": 40,
+    "derlenme": 1.0,
+    "frame_ayni": 1.0,
+    "madde_korunma": 0.9974747474747475,
+    "birebir": 0.975,
+    "on_bilgi_ayni": 1.0,
+    "enumerate_ayni": 1.0
+  },
+  "sunum_viki": {
+    "n": 100,
+    "derlenme": 1.0,
+    "frame_ayni": 1.0,
+    "madde_korunma": 0.9965095986038395,
+    "birebir": 0.96,
+    "on_bilgi_ayni": 0.99,
+    "enumerate_ayni": 1.0
+  },
+  "sunum_v1_200": {
+    "n": 200,
+    "derlenme": 0.975,
+    "frame_ayni": 1.0,
+    "madde_korunma": 0.990606936416185,
+    "birebir": 0.925,
+    "on_bilgi_ayni": 0.995,
+    "enumerate_ayni": 1.0
+  },
+  "sunum_v2_300": {
+    "n": 300,
+    "derlenme": 0.9633333333333334,
+    "frame_ayni": 1.0,
+    "madde_korunma": 0.9934508816120907,
+    "birebir": 0.92,
+    "on_bilgi_ayni": 0.9966666666666667,
+    "enumerate_ayni": 1.0
+  },
+  "sahne_olcutu": true
+}

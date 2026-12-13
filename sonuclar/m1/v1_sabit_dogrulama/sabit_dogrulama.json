@@ -1,0 +1,48 @@
+{
+  "pencere_tohumu": 20261025,
+  "pencere_sayisi": 8192,
+  "ctx": 256,
+  "token": 2097152,
+  "veri_tipi": "uint16",
+  "pencereler_sha256": "1e40fdeb0ab8bd2d8f697f5f311909ea669bff4e95a5eb9441843e5462d816ae",
+  "val_bin_sha256": "c2145c0cea8c45f16663ec464aea7bd825838d074e663bac1343c78da09d7f31",
+  "config_sha256": "e88a8e24829aef6635c0b966ce6a8e6113e667d73a05723b74017499e3443015",
+  "is_parcacigi": 2,
+  "numpy": "2.5.3",
+  "torch": "2.14.1",
+  "kosular": {
+    "1234": {
+      "yol": "ozgur-yapay-zeka/kosu_v1_m1_1234",
+      "agirlik_sha256": "4011371a3ac9989591ac395d34358e308c26b2031d2fc2f55b791ed93919882c",
+      "rapor_ile_ayni": true,
+      "eski_dogrulama": 3.4066540122032167,
+      "sabit_kume": 3.3834682959131896
+    },
+    "1001": {
+      "yol": "ozgur-yapay-zeka/kosu_v1_m1_1001",
+      "agirlik_sha256": "24627ec69db6ac39acf1f492d723ca94b340a1628095240dd7d95ab139a84d50",
+      "rapor_ile_ayni": true,
+      "eski_dogrulama": 3.414706361293793,
+      "sabit_kume": 3.3900890934746712
+    },
+    "1002": {
+      "yol": "ozgur-yapay-zeka/kosu_v1_m1_1002",
+      "agirlik_sha256": "27d6c2a5d099fc9e4acb03635d45bc2aa942fd01fc672ba3084f8631017cb8aa",
+      "rapor_ile_ayni": true,
+      "eski_dogrulama": 3.340210664272308,
+      "sabit_kume": 3.380101294023916
+    }
+  },
+  "3_tohum_eski_dogrulama": {
+    "ortalama": 3.387190345923106,
+    "sigma": 0.04088432398214325,
+    "alt": 3.3054216979588196,
+    "ust": 3.4689589938873926
+  },
+  "3_tohum_sabit_kume": {
+    "ortalama": 3.3845528944705925,
+    "sigma": 0.005081466322840885,
+    "alt": 3.3743899618249107,
+    "ust": 3.3947158271162743
+  }
+}

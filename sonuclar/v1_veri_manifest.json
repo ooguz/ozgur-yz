@@ -1,0 +1,108 @@
+{
+  "girdiler": {
+    "trwiki": "e99f2468d9af5c71c6bc6597ea2c393d82a61d69297fa7c8e406e69cc44f130a",
+    "trwikisource": "441e1a2020f08f102d087764b7e5ce16e31b3fbfec14e71096572ab96f002b2c",
+    "trwiktionary": "b269a3558930a1005dd4ab6cd6907c335084df75de8b69d2589d03a79dac394d",
+    "trwikibooks": "706eae9ef1f32a64ba1bfb67c81a25844d773afa45de287bac512fcb456f284b",
+    "trwikiquote": "6400cc0510fe8d0e511b4d79a2bdf0dd8917c82c421522e6a9061ac70b0cb15f",
+    "trwikinews": "b3b79ae4e3e315c0f3f6612ef13c01035d03f63f91877378f90707457a3bebcc",
+    "trwikivoyage": "af4955715b2fdc58cef26d4c665ea98f6bb23ef5a91a208bde293f8793dd16de",
+    "enwiki": "aa7c7bda761a85d092468ecd6b8fe5a4e1cf30fd9258235695eda8eaacf62f81",
+    "enwikisource": "bbcc49e09d025856d2c3f96671e8fa4a056a81a9fae5e845618681ed8c787ad3",
+    "enwiktionary": "33233b92ff2cfe6b8571ab8015eb110304b03a8fa5ea8984586d2c54956aff6c",
+    "enwikibooks": "b61bfd41a09df78001506f7f2efc37aa68517e1a23cb9531662b81c53b413b47",
+    "enwikiquote": "9ee42dbf5b2153d38197eaf219dbfb31e051ca86a4a9f2329965c0b84c0bc71a",
+    "enwikinews": "8a37742a2df030bd620fad033873a3f5e699d30a1b2003a485b2c4db5bde5e83",
+    "enwikivoyage": "f54d7837403236c6206bb478687519913595427f49a6c86fcdca6226ac859d99"
+  },
+  "ciktilar": {
+    "train.bin": "1ad1a2bff4c2691db3afd9f539436ba60878b4fa8dfcc007a6436a37005d3504",
+    "val.bin": "f03d66e47d6d7386312fe2817fdd3e30492a1f53067cb27d34fda78a7a833389",
+    "val_en.bin": "6bc54f848709e1671842e071c08bc35f444e1ea1e0ad63438f2bc635f2af219c",
+    "val_tr.bin": "490bf43d49bfb454d464fe212bbb6bfac72265ec166fa1c70cc3719a2eb2a6cf"
+  },
+  "boyut": {
+    "train.bin": 48476704400,
+    "val.bin": 441747964,
+    "val_en.bin": 424401088,
+    "val_tr.bin": 17346876
+  },
+  "kaynak": {
+    "trwiki": {
+      "egitim_bayt": 5722802476,
+      "dogrulama_bayt": 15399220,
+      "tekrar": 4
+    },
+    "trwikisource": {
+      "egitim_bayt": 304173212,
+      "dogrulama_bayt": 581023,
+      "tekrar": 4
+    },
+    "trwiktionary": {
+      "egitim_bayt": 478972084,
+      "dogrulama_bayt": 1193915,
+      "tekrar": 4
+    },
+    "trwikibooks": {
+      "egitim_bayt": 21972464,
+      "dogrulama_bayt": 20575,
+      "tekrar": 4
+    },
+    "trwikiquote": {
+      "egitim_bayt": 62123984,
+      "dogrulama_bayt": 106242,
+      "tekrar": 4
+    },
+    "trwikinews": {
+      "egitim_bayt": 8910300,
+      "dogrulama_bayt": 38846,
+      "tekrar": 4
+    },
+    "trwikivoyage": {
+      "egitim_bayt": 3498308,
+      "dogrulama_bayt": 7055,
+      "tekrar": 4
+    },
+    "enwiki": {
+      "egitim_bayt": 31508859979,
+      "dogrulama_bayt": 318884272,
+      "tekrar": 1
+    },
+    "enwikisource": {
+      "egitim_bayt": 6430659140,
+      "dogrulama_bayt": 65818642,
+      "tekrar": 1
+    },
+    "enwiktionary": {
+      "egitim_bayt": 2420114614,
+      "dogrulama_bayt": 24555847,
+      "tekrar": 1
+    },
+    "enwikibooks": {
+      "egitim_bayt": 664118622,
+      "dogrulama_bayt": 5689365,
+      "tekrar": 1
+    },
+    "enwikiquote": {
+      "egitim_bayt": 502453951,
+      "dogrulama_bayt": 6329621,
+      "tekrar": 1
+    },
+    "enwikinews": {
+      "egitim_bayt": 63778623,
+      "dogrulama_bayt": 583305,
+      "tekrar": 1
+    },
+    "enwikivoyage": {
+      "egitim_bayt": 284266643,
+      "dogrulama_bayt": 2540036,
+      "tekrar": 1
+    }
+  },
+  "dil_payi_egitim": {
+    "en": 0.8638,
+    "tr": 0.1362
+  },
+  "normalizasyon": "NFC, satır başı/sonu boşluk kırpma, boş satır atma",
+  "bolme": "crc32(satır) < 0.01 * 2^32 ise doğrulama (tek kopya)"
+}

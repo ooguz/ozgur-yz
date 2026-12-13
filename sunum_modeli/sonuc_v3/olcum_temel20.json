@@ -1,0 +1,233 @@
+{
+ "ozet": {
+  "n": 20,
+  "derlenme": 0.05,
+  "frame_ayni": 0.0,
+  "madde_korunma": 0.0,
+  "birebir": 0.0,
+  "on_bilgi_ayni": 0.6,
+  "enumerate_ayni": 0.85
+ },
+ "ayrinti": [
+  {
+   "id": "debian:lmod:my_docs/17/eb_hack_17/talk.tex:2",
+   "derlendi": false,
+   "hata": "! LaTeX Error: Can be used only in preamble.",
+   "frame_ayni": false,
+   "madde": 8,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": true,
+   "enumerate_ayni": true
+  },
+  {
+   "id": "debian:lmod:my_docs/15/sc15_eb_lmod_bof/talk.tex:3",
+   "derlendi": false,
+   "hata": "! LaTeX Error: Can be used only in preamble.",
+   "frame_ayni": false,
+   "madde": 2,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": true,
+   "enumerate_ayni": true
+  },
+  {
+   "id": "debian:lmod:my_docs/14/sea14/talk/talk.tex:11",
+   "derlendi": true,
+   "hata": "",
+   "frame_ayni": false,
+   "madde": 6,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": true,
+   "enumerate_ayni": true
+  },
+  {
+   "id": "debian:lmod:my_docs/14/sea14/talk/talk.tex:2",
+   "derlendi": false,
+   "hata": "! LaTeX Error: Can be used only in preamble.",
+   "frame_ayni": false,
+   "madde": 3,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": true,
+   "enumerate_ayni": true
+  },
+  {
+   "id": "debian:lmod:my_docs/13/sc13_bof/sc13_bof.tex:3",
+   "derlendi": false,
+   "hata": "! Argument of \\end has an extra }.",
+   "frame_ayni": false,
+   "madde": 8,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": true,
+   "enumerate_ayni": true
+  },
+  {
+   "id": "debian:lmod:my_docs/22/lmod_zoom_mtg_2022_02_08/presentation.tex:1",
+   "derlendi": false,
+   "hata": "! LaTeX Error: Can be used only in preamble.",
+   "frame_ayni": false,
+   "madde": 3,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": true,
+   "enumerate_ayni": true
+  },
+  {
+   "id": "debian:lmod:my_docs/22/eb_user_22/presentation.tex:3",
+   "derlendi": false,
+   "hata": "! LaTeX Error: Can be used only in preamble.",
+   "frame_ayni": false,
+   "madde": 15,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": true,
+   "enumerate_ayni": true
+  },
+  {
+   "id": "debian:lmod:my_docs/17/hpckp_17/talk.tex:4",
+   "derlendi": false,
+   "hata": "! LaTeX Error: Can be used only in preamble.",
+   "frame_ayni": false,
+   "madde": 5,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": true,
+   "enumerate_ayni": true
+  },
+  {
+   "id": "debian:lmod:my_docs/23/lmod_zoom_mtg_2023_08_01/presentation.tex:2",
+   "derlendi": false,
+   "hata": "! LaTeX Error: Can be used only in preamble.",
+   "frame_ayni": false,
+   "madde": 17,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": true,
+   "enumerate_ayni": true
+  },
+  {
+   "id": "debian:lmod:my_docs/25/EUM_25/presentation.tex:1",
+   "derlendi": false,
+   "hata": "! LaTeX Error: Can be used only in preamble.",
+   "frame_ayni": false,
+   "madde": 11,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": true,
+   "enumerate_ayni": true
+  },
+  {
+   "id": "trwikinews:7852",
+   "derlendi": false,
+   "hata": "! You can't use `macro parameter character #' in vertical mode.",
+   "frame_ayni": false,
+   "madde": 6,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": false,
+   "enumerate_ayni": true
+  },
+  {
+   "id": "trwikinews:3960",
+   "derlendi": false,
+   "hata": "! LaTeX Error: File `pgf110.sty' not found.",
+   "frame_ayni": false,
+   "madde": 5,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": false,
+   "enumerate_ayni": true
+  },
+  {
+   "id": "trwikivoyage:1508",
+   "derlendi": false,
+   "hata": "! LaTeX Error: Can be used only in preamble.",
+   "frame_ayni": false,
+   "madde": 12,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": true,
+   "enumerate_ayni": false
+  },
+  {
+   "id": "trwikivoyage:363",
+   "derlendi": false,
+   "hata": "! You can't use `macro parameter character #' in vertical mode.",
+   "frame_ayni": false,
+   "madde": 4,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": true,
+   "enumerate_ayni": true
+  },
+  {
+   "id": "trwikivoyage:2224",
+   "derlendi": false,
+   "hata": "! You can't use `macro parameter character #' in vertical mode.",
+   "frame_ayni": false,
+   "madde": 6,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": false,
+   "enumerate_ayni": false
+  },
+  {
+   "id": "trwikivoyage:475",
+   "derlendi": false,
+   "hata": "! You can't use `macro parameter character #' in vertical mode.",
+   "frame_ayni": false,
+   "madde": 9,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": false,
+   "enumerate_ayni": true
+  },
+  {
+   "id": "trwikivoyage:428",
+   "derlendi": false,
+   "hata": "! You can't use `macro parameter character #' in vertical mode.",
+   "frame_ayni": false,
+   "madde": 10,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": false,
+   "enumerate_ayni": false
+  },
+  {
+   "id": "trwikinews:3576",
+   "derlendi": false,
+   "hata": "! LaTeX Error: Missing \\begin{document}.",
+   "frame_ayni": false,
+   "madde": 5,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": false,
+   "enumerate_ayni": true
+  },
+  {
+   "id": "trwikinews:3106",
+   "derlendi": false,
+   "hata": "! You can't use `macro parameter character #' in vertical mode.",
+   "frame_ayni": false,
+   "madde": 7,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": false,
+   "enumerate_ayni": true
+  },
+  {
+   "id": "trwikinews:7883",
+   "derlendi": false,
+   "hata": "! LaTeX Error: Missing \\begin{document}.",
+   "frame_ayni": false,
+   "madde": 5,
+   "madde_korunan": 0,
+   "birebir": false,
+   "on_bilgi_ayni": false,
+   "enumerate_ayni": true
+  }
+ ]
+}

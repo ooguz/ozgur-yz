@@ -1,0 +1,64 @@
+{
+  "rapor": {
+    "agirlik_sha256": "5a491c057234da3992b3edc75da6f8bff3facb8300fc57504ddf98c4d3aecfd0",
+    "baslangic_agirlik_sha256": "fc5b02ab0bc778787f4606148d4bfcf55f545cbd2a1ae1160243415ab16613d6",
+    "son_adim": 1948,
+    "son_kayip": 8.503727440850062e-05,
+    "son_dogrulama_kaybi": 0.0005270152625283552,
+    "kod_sha256": {
+      "egit_sft_kod.py": "171d3be7e289af1b7a9dce51d19691e1ee0ddd57cfb6f0b120a051f10761d842",
+      "kod_model.py": "1f55ab4971858be2a2f7526c93f110f6c0bac25155b37f7c1e2831afd6a085d4"
+    },
+    "veri_manifest_sha256": "61e97be2ce2b4af328eb6897d217adce59e68894922cc7da70a974584222a019"
+  },
+  "agirlik_dosyasi_sha256": "29dc8bc00a7fc3196c102405d5bbb7bd9ecb5234ce00c29600b6c5f01c64d09c",
+  "testler": {
+    "t20_a": "0d597a3b5802871cd48e0aaf651dacaaf2956e6cff8e11dc7ee9f4120c5aa056",
+    "t20_b": "0d597a3b5802871cd48e0aaf651dacaaf2956e6cff8e11dc7ee9f4120c5aa056",
+    "agirlik_ayni": true,
+    "log_ayni": true,
+    "baslangic": "fc5b02ab0bc778787f4606148d4bfcf55f545cbd2a1ae1160243415ab16613d6"
+  },
+  "olcum": {
+    "sunum": {
+      "n": 200,
+      "derlenme": 0.82,
+      "frame_ayni": 0.83,
+      "madde_korunma": 0.9877167630057804
+    },
+    "temel20": {
+      "n": 20,
+      "derlenme": 0.05,
+      "frame_ayni": 0.0,
+      "madde_korunma": 0.0
+    },
+    "sunum_debian": {
+      "n": 100,
+      "derlenme": 0.64,
+      "frame_ayni": 0.66,
+      "madde_korunma": 0.9802712700369913
+    },
+    "sunum_viki": {
+      "n": 100,
+      "derlenme": 1.0,
+      "frame_ayni": 1.0,
+      "madde_korunma": 0.9982547993019197
+    },
+    "sahne_olcutu": false
+  },
+  "ornek_iki_uretim_ayni": true,
+  "gguf": {
+    "cikti": "/content/drive/MyDrive/ozgur_yz_sunum/ozgur_sunum_f16.gguf",
+    "bayt": 479419520,
+    "sha256": "65621d5ecca7995c7478bdfd50634701a7bb2c0b0bba3b6d4d76f616552bd037",
+    "tensor": 178
+  },
+  "ortam": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "torch_cuda": "13.0",
+    "numpy": "2.5.3",
+    "gpu": "NVIDIA L4",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39"
+  }
+}

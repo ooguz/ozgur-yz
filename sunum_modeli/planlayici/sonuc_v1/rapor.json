@@ -1,0 +1,53 @@
+{
+  "agirlik_sha256": "c5b4b181500b32f2ed950d666c0cd588b58837c6d711d8c57abf8e53381d22f5",
+  "baslangic_agirlik_sha256": "df0ebf468f4b65be6d05cfa0936220e109df3c21f672202929825f7b338094cf",
+  "son_adim": 4272,
+  "toplam_adim": 4272,
+  "egitilen_parametre": 220420096,
+  "son_kayip": 0.0017736378698194142,
+  "son_dogrulama_kaybi": 0.033085472946682466,
+  "bf16": true,
+  "sdpa": "flash",
+  "cihaz": "cuda",
+  "config": {
+    "seed": 1234,
+    "threads": 4,
+    "model": {
+      "vocab_size": 16384,
+      "ctx": 2048,
+      "n_layer": 16,
+      "n_head": 16,
+      "d_model": 1024,
+      "dropout": 0.0,
+      "qk_norm": true
+    },
+    "train": {
+      "batch_size": 4,
+      "grad_accum": 4,
+      "epochs": 2,
+      "lr": 5e-05,
+      "min_lr": 5e-06,
+      "warmup": 100,
+      "weight_decay": 0.01,
+      "grad_clip": 1.0,
+      "eval_every": 534,
+      "ckpt_every": 267,
+      "baslangic_agirlik_sha256": "df0ebf468f4b65be6d05cfa0936220e109df3c21f672202929825f7b338094cf",
+      "mikro_token": 2048
+    }
+  },
+  "kod_sha256": {
+    "egit_sft.py": "fce8df49881d70ee0436a7f2142ffbdcb64849c1e49f0b9c192b3a0fa1d20a67",
+    "egit_gpu_v3.py": "ec96fe173e92e79f7b233ade55da3189851381ca18b3900aee42679b9ba129ba"
+  },
+  "veri_manifest_sha256": "80921376b6157ae117d0f0a662ba6c0962bceedc8dcc9bff57fda3f4374c2749",
+  "ortam": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.5.3",
+    "makine": "x86_64",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "cuda": "13.0",
+    "gpu": "NVIDIA L4"
+  }
+}

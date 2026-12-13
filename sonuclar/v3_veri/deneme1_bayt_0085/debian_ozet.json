@@ -1,0 +1,1870 @@
+{
+ "tohum": 20261109,
+ "izinli_lisanslar": [
+  "apache-2",
+  "apache-2.0",
+  "bsd-2-clause",
+  "bsd-3-clause",
+  "cc0",
+  "cc0-1.0",
+  "expat",
+  "isc",
+  "mit"
+ ],
+ "kural": "tüm bileşenler izinli ya da 'or' seçeneklerinden biri izinli",
+ "girdi_dosya": 7880669,
+ "izinli_dosya": 3600324,
+ "elenen_dosya": 4280345,
+ "elenen_lisans_sayisi": 1149,
+ "elenen_lisanslar_ilk50": [
+  [
+   "GPL-2+",
+   821166
+  ],
+  [
+   "GPL-3+",
+   472383
+  ],
+  [
+   "MPL-2.0",
+   400951
+  ],
+  [
+   "GPL-2",
+   340256
+  ],
+  [
+   "LGPL-2.1+",
+   216429
+  ],
+  [
+   "GPL-3",
+   110022
+  ],
+  [
+   "Artistic or GPL-1+",
+   106121
+  ],
+  [
+   "OFL-1.1",
+   103669
+  ],
+  [
+   "LGPL-2.1",
+   97268
+  ],
+  [
+   "LGPL-3+",
+   96515
+  ],
+  [
+   "GPL-2.0+",
+   91718
+  ],
+  [
+   "LGPL-2+",
+   84388
+  ],
+  [
+   "GPL-3 with Qt-1.0 exception",
+   77945
+  ],
+  [
+   "GPL-3.0+",
+   65100
+  ],
+  [
+   "BSL-1.0",
+   60584
+  ],
+  [
+   "EPL-2.0",
+   58231
+  ],
+  [
+   "GPL2 with Classpath exception",
+   54567
+  ],
+  [
+   "MPL-2.0 or GPL-2 or LGPL-2.1",
+   49149
+  ],
+  [
+   "EPL-2.0 or GPL-2+",
+   44286
+  ],
+  [
+   "LGPL-3",
+   41027
+  ],
+  [
+   "CC-BY-SA-3.0",
+   39163
+  ],
+  [
+   "public-domain",
+   38449
+  ],
+  [
+   "GPL-2.0-or-later",
+   35626
+  ],
+  [
+   "AGPL-3+",
+   34112
+  ],
+  [
+   "Apache-2.0 with Library exception",
+   32101
+  ],
+  [
+   "LGPL-2.1 with OpenCASCADE exception",
+   31634
+  ],
+  [
+   "LGPL-3 or GPL-2",
+   27942
+  ],
+  [
+   "GPL-2 or CECILL-2.1",
+   24178
+  ],
+  [
+   "EPL-1.0",
+   23052
+  ],
+  [
+   "CC-BY-3.0",
+   22430
+  ],
+  [
+   "Artistic-2.0",
+   21433
+  ],
+  [
+   "BSD-4-clause",
+   20497
+  ],
+  [
+   "CC-BY-SA-4.0-with-exception",
+   20094
+  ],
+  [
+   "Apache-2.0 with LLVM exception",
+   14035
+  ],
+  [
+   "LGPL-2.0-or-later",
+   13748
+  ],
+  [
+   "AGPL-3",
+   13629
+  ],
+  [
+   "LGPL-3.0+",
+   12535
+  ],
+  [
+   "LGPL-2.1-or-later",
+   12448
+  ],
+  [
+   "GPL-2+ with OpenSSL exception",
+   11842
+  ],
+  [
+   "Zlib",
+   11177
+  ],
+  [
+   "GPL-2.0",
+   10240
+  ],
+  [
+   "MPL-1.1 or GPL-2+ or LGPL-2.1+",
+   10072
+  ],
+  [
+   "GPL-3.0",
+   9876
+  ],
+  [
+   "PostgreSQL",
+   8885
+  ],
+  [
+   "GPL-3+ with OpenSSL exception",
+   8183
+  ],
+  [
+   "GPL-3.0-or-later",
+   8000
+  ],
+  [
+   "LGPL-2.1+ with staticLink exception",
+   7977
+  ],
+  [
+   "GPL-2 with Classpath exception",
+   7255
+  ],
+  [
+   "GPL with Classpath exception",
+   7194
+  ],
+  [
+   "LGPL-2",
+   7175
+  ]
+ ],
+ "tr_po": {
+  "toplam": 1185,
+  "alinan": 39,
+  "elenen": 1146,
+  "elenen_lisanslar": [
+   [
+    "GPL-2+",
+    347
+   ],
+   [
+    "GPL-3+",
+    276
+   ],
+   [
+    "MPL-2.0",
+    132
+   ],
+   [
+    "LGPL-2.1+",
+    66
+   ],
+   [
+    "GPL-3",
+    64
+   ],
+   [
+    "LGPL-2+",
+    34
+   ],
+   [
+    "GPL-2",
+    27
+   ],
+   [
+    "PostgreSQL",
+    22
+   ],
+   [
+    "GPL-3.0+",
+    20
+   ],
+   [
+    "CC-BY-SA-3.0",
+    11
+   ],
+   [
+    "GPL-3.0-or-later",
+    11
+   ],
+   [
+    "LGPL-2.1",
+    10
+   ],
+   [
+    "GPL-2.0+",
+    10
+   ],
+   [
+    "LGPL-3+",
+    9
+   ],
+   [
+    "GPL-2+ or CC-BY-SA-3.0",
+    8
+   ],
+   [
+    "GPL-2.0-or-later",
+    7
+   ],
+   [
+    "GPL-3+ and GPL-2+ and LGPL-3+ and MIT and Expat and BSD-2-clause",
+    7
+   ],
+   [
+    "LGPL-3",
+    6
+   ],
+   [
+    "GPL-2+ or LGPL-2+",
+    5
+   ],
+   [
+    "LGPL-2.1-or-later",
+    5
+   ],
+   [
+    "GPL-2+ and LGPL-2.1+",
+    4
+   ],
+   [
+    "public-domain",
+    4
+   ],
+   [
+    "GPL-3.0",
+    4
+   ],
+   [
+    "GPL-2+ with OpenSSL exception",
+    3
+   ],
+   [
+    "GPL-3+ with OpenSSL exception",
+    3
+   ],
+   [
+    "CC-BY-SA-4.0",
+    3
+   ],
+   [
+    "GPL-2+ or LGPL-2.1+",
+    3
+   ],
+   [
+    "GPL-2+ and LGPL-2.1+ and LGPL-2+ and Expat",
+    2
+   ],
+   [
+    "LGPL-2+ and LGPL-2.1+",
+    2
+   ],
+   [
+    "Zlib",
+    2
+   ],
+   [
+    "GPL-2+ with GStreamer exception",
+    2
+   ],
+   [
+    "GPL-2+ and GPL-3+",
+    2
+   ],
+   [
+    "LGPL-3.0-or-later",
+    2
+   ],
+   [
+    "LGPL-3.0+",
+    2
+   ],
+   [
+    "LGPL-2.0+",
+    2
+   ],
+   [
+    "LGPL-3.0",
+    2
+   ],
+   [
+    "GPL-2+ or LGPL-2+ or LGPL-2.1+",
+    2
+   ],
+   [
+    "GPL-2.0",
+    2
+   ],
+   [
+    "GPL-1+ or Artistic",
+    1
+   ],
+   [
+    "LGPL",
+    1
+   ],
+   [
+    "GPL-2.0+ with gstreamer exception",
+    1
+   ],
+   [
+    "FSFAP",
+    1
+   ],
+   [
+    "GPL-1+",
+    1
+   ],
+   [
+    "GPL-3+ and LGPL-2+",
+    1
+   ],
+   [
+    "CC-BY-SA",
+    1
+   ],
+   [
+    "GPL-2 or GPL-3",
+    1
+   ],
+   [
+    "GPL-3.0-only",
+    1
+   ],
+   [
+    "libpwquality or GPL-2+",
+    1
+   ],
+   [
+    "LGPL-2.0-or-later",
+    1
+   ],
+   [
+    "GPL-3 or LGPL-3",
+    1
+   ],
+   [
+    "LGPL-3+ or CC-BY-SA",
+    1
+   ],
+   [
+    "GPL-3+ or LGPL-3+",
+    1
+   ],
+   [
+    "LGPL-2+ or GPL-2+",
+    1
+   ],
+   [
+    "LGPL-2",
+    1
+   ],
+   [
+    "Artistic or GPL-1+",
+    1
+   ],
+   [
+    "AGPL-3+",
+    1
+   ],
+   [
+    "LGPL-2.0+ and Expat",
+    1
+   ],
+   [
+    "GPL-2+ with SSL exception",
+    1
+   ],
+   [
+    "AGPL-3",
+    1
+   ],
+   [
+    "GPL-2+ and LGPL-2+ and LGPL-2.1+",
+    1
+   ],
+   [
+    "GPL-2+ and LGPL-2+",
+    1
+   ]
+  ],
+  "ornekte": 10
+ },
+ "izinli_bayt": 28894373422,
+ "butce_bayt": 6122817768,
+ "butce_payi": 0.085,
+ "tahmini_diger_egitim_bayt": 65910332445,
+ "esik": 3908680229104374877,
+ "secilen_once_tekil": 763266,
+ "v2v3_birebir_atilan": 540,
+ "ornek_belge": 762726,
+ "ornek_bayt": 6122593545,
+ "ornek_lisanslar": [
+  [
+   "BSD-3-clause",
+   200319
+  ],
+  [
+   "Apache-2.0",
+   196399
+  ],
+  [
+   "Expat",
+   140904
+  ],
+  [
+   "MIT",
+   68396
+  ],
+  [
+   "BSD-3-Clause",
+   37079
+  ],
+  [
+   "BSD-2-clause",
+   30592
+  ],
+  [
+   "MIT or Apache-2.0",
+   27099
+  ],
+  [
+   "Apache-2",
+   14718
+  ],
+  [
+   "ISC",
+   10047
+  ],
+  [
+   "BSD-2-Clause",
+   10037
+  ],
+  [
+   "Apache-2.0 or Expat",
+   3409
+  ],
+  [
+   "BSD-3-clause or AFL-2.1+",
+   1869
+  ],
+  [
+   "BSD-2-clause or Ruby",
+   1434
+  ],
+  [
+   "Apache-2.0 AND BSD-3-Clause",
+   1412
+  ],
+  [
+   "expat",
+   1379
+  ],
+  [
+   "Apache-2.0 or EPL-2.0",
+   1163
+  ],
+  [
+   "BSD-like or Apache-2.0",
+   1013
+  ],
+  [
+   "Apache-2.0 or MIT",
+   993
+  ],
+  [
+   "MIT OR Apache-2.0",
+   835
+  ],
+  [
+   "Apache-2.0 or EPL-1.0",
+   704
+  ],
+  [
+   "Apache-2.0 or GPL-2+",
+   580
+  ],
+  [
+   "MIT or OFl-1.1",
+   562
+  ],
+  [
+   "Expat or NCSA~Mozilla",
+   551
+  ],
+  [
+   "BSD-2-clause or GPL-2",
+   523
+  ],
+  [
+   "Apache-2.0 or LGPL-2.1",
+   457
+  ],
+  [
+   "Apache-2.0 or LGPL-3.0",
+   449
+  ],
+  [
+   "MIT or GPL-3.0",
+   399
+  ],
+  [
+   "MIT or OFL-1.1",
+   365
+  ],
+  [
+   "BSD-3-clause or GPL-2",
+   348
+  ],
+  [
+   "Apache-2.0 or LGPL-3+",
+   343
+  ],
+  [
+   "Apache-2.0 with LLVM exception or Apache-2.0 or MIT",
+   297
+  ],
+  [
+   "Apache-2.0 OR LGPL-3",
+   249
+  ],
+  [
+   "LGPL-2.1+ or Apache-2.0",
+   248
+  ],
+  [
+   "GPL-3 or Apache-2.0",
+   243
+  ],
+  [
+   "LicenseRef-PD-hp or CC0-1.0 or 0BSD or MIT-0 or MIT",
+   241
+  ],
+  [
+   "LicenseRef-PD-hp or CC0-1.0 or 0BSD or MIT-0 OR MIT",
+   231
+  ],
+  [
+   "BSD-3-clause or EPL-2",
+   230
+  ],
+  [
+   "BSD-3-Clause and Expat",
+   221
+  ],
+  [
+   "Expat or Apache-2.0",
+   213
+  ],
+  [
+   "BSD-2-Clause and BSD-3-Clause and Expat",
+   203
+  ],
+  [
+   "Apache-2.0 or BSD-3-clause",
+   182
+  ],
+  [
+   "GPL-2.0+ OR MIT",
+   170
+  ],
+  [
+   "LGPL-3+ or MIT",
+   157
+  ],
+  [
+   "Apache-2.0 OR Expat",
+   156
+  ],
+  [
+   "BSD-3-clause or GPL",
+   150
+  ],
+  [
+   "APACHE-2.0",
+   145
+  ],
+  [
+   "GPL-2 or BSD-3-Clause",
+   140
+  ],
+  [
+   "Unlicense or MIT",
+   136
+  ],
+  [
+   "GPL-2 or Apache-2.0",
+   133
+  ],
+  [
+   "Apache-2.0 OR MIT",
+   123
+  ],
+  [
+   "Apache-2.0 or Expat or ISC",
+   121
+  ],
+  [
+   "Apache-2.0 and MIT",
+   118
+  ],
+  [
+   "Expat or LGPL-2+",
+   103
+  ],
+  [
+   "Expat or Ruby",
+   102
+  ],
+  [
+   "Apache-2.0 with LLVM exception OR Apache-2.0 OR MIT",
+   99
+  ],
+  [
+   "BSD-3-Clause OR GPL-2.0-only",
+   98
+  ],
+  [
+   "Apache-2.0 and BSD-2-clause",
+   87
+  ],
+  [
+   "noweb or BSD-2-clause",
+   84
+  ],
+  [
+   "bsd-3-clause",
+   82
+  ],
+  [
+   "Apache-2.0 OR UPL-1.0",
+   81
+  ],
+  [
+   "BSD-3-Clause or LGPL-2.1+",
+   78
+  ],
+  [
+   "HappyBunny or Expat",
+   75
+  ],
+  [
+   "GPL-2.0+ OR BSD-3-Clause",
+   73
+  ],
+  [
+   "BSD-3-clause and Expat",
+   73
+  ],
+  [
+   "GPL-2 or MIT",
+   71
+  ],
+  [
+   "Expat or BSL-1.0",
+   65
+  ],
+  [
+   "Apache-2.0 or GPL-2",
+   64
+  ],
+  [
+   "BSD-3-Clause or GPL-2+",
+   63
+  ],
+  [
+   "MPL-1.1 or GPL-2+ or Apache-2",
+   63
+  ],
+  [
+   "BSD-3-Clause or GPL-2 or GPL-3",
+   61
+  ],
+  [
+   "CC0-1.0 or 0BSD or MIT-0 or MIT",
+   61
+  ],
+  [
+   "GPL-3+ or BSD-3-clause",
+   59
+  ],
+  [
+   "LGPL-2.1+ or BSD-3-clause",
+   59
+  ],
+  [
+   "LGPL-3+ or BSD-3-clause",
+   57
+  ],
+  [
+   "Apache-2.0 or LGPL-3",
+   57
+  ],
+  [
+   "GPL-2+ or BSD-2-clause",
+   51
+  ],
+  [
+   "Apache-2.0 or GPL-2.0",
+   49
+  ],
+  [
+   "Expat and BSD-3-clause",
+   47
+  ],
+  [
+   "GPL-2+ or Apache-2",
+   47
+  ],
+  [
+   "GPL-3.0+ or MIT or WTFPL",
+   46
+  ],
+  [
+   "Apache-2 or GPL-2",
+   46
+  ],
+  [
+   "BSD-3-clause or GPL-2+ or LGPL-2.1+",
+   45
+  ],
+  [
+   "CC0-1.0 or Zlib",
+   44
+  ],
+  [
+   "expat or GPL-2",
+   43
+  ],
+  [
+   "BSD-2-Clause and Apache-2.0",
+   42
+  ],
+  [
+   "Apache-2.0 or BSD-3-Clause",
+   40
+  ],
+  [
+   "Apache-2.0 or WTFPL",
+   39
+  ],
+  [
+   "BSD-3-clause or BSL-1.0",
+   36
+  ],
+  [
+   "Apache-2.0 and BSD-3-Clause",
+   35
+  ],
+  [
+   "BSD-2-Clause OR Apache-2.0 OR MIT",
+   35
+  ],
+  [
+   "Unlicense OR MIT",
+   35
+  ],
+  [
+   "EXPAT",
+   34
+  ],
+  [
+   "Expat or CC0-1.0",
+   34
+  ],
+  [
+   "Apache-2.0 and BSD-3-clause",
+   33
+  ],
+  [
+   "GPL-3.0 or BSD-3-clause or HIDAPI",
+   33
+  ],
+  [
+   "BSD-3-clause or GPL-1+",
+   32
+  ],
+  [
+   "Expat or Apache-2",
+   31
+  ],
+  [
+   "BSD-3-clause or Expat",
+   30
+  ],
+  [
+   "LGPL-2.1+ or MIT",
+   30
+  ],
+  [
+   "Expat or Custom",
+   30
+  ],
+  [
+   "EPL-1.0 or BSD-3-Clause",
+   29
+  ],
+  [
+   "LGPL-3 or Apache-2.0",
+   27
+  ],
+  [
+   "BSD-2-Clause or GPL-2+ or GPL-3+",
+   25
+  ],
+  [
+   "BSD-3-Clause or MIT",
+   25
+  ],
+  [
+   "MIT or Apache-2.0 or Zlib",
+   25
+  ],
+  [
+   "MIT OR Apache-2.0 OR LGPL-2.1+",
+   25
+  ],
+  [
+   "Expat or GPL-2 or GPL-3",
+   24
+  ],
+  [
+   "Expat and BSD-2-clause",
+   24
+  ],
+  [
+   "Artistic or GPL-1+ or Artistic-2.0 or BSD-3-clause or Expat",
+   24
+  ],
+  [
+   "GPL-2.0 OR MIT",
+   23
+  ],
+  [
+   "Expat or GPL-3.0",
+   22
+  ],
+  [
+   "Expat and BSD-3-Clause",
+   21
+  ],
+  [
+   "BSD-3-clause or LGPL-3",
+   21
+  ],
+  [
+   "BSD-2-clause or LGPL-2.1+",
+   20
+  ],
+  [
+   "Apache-2.0 or LGPL-2.1-or-later",
+   20
+  ],
+  [
+   "LGPL-2.1+ or BSD-2-clause",
+   20
+  ],
+  [
+   "public-domain or Expat",
+   20
+  ],
+  [
+   "GPL-2+ or Apache-2.0",
+   19
+  ],
+  [
+   "UPL-1.0 or Apache-2.0",
+   19
+  ],
+  [
+   "Expat or GPL-2+",
+   18
+  ],
+  [
+   "MIT  or  Apache-2.0",
+   18
+  ],
+  [
+   "MIT or Apache-2",
+   18
+  ],
+  [
+   "Expat or ISC",
+   17
+  ],
+  [
+   "Apache-2.0 and Expat",
+   17
+  ],
+  [
+   "MIT and Apache-2.0",
+   17
+  ],
+  [
+   "GPL-2.0 OR BSD-2-Clause",
+   17
+  ],
+  [
+   "LGPL-3+ or BSD-3-Clause",
+   16
+  ],
+  [
+   "Artistic or Expat or GPL-2",
+   16
+  ],
+  [
+   "Expat or GPL-2",
+   15
+  ],
+  [
+   "bsd-2-clause",
+   15
+  ],
+  [
+   "BSL-1.0 or MIT",
+   14
+  ],
+  [
+   "GPL-2 or LGPL-2.1 or BSD-3-clause or Cypherpunks-CPL",
+   14
+  ],
+  [
+   "mit",
+   14
+  ],
+  [
+   "LGPL-3 or Apache-2",
+   14
+  ],
+  [
+   "APACHE-2-LLVM-EXCEPTIONS or Apache-2.0 or MIT",
+   14
+  ],
+  [
+   "GPL-2+ or BSD-3-clause",
+   13
+  ],
+  [
+   "Expat or MIT or Unlicense or CC-BY-4",
+   13
+  ],
+  [
+   "BSD-3-clause and MIT",
+   13
+  ],
+  [
+   "BSD-2-clause and BSD-3-clause",
+   13
+  ],
+  [
+   "CC0-1.0 or BSD-2-clause",
+   13
+  ],
+  [
+   "Apache-2.0 or EPL-2.0 or GPL-2 with Classpath exception",
+   13
+  ],
+  [
+   "LGPL-2+ or BSD-3-clause",
+   13
+  ],
+  [
+   "Expat or GPL",
+   13
+  ],
+  [
+   "Apache-2.0 or BSL-1.0",
+   12
+  ],
+  [
+   "GPL-2 or BSD-2-clause",
+   12
+  ],
+  [
+   "LGPL-2+, and Expat, and Apache-2.0 or Expat",
+   12
+  ],
+  [
+   "MIT and BSD-3-clause",
+   12
+  ],
+  [
+   "Mit or Apache-2.0",
+   12
+  ],
+  [
+   "CC0 or Apache-2.0",
+   11
+  ],
+  [
+   "Apache-2.0 or BSD-2-clause",
+   11
+  ],
+  [
+   "Expat or Apache",
+   11
+  ],
+  [
+   "Expat or GPL-3",
+   11
+  ],
+  [
+   "MIT or GPL-2",
+   11
+  ],
+  [
+   "BSD-2-Clause or RubyLicense",
+   11
+  ],
+  [
+   "BSD-2-clause or Expat",
+   11
+  ],
+  [
+   "BSD-2-clause or LGPL-3+",
+   11
+  ],
+  [
+   "MIT or Unlicense",
+   11
+  ],
+  [
+   "BSD-2-Clause or GPL-2+",
+   10
+  ],
+  [
+   "BSD-2-clause or Boost",
+   10
+  ],
+  [
+   "Apache-2.0 or MPL-2.0",
+   10
+  ],
+  [
+   "LGPL-2.1+ or GPL-2+ or Apache-2.0",
+   10
+  ],
+  [
+   "Apache-2.0 or ISC or MIT",
+   10
+  ],
+  [
+   "CC0-1.0 or BSD-2-Clause",
+   9
+  ],
+  [
+   "GPL-2+ or MIT",
+   9
+  ],
+  [
+   "BSD-3-clause or Artistic or GPL-1+",
+   9
+  ],
+  [
+   "GPL-2+ OR BSD-3-Clause",
+   9
+  ],
+  [
+   "Zlib or GPL-3 or BSD-3-Clause",
+   8
+  ],
+  [
+   "LGPL-2.1-only or BSD-2-Clause",
+   8
+  ],
+  [
+   "MIT or NCSA",
+   8
+  ],
+  [
+   "MPL-2.0 or Expat or Apache-2.0",
+   8
+  ],
+  [
+   "Apache-2.0 OR ISC OR MIT",
+   8
+  ],
+  [
+   "LGPL-2.1 or BSD-2-Clause",
+   7
+  ],
+  [
+   "BSD-2-clause or GPL-2+",
+   7
+  ],
+  [
+   "Apache-2 or EPL or LGPL-2.1",
+   7
+  ],
+  [
+   "Apache-2.0 or GPL",
+   7
+  ],
+  [
+   "LGPL-3 or BSD-3-clause",
+   7
+  ],
+  [
+   "BSD-2-Clause or Ruby",
+   7
+  ],
+  [
+   "BSD-3-Clause or MIT or Apache-2.0",
+   7
+  ],
+  [
+   "GPL-2+ with OpenSSL exception or apache-2.0",
+   7
+  ],
+  [
+   "BSD-3-clause or GPL-2+",
+   6
+  ],
+  [
+   "GPL-2.0 OR BSD-3-Clause",
+   6
+  ],
+  [
+   "GPL-2 or Expat",
+   6
+  ],
+  [
+   "GPL-3 or MIT",
+   6
+  ],
+  [
+   "ISC or Expat",
+   6
+  ],
+  [
+   "GPL-2.0+ OR Expat",
+   6
+  ],
+  [
+   "Expat or BSD-3-clause",
+   6
+  ],
+  [
+   "MIT or Apache-2.0 or BSD-1-Clause",
+   6
+  ],
+  [
+   "Apache-2.0 WITH LLVM-exception or Apache-2.0 or MIT",
+   6
+  ],
+  [
+   "MIT or Apache-2.0 or MPL-2.0",
+   6
+  ],
+  [
+   "GPL-3.0 or MIT",
+   6
+  ],
+  [
+   "Apache-2.0 or MIT or BSL-1.0",
+   6
+  ],
+  [
+   "BSD-3-clause or Tcl",
+   6
+  ],
+  [
+   "CC0-1.0 or Apache",
+   5
+  ],
+  [
+   "MIT or GPL-3",
+   5
+  ],
+  [
+   "Expat or public-domain",
+   5
+  ],
+  [
+   "GPL-1+ or MIT",
+   5
+  ],
+  [
+   "public-domain or CC0",
+   5
+  ],
+  [
+   "CC0-1.0 or Apache-2.0",
+   5
+  ],
+  [
+   "BSD-3-Clause or GPL-2",
+   5
+  ],
+  [
+   "GPL-1+ or Artistic-2.0 or Apache-2.0",
+   5
+  ],
+  [
+   "Artistic or GPL-1+ or Expat",
+   5
+  ],
+  [
+   "Artistic-2.0 or ISC",
+   5
+  ],
+  [
+   "BSD-3-clause or GPL-3 or hidapi-orig, and zlib/libpng",
+   5
+  ],
+  [
+   "Expat or PSF",
+   5
+  ],
+  [
+   "MPL-2.0 or MIT or Apache-2.0",
+   5
+  ],
+  [
+   "Zlib OR Apache-2.0 OR MIT",
+   5
+  ],
+  [
+   "BSD-2-clause AND Expat",
+   5
+  ],
+  [
+   "GPL-2.0+ OR BSD-2-Clause",
+   4
+  ],
+  [
+   "Expat or MIT",
+   4
+  ],
+  [
+   "BSD-3-Clause or LGPL-2.1",
+   4
+  ],
+  [
+   "GPL-2 or BSD-3-clause",
+   4
+  ],
+  [
+   "Expat or GPL-2+ or LGPL-2.1+",
+   4
+  ],
+  [
+   "GPL-2.0 or MIT",
+   4
+  ],
+  [
+   "MIT or Apache-1.1",
+   4
+  ],
+  [
+   "BSD-2-Clause or WTFPL-2",
+   4
+  ],
+  [
+   "Apache-2 or BSD-3-Clause",
+   4
+  ],
+  [
+   "GPL-3+ or MIT",
+   4
+  ],
+  [
+   "Expat or GPL-2, and PD, and CC-BY-3.0",
+   4
+  ],
+  [
+   "LGPL-2.1 or LGPL-3+ or Expat",
+   4
+  ],
+  [
+   "BSD-2-clause and Apache-2.0",
+   4
+  ],
+  [
+   "CC0-1.0 or Apache-2.0 or Apache-2.0-with-LLVM-exception",
+   4
+  ],
+  [
+   "MIT or LGPL-3.0-or-later",
+   4
+  ],
+  [
+   "MIT or BSD-3-Clause",
+   4
+  ],
+  [
+   "BSD-3-Clause or Apache-2.0",
+   4
+  ],
+  [
+   "Apache-2.0 WITH LLVM exception or Apache-2.0 or MIT",
+   4
+  ],
+  [
+   "MIT OR Apache-2.0 OR BSD-1-Clause-fiat-crypto",
+   4
+  ],
+  [
+   "Expat or Unlicense",
+   3
+  ],
+  [
+   "Expat or C/Migemo",
+   3
+  ],
+  [
+   "BSD-2-clause and Expat",
+   3
+  ],
+  [
+   "BSD-2-clause or GPL-2.0+",
+   3
+  ],
+  [
+   "CC0-1.0 or Apache-2.0 or OpenSSL",
+   3
+  ],
+  [
+   "BSD-2-clause or Artistic or GPL-1+",
+   3
+  ],
+  [
+   "BSD-3-clause or GPL-3 or hidapi-orig, and Zlib",
+   3
+  ],
+  [
+   "Expat or Death-and-Repudiation",
+   3
+  ],
+  [
+   "Unlicense or Expat",
+   3
+  ],
+  [
+   "LGPL-2.0 or Expat",
+   3
+  ],
+  [
+   "GPL-3 or BSD-3-clause or python-hidapi-orig",
+   3
+  ],
+  [
+   "BSD-3-clause or Zope-2.1",
+   3
+  ],
+  [
+   "UNLICENSE or MIT",
+   3
+  ],
+  [
+   "EXpat",
+   3
+  ],
+  [
+   "Ruby or BSD-2-Clause",
+   3
+  ],
+  [
+   "BSD-2-Clause or Ruby's",
+   3
+  ],
+  [
+   "Apache-2.0  or  MIT  or  MPL-2.0",
+   3
+  ],
+  [
+   "CC0-1.0 OR MIT-0 OR Apache-2.0",
+   3
+  ],
+  [
+   "MIT or GPL-2+",
+   3
+  ],
+  [
+   "ISC or Public-Domain",
+   3
+  ],
+  [
+   "0BSD or ISC",
+   3
+  ],
+  [
+   "MIT or GPL",
+   2
+  ],
+  [
+   "LGPL-2.1+ or BSD-3-clause or Zlib",
+   2
+  ],
+  [
+   "BSD-3-clause or LGPL-2.1+ or Zlib",
+   2
+  ],
+  [
+   "BSD-3-clause or GPL-3+",
+   2
+  ],
+  [
+   "Expat or LGPL-unspecified-version",
+   2
+  ],
+  [
+   "BSD-2-Clause and BSD-3-Clause",
+   2
+  ],
+  [
+   "BSD-3-clause or Apache-2.0",
+   2
+  ],
+  [
+   "ISC and MIT",
+   2
+  ],
+  [
+   "Public-Domain or Apache-2.0",
+   2
+  ],
+  [
+   "Expat or GPL-2.0",
+   2
+  ],
+  [
+   "Artistic or GPL-1+ or BSD-2-clause",
+   2
+  ],
+  [
+   "agg or BSD-3-clause",
+   2
+  ],
+  [
+   "WTFPL OR Expat",
+   2
+  ],
+  [
+   "BSD-3-clause and BSD-2-clause",
+   2
+  ],
+  [
+   "Expat or LGPL",
+   2
+  ],
+  [
+   "Expat or WTFPL",
+   2
+  ],
+  [
+   "Apache-2.0 or BSD-2-Clause or Expat",
+   2
+  ],
+  [
+   "Expat or WTFPL-2",
+   2
+  ],
+  [
+   "BSD-2-Clause or Expat",
+   2
+  ],
+  [
+   "Apache-2 and Expat",
+   2
+  ],
+  [
+   "GPL-2 OR BSD-3-Clause",
+   2
+  ],
+  [
+   "GPL-2+ OR BSD-2-Clause",
+   2
+  ],
+  [
+   "BSD-2-Clause AND BSD-3-Clause",
+   2
+  ],
+  [
+   "LicenseRef-Qt-Commercial or BSD-3-Clause",
+   2
+  ],
+  [
+   "BSD-3-clause or LGPL-2.1+",
+   2
+  ],
+  [
+   "BSD-3-Clause OR GPL-2",
+   2
+  ],
+  [
+   "0BSD or MIT or Apache-2.0",
+   2
+  ],
+  [
+   "Zlib or Apache-2.0 or Expat",
+   2
+  ],
+  [
+   "MIT or X11 or Apache-2.0",
+   2
+  ],
+  [
+   "CC0-1.0 or MIT-0 or Apache-2.0",
+   2
+  ],
+  [
+   "MIT or Apache-2.0 or BSD-3-Clause",
+   2
+  ],
+  [
+   "Apache-2.0 or BSD-2-Clause",
+   2
+  ],
+  [
+   "CC0-1.0 OR Apache-2.0 OR Apache-2.0 with LLVM exception",
+   2
+  ],
+  [
+   "public-domain or BSD-3-clause",
+   2
+  ],
+  [
+   "Boost-1.0 or Expat",
+   2
+  ],
+  [
+   "BSD-3-clause or LGPL-2.1",
+   2
+  ],
+  [
+   "GPL-2.0 or BSD-3-Clause",
+   1
+  ],
+  [
+   "GPL-3+ or BSD-2-clause",
+   1
+  ],
+  [
+   "GPL-3+ or APACHE-2.0 or MIT",
+   1
+  ],
+  [
+   "ISC or BSD-4-Clause",
+   1
+  ],
+  [
+   "GPL-2+ or BSD-2-Clause",
+   1
+  ],
+  [
+   "Expat or BSD-3-Clause",
+   1
+  ],
+  [
+   "BSD-3-clause or GPL-2 with Linux-syscall-note exception",
+   1
+  ],
+  [
+   "Apache-2.0 or minipack",
+   1
+  ],
+  [
+   "GPL-2+ or AFL-2.1 or Expat",
+   1
+  ],
+  [
+   "GPL-3+ or BSD-3-Clause",
+   1
+  ],
+  [
+   "BSD-3-clause or ISC",
+   1
+  ],
+  [
+   "Expat or GPL-3+",
+   1
+  ],
+  [
+   "Expat or NCSA~LLVM",
+   1
+  ],
+  [
+   "Unlicense or ISC",
+   1
+  ],
+  [
+   "Commercial or BSD-3-Clause",
+   1
+  ],
+  [
+   "LGPL-2+ or Apache-2.0",
+   1
+  ],
+  [
+   "Artistic or BSD-3-clause or GPL-2 or LGPL-2",
+   1
+  ],
+  [
+   "MPL-2.0 or EPL-1.0 or Apache-2.0",
+   1
+  ],
+  [
+   "BSD-3-clause or MIT",
+   1
+  ],
+  [
+   "BSD-3-Clause or LGPL-2+",
+   1
+  ],
+  [
+   "other or BSD-2-Clause",
+   1
+  ],
+  [
+   "LGPL-2.1-or-later OR BSD-2-Clause",
+   1
+  ],
+  [
+   "GPL-2+ with Linux-syscall-note exception or BSD-3-Clause",
+   1
+  ],
+  [
+   "Apache-2.0 or CC0-1.0 or OpenSSL",
+   1
+  ],
+  [
+   "ISC or Other-IBM",
+   1
+  ],
+  [
+   "LGPL-2.1+ or Expat",
+   1
+  ],
+  [
+   "BSD-2-clause or CC-BY-3.0",
+   1
+  ],
+  [
+   "LGPL-2.1 or BSD-2-clause",
+   1
+  ],
+  [
+   "GPL2 or MIT",
+   1
+  ],
+  [
+   "GPL-2.0+ or BSD-2-clause",
+   1
+  ],
+  [
+   "BSD-3-clause or BSD-2-clause",
+   1
+  ],
+  [
+   "public-domain or MIT",
+   1
+  ],
+  [
+   "BSL-1.0 or Expat",
+   1
+  ],
+  [
+   "expat or GPL-2+",
+   1
+  ],
+  [
+   "Apache-2.0 or Boost-1.0 or Expat",
+   1
+  ],
+  [
+   "GPL-2 OR BSD-3-clause",
+   1
+  ],
+  [
+   "BSD-2-clause or CC0-1.0",
+   1
+  ],
+  [
+   "GPL-2+ OR MIT",
+   1
+  ],
+  [
+   "Expat or GPL-1+ or Artistic",
+   1
+  ],
+  [
+   "Apache-2.0 or GPL-3+",
+   1
+  ],
+  [
+   "BSD-2-Clause or Apache-2.0",
+   1
+  ],
+  [
+   "Apache-2.0 or CC0-1.0",
+   1
+  ],
+  [
+   "MIT or GPL-2 or Apache-2.0",
+   1
+  ],
+  [
+   "AFL-1.1 or BSD-3-Clause",
+   1
+  ],
+  [
+   "BSD-3-clause or OpenSSL",
+   1
+  ],
+  [
+   "Expat or Boost",
+   1
+  ],
+  [
+   "Apache-2 and BSD-2-clause",
+   1
+  ],
+  [
+   "BSD-3-clause or BSL-1",
+   1
+  ],
+  [
+   "BSD-3-clause or ISC or public-domain",
+   1
+  ],
+  [
+   "Apache-2.0 and BSD-2-Clause",
+   1
+  ],
+  [
+   "Apache-2.0 or Artistic-2 or BSD-3-clause or GPL-3 or Expat or MPL-2.0",
+   1
+  ],
+  [
+   "CC0-1.0 or Apache-2.0 or Apache-2.0-with-LLVM-Exceptions",
+   1
+  ],
+  [
+   "MIT or Apache-2.0 or 0BSD or CC0-1.0 or CDDL-1.0 or MIT-0 or Unlicense or WTFPL",
+   1
+  ],
+  [
+   "Zlib or Apache-2.0 or MIT",
+   1
+  ],
+  [
+   "MIT and BSD-3-Clause",
+   1
+  ],
+  [
+   "Apache-2.0 or Expat or Zlib",
+   1
+  ],
+  [
+   "GPL-2+ or ISC",
+   1
+  ],
+  [
+   "MPL-2.0 or Expat",
+   1
+  ],
+  [
+   "GPL-3+ or Apache-2.0",
+   1
+  ],
+  [
+   "Expat OR GPL-2+ OR BSD-3",
+   1
+  ],
+  [
+   "Apache-2.0 OR GPL-2.0+",
+   1
+  ],
+  [
+   "LGPL-2.1 OR BSD-2-Clause",
+   1
+  ],
+  [
+   "CC0-1.0 or OpenSSL or Apache-2.0",
+   1
+  ]
+ ],
+ "jsonl_sha256": "07b5744b25cc28d525bd250b259ceaa6e8d5ba5bbe7a91daa254144a61ccdeb0",
+ "koken_sha256": "cc37a7294f51c43df205aad91deac9a9f25143311c6294e00c76686bc1a2d08e"
+}

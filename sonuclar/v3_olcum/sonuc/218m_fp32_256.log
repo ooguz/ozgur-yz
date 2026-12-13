@@ -1,0 +1,4 @@
+parametre: 218,580,992  adım başına token: 131,072  bf16: False  sdpa: math
+{"adim": 299, "kayip": 6.088049113750458, "kayip_hex": "0x1.85a298c000000p+2", "lr": 8.999999999999999e-05, "dogrulama_kaybi": 6.0438488006591795}
+{"isinma_adim": 50, "olculen_adim": 250, "sn_adim": 20.903127509117127, "token_sn": 6270.449239848512, "tepe_ayrilan_GB": 16.518712832, "tepe_ayrilmis_GB": 17.226006528}
+ağırlık özeti: 00c97c7f23c01373b1e9694bf60482441b46520166711927de85fd56ee5d1a97

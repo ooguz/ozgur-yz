@@ -1,0 +1,298 @@
+{
+  "surum": "v2_test 2026-11-09",
+  "indirme_tarihi": "2026-11-09",
+  "kural": "Yalnız lisansı okunabilen ve bu lisansla dağıtılan birincil kaynaklar; NC/ND yok; Hugging Face jetonu kullanılmadı.",
+  "veri_setleri": {
+    "piqa": {
+      "lisans": "AFL-3.0",
+      "lisans_kaynagi": "https://raw.githubusercontent.com/ybisk/ybisk.github.io/master/piqa/data/README.md (\"License: Academic Free License (AFL) v. 3.0\")",
+      "bolum": "validation",
+      "dosyalar": [
+        {
+          "dosya": "piqa/valid.jsonl",
+          "url": "https://yonatanbisk.com/piqa/data/valid.jsonl",
+          "sha256": "93503cc97c679e459b065c3d13e848282e44b2a25213985bed3e5d458abef72d",
+          "bayt": 495929
+        },
+        {
+          "dosya": "piqa/valid-labels.lst",
+          "url": "https://yonatanbisk.com/piqa/data/valid-labels.lst",
+          "sha256": "b4192dc3a2a0363d9d60ccf79800cbbe2f32ebb17726efdde6970e0b8131bceb",
+          "bayt": 3676
+        },
+        {
+          "dosya": "piqa/README.md",
+          "url": "https://raw.githubusercontent.com/ybisk/ybisk.github.io/master/piqa/data/README.md",
+          "sha256": "e292aa5550a089e090cc82131d53e917bc69d46be7230dca8bcc9b4933b48327",
+          "bayt": 1215
+        }
+      ]
+    },
+    "arc_easy": {
+      "lisans": "CC-BY-SA-4.0",
+      "lisans_kaynagi": "https://huggingface.co/datasets/allenai/ai2_arc (veri kartı license: cc-by-sa-4.0; jetonsuz, kapısız)",
+      "bolum": "test",
+      "not": "AI2'nin ARC-V1-Feb2018.zip dosyası soruların yanında 'solely for non-commercial research' koşullu ARC Corpus'u da içerdiği için kullanılmadı ve silindi. Sorular parquet'in JSON satır API'sinden alındı; 2376 satır zip'teki ARC-Easy-Test.jsonl ile kimlik, soru, seçenek ve yanıt bakımından birebir aynı çıktı (karşılaştırma yapıldı).",
+      "dosyalar": [
+        {
+          "dosya": "arc/ARC-Easy-test.parquet",
+          "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/main/ARC-Easy/test-00000-of-00001.parquet",
+          "sha256": "4160597d618ae851c7eb04e281574f3f654776216ac6b6641588d64527b47177",
+          "bayt": 346257,
+          "not": "sha256 HF LFS oid ile aynı; pyarrow kurulu olmadığı için okunmadı, yalnız kayıt"
+        },
+        {
+          "dosya": "arc/hf_ai2_arc_README.md",
+          "url": "https://huggingface.co/datasets/allenai/ai2_arc/raw/main/README.md",
+          "sha256": "4a293e352253d771604725c978adcea71ee6504e89ed40e1cb0024ecafa9b37e",
+          "bayt": 9001
+        },
+        {
+          "dosya": "arc/rows/0000.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=0&length=100",
+          "sha256": "f48fecdd46351656ef9d2f1ed0dd2f2a23d21f3a2b8554369994da542e4efd62",
+          "bayt": 36913
+        },
+        {
+          "dosya": "arc/rows/0100.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=100&length=100",
+          "sha256": "1716fecf737e84adef31c5e8af94a5ced4d2b0fdddabd621a9e97542d8f72e6a",
+          "bayt": 37491
+        },
+        {
+          "dosya": "arc/rows/0200.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=200&length=100",
+          "sha256": "42176892639cdcab359bfdb71747c2ded12273f696a07befa82682116598e816",
+          "bayt": 36895
+        },
+        {
+          "dosya": "arc/rows/0300.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=300&length=100",
+          "sha256": "41e1c6b593b276e6dc2a3309e1ee8428fd54f4281f784dfa72ca48829d188ffb",
+          "bayt": 35875
+        },
+        {
+          "dosya": "arc/rows/0400.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=400&length=100",
+          "sha256": "7c82e2bde77b30a17dccf655e9acfaafba76c0d00f0c05332b3e0714981f1cae",
+          "bayt": 36690
+        },
+        {
+          "dosya": "arc/rows/0500.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=500&length=100",
+          "sha256": "ccdec25cffe726d40b56bb248ce0edfbd4ee5c5106eeb021220f829c8d425e85",
+          "bayt": 37555
+        },
+        {
+          "dosya": "arc/rows/0600.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=600&length=100",
+          "sha256": "2136a93cecae244f059d490e215c9978f81504addf37b6c5864bdafda8af351f",
+          "bayt": 36340
+        },
+        {
+          "dosya": "arc/rows/0700.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=700&length=100",
+          "sha256": "238b519f51d8bd4bfc9499049939902d8636a7208ee9238be67afe9d2c784a74",
+          "bayt": 37055
+        },
+        {
+          "dosya": "arc/rows/0800.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=800&length=100",
+          "sha256": "ff281a27579e260dc471cdc54fb5caf1cd9472524c9a8de60f957d27ca2fbae6",
+          "bayt": 37426
+        },
+        {
+          "dosya": "arc/rows/0900.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=900&length=100",
+          "sha256": "b20c40094531a34cbecd9472aa39060a46eceb2c1908d415743d7b4d0b69aa98",
+          "bayt": 39257
+        },
+        {
+          "dosya": "arc/rows/1000.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=1000&length=100",
+          "sha256": "f8d487c0a0120d947c1dec7cac4827c79c711d1a5c0d10ed9d9ffdd55a0f9609",
+          "bayt": 36732
+        },
+        {
+          "dosya": "arc/rows/1100.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=1100&length=100",
+          "sha256": "ca7b2c01e8dc80e9fd765f8caadbe6a909e267521fb917e9e63ce40a069b54ac",
+          "bayt": 36038
+        },
+        {
+          "dosya": "arc/rows/1200.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=1200&length=100",
+          "sha256": "d62cc6bf63cbcad695a129d8b110ff309c9c13b62f5f660415fe3790a083bbac",
+          "bayt": 37697
+        },
+        {
+          "dosya": "arc/rows/1300.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=1300&length=100",
+          "sha256": "411a5eef51e7f87e7f0f455169afa8446b6fa556b4ed9a4a5ca5d58d321a048f",
+          "bayt": 36992
+        },
+        {
+          "dosya": "arc/rows/1400.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=1400&length=100",
+          "sha256": "b3a74ff01f18ae1fd521d22d79d3690f55a74933ff6ad197cffccaafeaf6c6c7",
+          "bayt": 37432
+        },
+        {
+          "dosya": "arc/rows/1500.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=1500&length=100",
+          "sha256": "e5f88b82d3d53083b0319e60c025d27266d60a3eb7ac70a98e9ff0ac0ddf4acc",
+          "bayt": 35809
+        },
+        {
+          "dosya": "arc/rows/1600.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=1600&length=100",
+          "sha256": "96d7802bfdb3242e4a27e650a245753be49b72ff88385dea125c5129244d26ba",
+          "bayt": 36574
+        },
+        {
+          "dosya": "arc/rows/1700.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=1700&length=100",
+          "sha256": "40741054a3dff88f5284593c7c6a24f1fb0c88f4c2ed0fc01d9d3b10300f3fa8",
+          "bayt": 38319
+        },
+        {
+          "dosya": "arc/rows/1800.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=1800&length=100",
+          "sha256": "a1eb9daa58455c66b92603ab8b32e5662f8499061fa181a5d815b2573ef7f167",
+          "bayt": 35237
+        },
+        {
+          "dosya": "arc/rows/1900.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=1900&length=100",
+          "sha256": "231f5bdb5098eee70111b3786e50c8774579f102d032db0f5c0f0471acf9fa6e",
+          "bayt": 35496
+        },
+        {
+          "dosya": "arc/rows/2000.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=2000&length=100",
+          "sha256": "8ea55bb615e2248b4b92760118479422fab67dfaaede1e4035cc395bd6a1136d",
+          "bayt": 36005
+        },
+        {
+          "dosya": "arc/rows/2100.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=2100&length=100",
+          "sha256": "52c3e982708d9b35b153f5ce45a5381655aa873883ca353a159bd9c13d1181d3",
+          "bayt": 34798
+        },
+        {
+          "dosya": "arc/rows/2200.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=2200&length=100",
+          "sha256": "a3d4fb3e48f3b901161681eb5ae0f7032a09d653d952be980d56d342910af9d3",
+          "bayt": 37131
+        },
+        {
+          "dosya": "arc/rows/2300.json",
+          "url": "https://datasets-server.huggingface.co/rows?dataset=allenai/ai2_arc&config=ARC-Easy&split=test&offset=2300&length=100",
+          "sha256": "ad4a4baf6db17a1beae3d18abbd3e99ceab9fbd8fbe0e1369236405feb9b528c",
+          "bayt": 26952
+        },
+        {
+          "dosya": "arc/ARC-Easy-test.hf.jsonl",
+          "url": "(türetilmiş: rows/*.json satırları sırayla, her satır bir JSON)",
+          "sha256": "874354cf372667530bd6cbd2d78dca2d657c5e2e746f53cf01d1e9d3a90cbc3d",
+          "bayt": 795357
+        }
+      ]
+    },
+    "lambada": {
+      "lisans": "CC-BY-4.0",
+      "lisans_kaynagi": "https://zenodo.org/api/records/2630551 (metadata.license.id = cc-by-4.0)",
+      "bolum": "test",
+      "not": "Özgün LAMBADA (Paperno vd. 2016), OpenAI'nin ön işlediği sürüm değil; metin özgün kaynaktaki gibi boşlukla ayrılmış tokenlar içerir.",
+      "dosyalar": [
+        {
+          "dosya": "lambada/lambada-dataset.tar.gz",
+          "url": "https://zenodo.org/records/2630551/files/lambada-dataset.tar.gz?download=1",
+          "sha256": "8fbe499096ddbdcbbd0cac406861b5026fb451d15b8fe04e0e4f3d082f2ad5d7",
+          "bayt": 334527694
+        },
+        {
+          "dosya": "lambada/lambada_test_plain_text.txt",
+          "url": "(lambada-dataset.tar.gz içinden)",
+          "sha256": "4ab6062b68422bf2e83653d367c9765d42404f7ec21b8b59b6518b45606aaef2",
+          "bayt": 1755107
+        },
+        {
+          "dosya": "lambada/zenodo_record_2630551.json",
+          "url": "https://zenodo.org/api/records/2630551",
+          "sha256": "0478e9c4fca09d0768d5a51e52a2343ee58dde04a73c7489b60f7a7191eeda0f",
+          "bayt": 5991
+        }
+      ]
+    },
+    "xcopa_tr": {
+      "lisans": "CC-BY-4.0",
+      "lisans_kaynagi": "https://raw.githubusercontent.com/cambridgeltl/xcopa/master/LICENSE.md (GitHub spdx: CC-BY-4.0)",
+      "bolum": "test",
+      "dosyalar": [
+        {
+          "dosya": "xcopa/test.tr.jsonl",
+          "url": "https://raw.githubusercontent.com/cambridgeltl/xcopa/master/data/tr/test.tr.jsonl",
+          "sha256": "1f0152af30bb46acccd0db14ecfe29014c1770c09b0af9b377e15bb4837178ec",
+          "bayt": 97908
+        },
+        {
+          "dosya": "xcopa/val.tr.jsonl",
+          "url": "https://raw.githubusercontent.com/cambridgeltl/xcopa/master/data/tr/val.tr.jsonl",
+          "sha256": "879848162ac5f614f4569c99d37e03bb66034c27684968643371c6c9662bc812",
+          "bayt": 19873,
+          "not": "indirildi, puanlamada kullanılmadı"
+        },
+        {
+          "dosya": "xcopa/LICENSE.md",
+          "url": "https://raw.githubusercontent.com/cambridgeltl/xcopa/master/LICENSE.md",
+          "sha256": "cbd5af318286b74656f145dff5091907cc23d6d8c9ad09e0291ec2497792ba41",
+          "bayt": 19051
+        }
+      ]
+    },
+    "belebele": {
+      "lisans": "CC-BY-SA-4.0",
+      "lisans_kaynagi": "https://raw.githubusercontent.com/facebookresearch/belebele/main/README.md ('The Belebele dataset is licensed under ... LICENSE_CC-BY-SA4.0'); zip içinde de LICENSE_CC-BY-SA4.0 var. CC-BY-NC lisanslı eğitim kümesi kullanılmadı.",
+      "bolum": "test",
+      "dosyalar": [
+        {
+          "dosya": "belebele/Belebele.zip",
+          "url": "https://dl.fbaipublicfiles.com/belebele/Belebele.zip",
+          "sha256": "c645e750e111404806751509b5aa3f808a01e6029cd225d37e966dc694aca9e4",
+          "bayt": 28486996
+        },
+        {
+          "dosya": "belebele/tur_Latn.jsonl",
+          "url": "(Belebele.zip içinden Belebele/tur_Latn.jsonl)",
+          "sha256": "0a592307498d7999eb7be60b7ac3a037545b6ce400f85c61bdb1b88b790e4567",
+          "bayt": 1108518
+        },
+        {
+          "dosya": "belebele/eng_Latn.jsonl",
+          "url": "(Belebele.zip içinden Belebele/eng_Latn.jsonl)",
+          "sha256": "15af884c2b5994fdc71199e79d553a1864b08ce1b31894aa87f6be925a064a31",
+          "bayt": 836071
+        },
+        {
+          "dosya": "belebele/LICENSE_CC-BY-SA4.0",
+          "url": "https://raw.githubusercontent.com/facebookresearch/belebele/main/LICENSE_CC-BY-SA4.0",
+          "sha256": "1a6412be305196953f3217ce64b4a11c502107efd0910bde13f5c654e740e86d",
+          "bayt": 65471
+        },
+        {
+          "dosya": "belebele/README.md",
+          "url": "https://raw.githubusercontent.com/facebookresearch/belebele/main/README.md",
+          "sha256": "f7a9aead9af9056c96837eeb8eafa301ec37a4512e52520f1c3d7903b69ce145",
+          "bayt": 15476
+        }
+      ]
+    },
+    "hellaswag": {
+      "lisans": "MIT (beyan)",
+      "durum": "ATLANDI",
+      "not": "Birincil kaynak github.com/rowanz/hellaswag 2026-11-09'da HTTP 451 veriyor; GitHub API: 'Repository access blocked', reason dmca, 2026-09-14. Lisans dosyası okunamadı; ikincil kopyalar kullanılmadı.",
+      "dosyalar": []
+    }
+  }
+}

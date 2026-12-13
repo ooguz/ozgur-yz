@@ -1,0 +1,1 @@
+dogrula/debian: ~/odak/veri_v3_hazir (x5) çıktılarına sabit bağ; yeniden yapılmadı

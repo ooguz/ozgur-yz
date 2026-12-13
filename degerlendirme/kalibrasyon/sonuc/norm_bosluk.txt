@@ -1,0 +1,3 @@
+piqa n 1838 ascii_disi_madde 32 norm_bayt 0.6262241566920566 norm_karakter_bosluksuz 0.6251360174102285
+arc_easy n 2376 ascii_disi_madde 9 norm_bayt 0.39941077441077444 norm_karakter_bosluksuz 0.3947811447811448
+(bayt yerine baştaki boşluk dahil karakter uzunluğu: 0.6262241566920566 / 0.39941077441077444, bayt ile aynı)

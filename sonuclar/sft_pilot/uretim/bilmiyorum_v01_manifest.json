@@ -1,0 +1,89 @@
+{
+  "surum": "0.1",
+  "yontem": "program",
+  "tohum": 20261124,
+  "ornek": 500,
+  "tur_dagilimi": {
+    "kisi": 90,
+    "yer": 65,
+    "eser": 60,
+    "kavram": 45,
+    "gelecek": 75,
+    "guncel": 60,
+    "kisisel": 55,
+    "eksik": 20,
+    "en": 30
+  },
+  "sayac": {
+    "yineleme": 451,
+    "cakisma": 0,
+    "cevap_tekrar": 6
+  },
+  "farkli_cevap": 460,
+  "lisans": "CC0-1.0",
+  "ad_denetimi": {
+    "dokum": "trwiki-20251229-cirrussearch-content.json.gz",
+    "dokum_sha256": "1a109a5c7c0a6d94107c3e39795c2d57e7857ec2237dd3ee0fc29c16f32b9dae",
+    "madde": 657578,
+    "vikiveri": {
+      "varliklar.jsonl.gz": "7ebf07abb8ea2d5da2373c032cdd8d76bd5e4c26bd09f9f46376482ab1b66f9a",
+      "etiketler.jsonl.gz": "42b3bcbca5c673d38a95017cdfe2f09a78df366f0da347cd5eb1bbfef92258d5"
+    },
+    "aday": {
+      "soyad": 240,
+      "yer": 150,
+      "kavram": 120,
+      "eser": 108
+    },
+    "elenen_aday": 0,
+    "onbellek_sha256": "dbb35b54ec0c5ffafbb1489c83f1220d5e3c326b8d33aa749110ca933abfe3c0"
+  },
+  "degerlendirme_dosyalari": {
+    "sonraki_cumle_en.jsonl": {
+      "satir": 497,
+      "sha256": "da9facc3429581d8e83ad900c9f44c926419a45bb65d85479f481f90a0b232f5"
+    },
+    "sonraki_cumle_tr.jsonl": {
+      "satir": 494,
+      "sha256": "00d449691630778c426c23a2312b029309d8ce43cdf8963bfa910cfd2abfcb0b"
+    },
+    "sozluk_bosluk_en.jsonl": {
+      "satir": 500,
+      "sha256": "d0d6dfdbb03c9a90b3b89fb14ba1787bf67b492fe7f6700fc1b37fd136434936"
+    },
+    "sozluk_bosluk_tr.jsonl": {
+      "satir": 500,
+      "sha256": "42f1bea0743dce5486d452f176daca54c2e217b10034da7ff39bb7e6293f4173"
+    },
+    "ud_morfoloji_tr.jsonl": {
+      "satir": 921,
+      "sha256": "fcbde50f57cdf5c7b5afdea75a8678dec89efdfe579c5f86cd5f58c559965ac2"
+    },
+    "belebele_en.jsonl": {
+      "satir": 900,
+      "sha256": "b8e4864bd29aa1da83a263dfb920f16b47a0fdc67b1a98fbef9a81320131a0f3"
+    },
+    "belebele_tr.jsonl": {
+      "satir": 900,
+      "sha256": "ee621a54954cd8a350d422043af9da9cc377bc38edfb9fdef37145bdf571ad6d"
+    },
+    "tur_Latn.jsonl": {
+      "satir": 900,
+      "sha256": "0a592307498d7999eb7be60b7ac3a037545b6ce400f85c61bdb1b88b790e4567"
+    },
+    "eng_Latn.jsonl": {
+      "satir": 900,
+      "sha256": "15af884c2b5994fdc71199e79d553a1864b08ce1b31894aa87f6be925a064a31"
+    },
+    "test.tr.jsonl": {
+      "satir": 500,
+      "sha256": "1f0152af30bb46acccd0db14ecfe29014c1770c09b0af9b377e15bb4837178ec"
+    },
+    "val.tr.jsonl": {
+      "satir": 100,
+      "sha256": "879848162ac5f614f4569c99d37e03bb66034c27684968643371c6c9662bc812"
+    }
+  },
+  "kod_sha256": "44d08e77cf4b46a839ddc78afe44fd575a78c655dcb1a58761a9545ec579736b",
+  "cikti_sha256": "4abcd05dd9cb333de8d06a1199f8703ac7c07d89333894aa256314d47ad52c64"
+}

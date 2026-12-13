@@ -1,0 +1,12 @@
+v1 deneme modeli (10 katman, d=384, 16k BPE, 24.135.168 parametre, 100.000 adım), Z240, egit v1.1 + v1.2 --devam (96.000. adımdan)
+Son doğrulama kaybı (karışık val.bin): 3,4043 nat/token
+Dil bazında (val_tr/val_en'in ilk 20 MB'ı, 100 rastgele pencere, tohum 7):
+  tr: 3,1844 nat/token, 3,491 bayt/token -> 0,9122 nat/bayt (1,316 bit/bayt)
+  en: 3,3961 nat/token, 3,694 bayt/token -> 0,9194 nat/bayt (1,326 bit/bayt)
+Elektrik kesintisi (16 Ekim 23:47, adım ~97.500) sonrası 96.000. adımdan sürdürüldü; 96.499, 96.999 ve 97.499. adımlarda
+kayıp ve doğrulama kaybı kesilen koşuyla tam float hassasiyetinde aynı.
+
+Tekrarlanabilirlik kontrolü (17 Ekim 2026, Z240):
+  config_v1 ile 100 adım x2: ikisi de 98468864f790e9dbc150b3628de413136dc613b80cd8bd1b92251381d4b9ff50
+  96.000. adım kontrol noktasından 100.000'e ayrı klasörde yeniden sürdürme: 824cbea836d9424ffc246c00021bb6a1cfd5f3ddfe47c80efce854c1709a59d6
+    (ana koşuyla aynı); 96.000-99.999 adımlarının log.jsonl satırları (4.000) bayt bayt aynı.

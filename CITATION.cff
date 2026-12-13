@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Bu yazılımı ya da modelleri kullanırsanız lütfen aşağıdaki gibi atıf yapın. / If you use this software or the models, please cite it as below."
+title: "Özgür Yapay Zeka: tekrarlanabilir, özgür bir Türkçe/İngilizce dil modeli"
+type: software
+authors:
+  - family-names: "Oğuz"
+    given-names: "Özcan"
+    affiliation: "Independent Researcher"
+    email: "ozcan@oyd.org.tr"
+repository-code: "https://github.com/ooguz/ozgur-yz"
+url: "https://ozguryz.org.tr"
+license: GPL-3.0-or-later
+date-released: "2026-12-13"
+keywords:
+  - "free software"
+  - "reproducibility"
+  - "language model"
+  - "Turkish"

@@ -1,0 +1,16 @@
+Adım 2 notları (21 Ekim 2026, Z240, torch 2.14.1+cpu, MKL 2024.2):
+- MKL_ENABLE_INSTRUCTIONS=AVX ayarında MKL uyarı veriyor: "AVX enabled only processors has been deprecated ... will use SSE4.2 instead".
+  Yani test edilen yol AVX değil SSE4.2.
+- 16 koşunun ilk 15'i aynı özeti verdi: 959f380ce0fc4321be4997e4d0c83b41b7ebf05dd522e099983091cfed41f046 (doğrulama kaybı 2.863036775588989).
+  Varsayılan (AVX2) yolun referansı 1510dc33... ile farklı; sapma (çoğunluktan farklı özet) görülmedi.
+- 16. koşu ve sonraki yeniden denemeler SIGILL (çıkış 132) ile öldü: ilk AdamW adımında.
+- gdb (adim2_sigill_gdb.log): çöken komut
+    vmovups 0x...(%rip),%zmm5   <vssqrt_data_avx512>   mkl_vml_kernel_sSqrt_Z0HAynn+154 (libtorch_cpu.so)
+  yani MKL VML sqrt, AVX-512 (Z0) çekirdeğine yönlendirilmiş; Xeon E3-1245 v6'da AVX-512 yok.
+  Bu, ilk çağrıdaki tembel kod yolu seçim yarışının yanlış komut kümesine bile gidebildiğini gösteriyor.
+- SIGILL oranı, 3 adımlık koşu, threads=4, 20'şer deneme:
+    varsayılan (AVX2), ısıtmasız:        0/20
+    MKL_ENABLE_INSTRUCTIONS=AVX, ısıtmasız: 4/20
+    MKL_ENABLE_INSTRUCTIONS=SSE4_2, ısıtmasız: 2/20
+    MKL_ENABLE_INSTRUCTIONS=SSE4_2, ısıtmalı (v1.2): 0/20
+- Adım 2, 15 tamamlanan koşuyla kapatıldı.

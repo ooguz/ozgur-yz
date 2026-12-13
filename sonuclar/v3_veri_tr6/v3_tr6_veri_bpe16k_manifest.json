@@ -1,0 +1,451 @@
+{
+ "surum": "v3-tr6",
+ "tohum": 20261109,
+ "tr_tekrar": 6,
+ "debian_token_payi": 0.09624,
+ "bpe_merges_sha256": "e9ddd10d56bd83c828095b93a636a2d12dfbdd6bd2aea64cfe26970e1cefdc55",
+ "bpe_json_sha256": "31b82686712488735b69089fc8dcb0a4d443f5d439920a0d8574b4bde9d1571d",
+ "dosyalar": {
+  "train.bin": {
+   "token": 21543925407,
+   "bayt": 43087850814,
+   "sha256": "3acf0a75dc8df5d31b71d02cc0b62ace90765a65796b529cde27bcc46d493456",
+   "kategori_token": {
+    "tr": 3609961656,
+    "en": 13921558624,
+    "diger": 1707686274,
+    "paralel": 34495505,
+    "kod": 2270223348
+   },
+   "kaynak_token": {
+    "v2:trwiki": 1611994878,
+    "v2:trwikisource": 128552526,
+    "v2:trwiktionary": 181957608,
+    "v2:trwikibooks": 9645006,
+    "v2:trwikiquote": 26431404,
+    "v2:trwikinews": 3539700,
+    "v2:trwikivoyage": 1510578,
+    "v2:enwiki": 6411009261,
+    "v2:enwikisource": 1673121660,
+    "v2:enwiktionary": 859585588,
+    "v2:enwikibooks": 187467827,
+    "v2:enwikiquote": 139066301,
+    "v2:enwikinews": 16248438,
+    "v2:enwikivoyage": 84543790,
+    "v2:python-docs-tr": 1114680,
+    "v2:cpython": 4270597,
+    "v2:postgres": 1960964,
+    "v2:rust-book": 455466,
+    "v2:golang-website": 1928035,
+    "v2:mdn-content": 17756975,
+    "v2:php-doc-en": 3521003,
+    "v2:osbooks-statistics": 521519,
+    "v2:osbooks-introduccion-estadistica-bundle": 1179872,
+    "v2:osbooks-precalculo": 1075933,
+    "v2:osbooks-fisica-universitaria-bundle": 2186146,
+    "v2:osbooks-fizyka-bundle": 3047398,
+    "v2:libretexts-bio": 20200033,
+    "v2:libretexts-biz": 14993836,
+    "v2:libretexts-chem": 15943574,
+    "v2:libretexts-eng": 11485251,
+    "v2:libretexts-espanol": 112559975,
+    "v2:libretexts-geo": 3721570,
+    "v2:libretexts-human": 43137714,
+    "v2:libretexts-k12": 246243,
+    "v2:libretexts-math": 25542019,
+    "v2:libretexts-med": 20787278,
+    "v2:libretexts-phys": 11742049,
+    "v2:libretexts-socialsci": 38845000,
+    "v2:libretexts-stats": 7297290,
+    "v2:libretexts-workforce": 6391737,
+    "v2:parlamint-tr": 554697402,
+    "v3:mevzuat": 505816956,
+    "v3:rg": 581438328,
+    "v3:standardebooks": 164088974,
+    "v3:gutenberg": 5722155975,
+    "v3:opus": 34495505,
+    "v3:metamath": 29080403,
+    "v3:mathlib4": 43990970,
+    "v3:afp": 123805401,
+    "v3:common-voice": 3262590,
+    "v3:laravel-docs": 1159607,
+    "debian": 2073346574
+   }
+  },
+  "val.bin": {
+   "token": 185665286,
+   "girdi": "val.txt",
+   "girdi_bayt": 627398994,
+   "girdi_sha256": "880b032e57701a2f26107379fd4e5ce9f0a3c4ef955c589389b5635aa087afc4",
+   "bayt": 371330572,
+   "sha256": "24fbc3f1c9f6dc51ee29f9eca73c19c3cfa83656f2c3d315102600296c40b49a"
+  },
+  "val_diger.bin": {
+   "token": 17183382,
+   "girdi": "val_diger.txt",
+   "girdi_bayt": 44714424,
+   "girdi_sha256": "68613dc5fbbdd05b92490e67d4ccdb9bcb315d084f802d237fb48965b3b612c7",
+   "bayt": 34366764,
+   "sha256": "f343183a9aef8841754f8ad38495f4a5eaa9e308761affd56ace4c4ceab8fe8e"
+  },
+  "val_en.bin": {
+   "token": 139639607,
+   "girdi": "val_en.txt",
+   "girdi_bayt": 501633653,
+   "girdi_sha256": "f2be9f676fd66073dc0188416c6edbdb1be246922fecc5341bd256fd0ab2a0fc",
+   "bayt": 279279214,
+   "sha256": "0b9f894b6f7f4252867260fc29049c8ae540358d435990784c3816c85e6d4402"
+  },
+  "val_kod.bin": {
+   "token": 22444483,
+   "girdi": "val_kod.txt",
+   "girdi_bayt": 56840137,
+   "girdi_sha256": "966bfe59fe54c8667c33719aaa013bead5fd13373e898a65a8a443b108fdc479",
+   "bayt": 44888966,
+   "sha256": "2e6e8518022f5070bf5109ba64e44858f120e3150719b8f8f78d895fb8f6655d"
+  },
+  "val_paralel.bin": {
+   "token": 373353,
+   "girdi": "val_paralel.txt",
+   "girdi_bayt": 1309814,
+   "girdi_sha256": "c3143454ebda4643fa8d8d190237ad21ab8cf9fe5203a4a8cd82002657e2b93d",
+   "bayt": 746706,
+   "sha256": "8376c6b7df0cb231db03fd734d820eead087548430dbc46abf7610387fea04fa"
+  },
+  "val_tr.bin": {
+   "token": 6024461,
+   "girdi": "val_tr.txt",
+   "girdi_bayt": 22900966,
+   "girdi_sha256": "bbe7fe05fc3c2319573c1cca9e47a27e150a283dc0bd4bdea6d66e6c6a63de3f",
+   "bayt": 12048922,
+   "sha256": "4e5266a72c9bb5b1ef2b71e50574dc93bdb48591be8b7fdebc29c53415568849"
+  }
+ },
+ "pencereler": {
+  "egitim_ici": {
+   "dosya": "val.bin",
+   "n": 512,
+   "ctx": 256,
+   "tohum": 20261109,
+   "sha256": "50bc394ffb78452a53e2f0eb445c7281308aa9d1b5eda26419ebdac2e8ca0055",
+   "yontem": "default_rng(tohum).choice(len - ctx - 1, n, replace=False), sıralı, int64",
+   "numpy": "2.5.3"
+  },
+  "son_tr": {
+   "dosya": "val_tr.bin",
+   "n": 8192,
+   "ctx": 256,
+   "tohum": 20261109,
+   "sha256": "4061cde043716424ef917c78350b3406f68e41be49a54ee64265ddb41201bc5b",
+   "yontem": "default_rng(tohum).choice(len - ctx - 1, n, replace=False), sıralı, int64",
+   "numpy": "2.5.3"
+  },
+  "son_en": {
+   "dosya": "val_en.bin",
+   "n": 8192,
+   "ctx": 256,
+   "tohum": 20261109,
+   "sha256": "3c358811a46aae99cabb8d40d95d284b1a55ed5fdabf04b715ea6072a17f81ad",
+   "yontem": "default_rng(tohum).choice(len - ctx - 1, n, replace=False), sıralı, int64",
+   "numpy": "2.5.3"
+  },
+  "son_kod": {
+   "dosya": "val_kod.bin",
+   "n": 8192,
+   "ctx": 256,
+   "tohum": 20261109,
+   "sha256": "706d59f26b3a410de315da82070832338929133ed3abfff6b403db33c5dbab7a",
+   "yontem": "default_rng(tohum).choice(len - ctx - 1, n, replace=False), sıralı, int64",
+   "numpy": "2.5.3"
+  }
+ },
+ "kategori_token_payi": {
+  "tr": 0.1676,
+  "en": 0.6462,
+  "diger": 0.0793,
+  "paralel": 0.0016,
+  "kod": 0.1054
+ },
+ "kaynaklar": {
+  "v2:trwiki": {
+   "dosya": "veri_v2_birlesik/metin/trwiki.txt",
+   "sha256": "7cc8ba4945e04a0865586ac90f1ca9e26bff0752f76218824f32a3bd728a3c08",
+   "lisans": "CC BY-SA 4.0 (Wikimedia)"
+  },
+  "v2:trwikisource": {
+   "dosya": "veri_v2_birlesik/metin/trwikisource.txt",
+   "sha256": "441e1a2020f08f102d087764b7e5ce16e31b3fbfec14e71096572ab96f002b2c",
+   "lisans": "CC BY-SA 4.0 (Wikimedia)"
+  },
+  "v2:trwiktionary": {
+   "dosya": "veri_v2_birlesik/metin/trwiktionary.txt",
+   "sha256": "b269a3558930a1005dd4ab6cd6907c335084df75de8b69d2589d03a79dac394d",
+   "lisans": "CC BY-SA 4.0 (Wikimedia)"
+  },
+  "v2:trwikibooks": {
+   "dosya": "veri_v2_birlesik/metin/trwikibooks.txt",
+   "sha256": "706eae9ef1f32a64ba1bfb67c81a25844d773afa45de287bac512fcb456f284b",
+   "lisans": "CC BY-SA 4.0 (Wikimedia)"
+  },
+  "v2:trwikiquote": {
+   "dosya": "veri_v2_birlesik/metin/trwikiquote.txt",
+   "sha256": "6400cc0510fe8d0e511b4d79a2bdf0dd8917c82c421522e6a9061ac70b0cb15f",
+   "lisans": "CC BY-SA 4.0 (Wikimedia)"
+  },
+  "v2:trwikinews": {
+   "dosya": "veri_v2_birlesik/metin/trwikinews.txt",
+   "sha256": "b3b79ae4e3e315c0f3f6612ef13c01035d03f63f91877378f90707457a3bebcc",
+   "lisans": "CC BY-SA 4.0 (Wikimedia)"
+  },
+  "v2:trwikivoyage": {
+   "dosya": "veri_v2_birlesik/metin/trwikivoyage.txt",
+   "sha256": "af4955715b2fdc58cef26d4c665ea98f6bb23ef5a91a208bde293f8793dd16de",
+   "lisans": "CC BY-SA 4.0 (Wikimedia)"
+  },
+  "v2:enwiki": {
+   "dosya": "veri_v2_birlesik/metin/enwiki.txt",
+   "sha256": "da8189b3acac91f7bbc9070e3d38e392abc68f4fdd08ca2c1d6f8bdbae26fbb0",
+   "lisans": "CC BY-SA 4.0 (Wikimedia)"
+  },
+  "v2:enwikisource": {
+   "dosya": "veri_v2_birlesik/metin/enwikisource.txt",
+   "sha256": "bbcc49e09d025856d2c3f96671e8fa4a056a81a9fae5e845618681ed8c787ad3",
+   "lisans": "CC BY-SA 4.0 (Wikimedia)"
+  },
+  "v2:enwiktionary": {
+   "dosya": "veri_v2_birlesik/metin/enwiktionary.txt",
+   "sha256": "33233b92ff2cfe6b8571ab8015eb110304b03a8fa5ea8984586d2c54956aff6c",
+   "lisans": "CC BY-SA 4.0 (Wikimedia)"
+  },
+  "v2:enwikibooks": {
+   "dosya": "veri_v2_birlesik/metin/enwikibooks.txt",
+   "sha256": "b61bfd41a09df78001506f7f2efc37aa68517e1a23cb9531662b81c53b413b47",
+   "lisans": "CC BY-SA 4.0 (Wikimedia)"
+  },
+  "v2:enwikiquote": {
+   "dosya": "veri_v2_birlesik/metin/enwikiquote.txt",
+   "sha256": "9ee42dbf5b2153d38197eaf219dbfb31e051ca86a4a9f2329965c0b84c0bc71a",
+   "lisans": "CC BY-SA 4.0 (Wikimedia)"
+  },
+  "v2:enwikinews": {
+   "dosya": "veri_v2_birlesik/metin/enwikinews.txt",
+   "sha256": "8a37742a2df030bd620fad033873a3f5e699d30a1b2003a485b2c4db5bde5e83",
+   "lisans": "CC BY-SA 4.0 (Wikimedia)"
+  },
+  "v2:enwikivoyage": {
+   "dosya": "veri_v2_birlesik/metin/enwikivoyage.txt",
+   "sha256": "f54d7837403236c6206bb478687519913595427f49a6c86fcdca6226ac859d99",
+   "lisans": "CC BY-SA 4.0 (Wikimedia)"
+  },
+  "v2:python-docs-tr": {
+   "dosya": "veri_v2_birlesik/metin/python-docs-tr.txt",
+   "sha256": "79ec47dc7715bd2d80c5d7c0dab11bc3f8a6be42c47538177629ffc421daffcb",
+   "lisans": "PSF-2.0 (.po basliklari: 'same license as the Python package'); katki anlasmasi: katkilar CC0 olarak PSF'ye"
+  },
+  "v2:cpython": {
+   "dosya": "veri_v2_birlesik/metin/cpython.txt",
+   "sha256": "7efb03c29f05e3d770329bfe42430a6561126817fef2763d8edda56d471126ca",
+   "lisans": "PSF-2.0 (metin); kod ornekleri PSF-2.0 veya 0BSD"
+  },
+  "v2:postgres": {
+   "dosya": "veri_v2_birlesik/metin/postgres.txt",
+   "sha256": "cc0f5faaddde4fd54eb2efc26f277fc066ee034376a33e3fd4444e1e50c8f3bc",
+   "lisans": "PostgreSQL"
+  },
+  "v2:rust-book": {
+   "dosya": "veri_v2_birlesik/metin/rust-book.txt",
+   "sha256": "80982ca1f6d62fa13478928a0bdf8558efc6fc96b45f0c0e16d4be50cfbfb844",
+   "lisans": "MIT OR Apache-2.0"
+  },
+  "v2:golang-website": {
+   "dosya": "veri_v2_birlesik/metin/golang-website.txt",
+   "sha256": "628355647e5c572e0ebdcbc067fd8a0c2c7254d6d36afda3cc082f4afc25b535",
+   "lisans": "CC-BY-4.0 (icerik, 'Except as noted'), BSD-3-Clause (kod)"
+  },
+  "v2:mdn-content": {
+   "dosya": "veri_v2_birlesik/metin/mdn-content.txt",
+   "sha256": "ea252d7c706dbcc4fc538569bd4c4e341edabe5f5fef4bb81f738f68d873b17d",
+   "lisans": "CC-BY-SA-2.5 (duzyazi); kod: CC0-1.0 (20.08.2010 ve sonrasi), MIT (oncesi)"
+  },
+  "v2:php-doc-en": {
+   "dosya": "veri_v2_birlesik/metin/php-doc-en.txt",
+   "sha256": "0992876cd82a6f2e8755f67c07e82260d59a4dd9d7274e2673d86305b8f74280",
+   "lisans": "CC-BY-3.0 veya sonrasi"
+  },
+  "v2:osbooks-statistics": {
+   "dosya": "veri_v2_birlesik/metin/osbooks-statistics.txt",
+   "sha256": "829f27dc84965bb1d9600e9beeed2915663665e169fe480e9ce2438fe119f264",
+   "lisans": "CC-BY-4.0"
+  },
+  "v2:osbooks-introduccion-estadistica-bundle": {
+   "dosya": "veri_v2_birlesik/metin/osbooks-introduccion-estadistica-bundle.txt",
+   "sha256": "7a71e0474d347db9509a429203a8188557020b026a2084a72a42cd3f29b4a4cf",
+   "lisans": "CC-BY-4.0"
+  },
+  "v2:osbooks-precalculo": {
+   "dosya": "veri_v2_birlesik/metin/osbooks-precalculo.txt",
+   "sha256": "19cf38bcf8ded42dab51e49572b0241d4f602a3956e00d782b636c4e53637006",
+   "lisans": "CC-BY-4.0"
+  },
+  "v2:osbooks-fisica-universitaria-bundle": {
+   "dosya": "veri_v2_birlesik/metin/osbooks-fisica-universitaria-bundle.txt",
+   "sha256": "d1ddf438582f83864b02f12a58745fa8c0858b7d545c418fb5bda624ff1c0f6a",
+   "lisans": "CC-BY-4.0"
+  },
+  "v2:osbooks-fizyka-bundle": {
+   "dosya": "veri_v2_birlesik/metin/osbooks-fizyka-bundle.txt",
+   "sha256": "a21628a6079284e70f08e3c2a61ff6c1a1ee87cd5bbabddda795db5cae2c5288",
+   "lisans": "CC-BY-4.0"
+  },
+  "v2:libretexts-bio": {
+   "dosya": "veri_v2_birlesik/metin/libretexts-bio.txt",
+   "sha256": "d4038e6f0f0dde1f4cb34f477e1426c1e571a726679034c3c1da2fd91953b87d",
+   "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+  },
+  "v2:libretexts-biz": {
+   "dosya": "veri_v2_birlesik/metin/libretexts-biz.txt",
+   "sha256": "3757620a7fec13aa2e078434af93000c1020ebb32e4c19213b44f00fbf9377e6",
+   "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+  },
+  "v2:libretexts-chem": {
+   "dosya": "veri_v2_birlesik/metin/libretexts-chem.txt",
+   "sha256": "0a2887fa4e0d3f520dbcf2417ed95038a96dd97efb14bc5c2655a458a4a4bc43",
+   "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+  },
+  "v2:libretexts-eng": {
+   "dosya": "veri_v2_birlesik/metin/libretexts-eng.txt",
+   "sha256": "039b44e9d196f0680006a380078f11219cedfd34ad31fc5abd5887c8693ab9d9",
+   "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+  },
+  "v2:libretexts-espanol": {
+   "dosya": "veri_v2_birlesik/metin/libretexts-espanol.txt",
+   "sha256": "a75739180fe2586618a0b7493bd523666498de7c116f0197a0443a7c6ee7eb91",
+   "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+  },
+  "v2:libretexts-geo": {
+   "dosya": "veri_v2_birlesik/metin/libretexts-geo.txt",
+   "sha256": "d3a4b76e83a276060b9200db6e9441c43f8deebb62896c582926b86b9cd00795",
+   "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+  },
+  "v2:libretexts-human": {
+   "dosya": "veri_v2_birlesik/metin/libretexts-human.txt",
+   "sha256": "f68a5bfb860bf4d2ffe2e63a8545ae44f92452352e1e5585730d58874c55f493",
+   "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+  },
+  "v2:libretexts-k12": {
+   "dosya": "veri_v2_birlesik/metin/libretexts-k12.txt",
+   "sha256": "4df83917693a31bce3383722b6d6bef90880717282faff4146696bbf5a3b970f",
+   "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+  },
+  "v2:libretexts-math": {
+   "dosya": "veri_v2_birlesik/metin/libretexts-math.txt",
+   "sha256": "eddc7a7088e21be5cad88396f821d94973f7e3911aa14b45227b1154eec98155",
+   "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+  },
+  "v2:libretexts-med": {
+   "dosya": "veri_v2_birlesik/metin/libretexts-med.txt",
+   "sha256": "3e35ff95c74108e30286ea538a7bb45a2a5659cbfb26f583f6a75a065a8271d3",
+   "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+  },
+  "v2:libretexts-phys": {
+   "dosya": "veri_v2_birlesik/metin/libretexts-phys.txt",
+   "sha256": "269e1b4dd3ae9562f128e792e46a687e8c42a5436c12833eb28d55dd0254c72c",
+   "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+  },
+  "v2:libretexts-socialsci": {
+   "dosya": "veri_v2_birlesik/metin/libretexts-socialsci.txt",
+   "sha256": "17559f42a4ebc61a10bcdd2b55d6ded0a2881a7260abd51f8ede40297b9b0518",
+   "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+  },
+  "v2:libretexts-stats": {
+   "dosya": "veri_v2_birlesik/metin/libretexts-stats.txt",
+   "sha256": "2333bca11bf5534d0607c7ab0c95db66ff9c58c7561b7ebb3e1fbf1078d9b04f",
+   "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+  },
+  "v2:libretexts-workforce": {
+   "dosya": "veri_v2_birlesik/metin/libretexts-workforce.txt",
+   "sha256": "34480a9ce574187696df7aff2887b93d8fb2cc535d5f09da451b02dff4798f08",
+   "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+  },
+  "v2:parlamint-tr": {
+   "dosya": "veri_v2_birlesik/metin/parlamint-tr.txt",
+   "sha256": "4805b3276430cf33f3bc1d6bb14b68cb8d14a7456a7f03406155337d72a5855b",
+   "lisans": "CC BY 4.0"
+  },
+  "v3:mevzuat": {
+   "dosya": "veri_v2/v3_havuz/tekil_v3/son/mevzuat.jsonl",
+   "jsonl_sha256": "3779c47bf268d63731c9422d06a174fad005964af3bf152d4a81bb0c29540bc0",
+   "koken_sha256": "ca37cca8fb208b49242b5929b3ecccb08a434fbbb6b6ff5ed04561ddea483186",
+   "lisans": "köken dosyasında belge bazında"
+  },
+  "v3:rg": {
+   "dosya": "veri_v2/v3_havuz/tekil_v3/son/rg.jsonl",
+   "jsonl_sha256": "20d37ef152b7ed94c39f2349612de60ff61a8055acb337912dbd1c61c93c0a1d",
+   "koken_sha256": "21f1e806e7ca1150bfb9da7f377f63ad73c3c2bd4753751f10e0b16347d19574",
+   "lisans": "köken dosyasında belge bazında"
+  },
+  "v3:standardebooks": {
+   "dosya": "veri_v2/v3_havuz/tekil_v3/son/standardebooks.jsonl",
+   "jsonl_sha256": "f5fc5aa93d313ec8e1234ad7efc62719932e5666c28807a109d30562b6cbb974",
+   "koken_sha256": "2436fe79a93203db74df27638ca20f2dc61dd01821b42344b0e7cf0503d211c5",
+   "lisans": "köken dosyasında belge bazında"
+  },
+  "v3:gutenberg": {
+   "dosya": "veri_v2/v3_havuz/tekil_v3/son/gutenberg.jsonl",
+   "jsonl_sha256": "cf6c7636f5b1bb5ce9f179b0804966772363365b9e190cdcc3493886d3fbcecd",
+   "koken_sha256": "915401da4614397cdd857583102e11761103db334c62c2ec8e9d548b526787a7",
+   "lisans": "köken dosyasında belge bazında"
+  },
+  "v3:opus": {
+   "dosya": "veri_v2/v3_havuz/tekil_v3/son/opus.jsonl",
+   "jsonl_sha256": "d08e3c2b3f3dc05d55cd0523884ec1edc6070353c1c30624f390c0b7f1e0a6de",
+   "koken_sha256": "4a66c29b9b14ba9157dcf41d3c1a8fd9716620c52c9469e0bbbf48877438e690",
+   "lisans": "köken dosyasında belge bazında"
+  },
+  "v3:metamath": {
+   "dosya": "veri_v2/v3_havuz/tekil_v3/son/metamath.jsonl",
+   "jsonl_sha256": "fe7d2ee49380960368fd6a6f456a1f3f2f7aa7e81b5fc9e0efd2956a1a9ad2bf",
+   "koken_sha256": "f8908da50985c2ccead1002d64f6d0bae155d940b21859edf7d4947892f754e7",
+   "lisans": "CC0-1.0"
+  },
+  "v3:mathlib4": {
+   "dosya": "veri_v2/v3_havuz/tekil_v3/son/mathlib4.jsonl",
+   "jsonl_sha256": "3f0a1ec51c9aaf723bed36e17fb016c47f6ba7b57d0593cf81deb30524247000",
+   "koken_sha256": "d80bf3ae694d62b05b3110bdef7107bf319ee61b591f84c8922a80ef02e99ea0",
+   "lisans": "Apache-2.0"
+  },
+  "v3:afp": {
+   "dosya": "veri_v2/v3_havuz/tekil_v3/son/afp.jsonl",
+   "jsonl_sha256": "d876442ef33febf85ad113c72b907759a7f4d98e7100312eaba9e9b6e363e3de",
+   "koken_sha256": "b4e282a966b9dddadf65f01128f7c227594212a53f59c3687514afc56bf0435b",
+   "lisans": "girdi basina: BSD 1014, LGPL 26"
+  },
+  "v3:common-voice": {
+   "dosya": "veri_v2/v3_havuz/tekil_v3/son/common-voice.jsonl",
+   "jsonl_sha256": "5ce2d530ed64d90eaaa397903e6da138ffc83f64bca645e15ff6af8565ab8c81",
+   "koken_sha256": "0f3714b53f23a989eb0a70e8a55dce0e1cacbc96611bc97bf1fd1c0f5d7d9cef",
+   "lisans": "CC0-1.0 (cumleler; README 'server/data' bolumu). Depo kodu MPL-2.0"
+  },
+  "v3:laravel-docs": {
+   "dosya": "veri_v2/v3_havuz/tekil_v3/son/laravel-docs.jsonl",
+   "jsonl_sha256": "b96ffdaf7ec1f21475270924cae83ad9c329e1f1fc42355a311d3b4a970e6604",
+   "koken_sha256": "5507d2ceee933062d37735d9598fe99e557b4c9e309782117d07cfca2bbda3f5",
+   "lisans": "MIT"
+  },
+  "debian": {
+   "dosya": "veri_v3_hazir/debian_ornek.jsonl",
+   "sha256": "a04a99f28230e96a6bc4b60dc9546db747a3db5fd3941355a20c3c12dc0254db",
+   "koken_sha256": "69efdee4963e09dcf5302778774d82804818339750baa2ab9bddc272e3d5c776",
+   "lisans": "dosya bazında DEP-5 (köken sütun 5): apache-2, apache-2.0, bsd-2-clause, bsd-3-clause, cc0, cc0-1.0, expat, isc, mit"
+  }
+ },
+ "girdi_manifestleri": {
+  "v2_birlesik": "c242b0e79c3a02e64e375b597cd4ad0544f2ca108a18a72f34a569b68edf8274",
+  "v2_veri": "f45e50922ea44406d431b7a44704d0380176e436d54feb55b5e8137abc6e22fd",
+  "v3_son": "556ef8b27725aa48c09c5fd165fc56200ce3dc3fbbcedea0ca17d945efd4ccb7",
+  "v3_havuz": "d2b4b5d64a4990df09e88e2b57552bb7874b34901df80cf96a534a89e6482b58",
+  "debian": "a7089aade09a8dbb7d06d7a22bbbdef2cd17636cc8142cd27860df26a890498a"
+ },
+ "hazirla_ozet_sha256": "a1d91193c4fe9a52399fbc99304cab5a03a6e1c159bde96a7c4af50d65a120d3",
+ "debian_ozet_sha256": "fcb5bdc43d5994336a20e6ae66b531b9c90985330a57799c2d346b3656aba8fb"
+}

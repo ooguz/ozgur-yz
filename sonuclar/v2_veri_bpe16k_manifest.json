@@ -1,0 +1,85 @@
+{
+  "bpe_merges_sha256": "fcfbc8a4bc1f4594600ac3ae06c48ef73a88372d1adb1ef383a693828f9ff8cc",
+  "bpe_json_sha256": "8fab1de577b58ed7eb85cd4aa17f20d41ef58ed351df2bf51eba8c5af709235d",
+  "veri_manifest_sha256": "f45e50922ea44406d431b7a44704d0380176e436d54feb55b5e8137abc6e22fd",
+  "ayar_sha256": "e98c13f47f3c2f553821c4633bf7e01841b5436b1068756bd34f8683fa0455d2",
+  "dosyalar": {
+    "train.bin": {
+      "token": 11675959620,
+      "girdi_bayt": 42967843303,
+      "girdi_sha256": "229ecb343846aeae823a74833293f603b8ba64d8c192b33e580015c9c87da224",
+      "bayt": 23351919240,
+      "sha256": "4df79ae18c747794b9ece02af4ba43719363277e6839b5178b4176899c72c639"
+    },
+    "val.bin": {
+      "token": 101306090,
+      "girdi_bayt": 372556822,
+      "girdi_sha256": "445af1bfa95c65cb588089e55ba791df609b071ffeaca3e62784e8e14d81869a",
+      "bayt": 202612180,
+      "sha256": "52a0ea97580aeaffecf5ae6fca537e92f8ed186bae37c6df640f8251664fc44f"
+    },
+    "val_en.bin": {
+      "token": 96114862,
+      "girdi_bayt": 354179698,
+      "girdi_sha256": "9eb009e07909ed0de9b77ff64c927d94d67e2f8a6814784bb1f4c29bd773866c",
+      "bayt": 192229724,
+      "sha256": "a9e083efbecd7faa27504bb12341c2dd9e0e5d2e754fdd5c31d4ca38ff1919db"
+    },
+    "val_es.bin": {
+      "token": 1011476,
+      "girdi_bayt": 2749274,
+      "girdi_sha256": "5f69a46e7a23fbc690e63f5fcfabc5b35c4cf75099ca742b680601e0efcf2797",
+      "bayt": 2022952,
+      "sha256": "7328ba932773b51fca72536f84a8975e15110a61dd3954eb245f350d96ec8cba"
+    },
+    "val_pl.bin": {
+      "token": 15312,
+      "girdi_bayt": 30455,
+      "girdi_sha256": "40d22d87efac6c68ceb12902d13d0400b7561a463123227ec185df96c99d04a8",
+      "bayt": 30624,
+      "sha256": "05d73ad95cad9c35e67ba0a3d97b96d4bc97ea50f55f2573eb5b104b55bb2ff2"
+    },
+    "val_tr.bin": {
+      "token": 4164440,
+      "girdi_bayt": 15597395,
+      "girdi_sha256": "c265d7403c94c84cd54a6beedb317c53bbe57001ea0ec820d583287d27ab9a0a",
+      "bayt": 8328880,
+      "sha256": "64ac2037043ce7a8a9ebf03f069502175904abd753956eb5259cc79622d10bc3"
+    }
+  },
+  "pencereler": {
+    "egitim_ici": {
+      "dosya": "val.bin",
+      "n": 512,
+      "ctx": 256,
+      "token": 131072,
+      "tohum": 20261025,
+      "yontem": "default_rng(tohum).choice(len - ctx - 1, n, replace=False), sıralı, int64",
+      "numpy": "2.5.3",
+      "npy": "pencereler_egitim_ici.npy",
+      "sha256": "53b7e2f7c57d9fbfc9476455bf5f2234515dc9170bb171985885e0a3142d8b17"
+    },
+    "son_tr": {
+      "dosya": "val_tr.bin",
+      "n": 8192,
+      "ctx": 256,
+      "token": 2097152,
+      "tohum": 20261025,
+      "yontem": "default_rng(tohum).choice(len - ctx - 1, n, replace=False), sıralı, int64",
+      "numpy": "2.5.3",
+      "npy": "pencereler_son_tr.npy",
+      "sha256": "2e1a90396261ba501b13d3c210f9155268ae8139b5eded5341a67badf2232e4f"
+    },
+    "son_en": {
+      "dosya": "val_en.bin",
+      "n": 8192,
+      "ctx": 256,
+      "token": 2097152,
+      "tohum": 20261025,
+      "yontem": "default_rng(tohum).choice(len - ctx - 1, n, replace=False), sıralı, int64",
+      "numpy": "2.5.3",
+      "npy": "pencereler_son_en.npy",
+      "sha256": "45a2902eee862178a8685fc564ca2739762010ccd5e48ba7261d43f0c5e0f15c"
+    }
+  }
+}

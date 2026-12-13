@@ -1,0 +1,65 @@
+\documentclass[aspectratio=169]{beamer}
+\usetheme{Madrid}
+\definecolor{anarenk}{HTML}{4C2447}
+\usecolortheme[named=anarenk]{structure}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[turkish]{babel}
+\usepackage{booktabs}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily\small,breaklines=true,columns=fullflexible,
+  literate={ç}{{\c{c}}}1 {Ç}{{\c{C}}}1 {ğ}{{\u{g}}}1 {Ğ}{{\u{G}}}1 {ı}{{\i}}1 {İ}{{\.{I}}}1 {ö}{{\"o}}1 {Ö}{{\"O}}1 {ş}{{\c{s}}}1 {Ş}{{\c{S}}}1 {ü}{{\"u}}1 {Ü}{{\"U}}1 {â}{{\^a}}1 {î}{{\^i}}1 {û}{{\^u}}1 {é}{{\'e}}1}
+
+\title{Özgür yapay zekâ}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\begin{frame}{İçindekiler}
+  \tableofcontents
+\end{frame}
+
+\begin{frame}{Özgür yapay zekâ}
+  \begin{block}{Tanım}
+    Özgür yapay zekâ, özgür yazılımın dört özgürlüğünü yapay zekâ modellerine taşıyan bir tanımdır.
+  \end{block}
+  \begin{itemize}
+    \item Bir modelin özgür sayılması için kodu, ağırlıkları ve eğitim verisi özgür lisanslarla yayımlanmalıdır.
+  \end{itemize}
+\end{frame}
+
+\section{Neden gerekli}
+
+\begin{frame}{Neden gerekli}
+  \begin{itemize}
+    \item Ağırlıkları açık olan birçok model eğitim verisini paylaşmaz.
+    \item Veri olmadan model yeniden üretilemez ve incelenemez.
+    \item Kullanıcı, modelin neyi neden öğrendiğini denetleyemez.
+  \end{itemize}
+\end{frame}
+
+\section{Yeniden üretilebilirlik}
+
+\begin{frame}{Yeniden üretilebilirlik}
+  \begin{itemize}
+    \item Aynı kod, aynı veri ve aynı tohumla eğitim tekrarlandığında aynı ağırlıklar elde edilmelidir.
+    \item Başvuru platformunda bu eşitlik bit düzeyindedir.
+    \item Başka donanımlarda sonuçlar beş tohumun yayılımı içinde kalmalıdır.
+  \end{itemize}
+\end{frame}
+
+\section{Lisanslar}
+
+\begin{frame}{Lisanslar}
+  \begin{itemize}
+    \item Kod GPL-3.0-or-later ile yayımlanır.
+    \item Ağırlıklar CC BY-SA 4.0 ile yayımlanır.
+    \item Ticari olmayan kullanım şartı taşıyan veriler eğitim kümesine alınmaz.
+  \end{itemize}
+\end{frame}
+
+\end{document}

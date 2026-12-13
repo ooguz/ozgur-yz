@@ -1,0 +1,53 @@
+{
+  "surum": "0.3",
+  "tohum": 20261018,
+  "gorevler": {
+    "sozluk_bosluk_tr": {
+      "madde": 500,
+      "sha256": "42f1bea0743dce5486d452f176daca54c2e217b10034da7ff39bb7e6293f4173"
+    },
+    "sozluk_bosluk_en": {
+      "madde": 500,
+      "sha256": "d0d6dfdbb03c9a90b3b89fb14ba1787bf67b492fe7f6700fc1b37fd136434936"
+    },
+    "sonraki_cumle_tr": {
+      "madde": 494,
+      "sha256": "00d449691630778c426c23a2312b029309d8ce43cdf8963bfa910cfd2abfcb0b"
+    },
+    "sonraki_cumle_en": {
+      "madde": 497,
+      "sha256": "da9facc3429581d8e83ad900c9f44c926419a45bb65d85479f481f90a0b232f5"
+    },
+    "ud_morfoloji_tr": {
+      "madde": 921,
+      "sha256": "fcbde50f57cdf5c7b5afdea75a8678dec89efdfe579c5f86cd5f58c559965ac2"
+    },
+    "belebele_tr": {
+      "madde": 900,
+      "sha256": "ee621a54954cd8a350d422043af9da9cc377bc38edfb9fdef37145bdf571ad6d",
+      "kaynak": "facebook/belebele@7899cdfa (CC BY-SA 4.0)"
+    },
+    "belebele_en": {
+      "madde": 900,
+      "sha256": "b8e4864bd29aa1da83a263dfb920f16b47a0fdc67b1a98fbef9a81320131a0f3",
+      "kaynak": "facebook/belebele@7899cdfa (CC BY-SA 4.0)"
+    }
+  },
+  "girdiler": {
+    "trwiktionary.txt": "b269a3558930a1005dd4ab6cd6907c335084df75de8b69d2589d03a79dac394d",
+    "enwiktionary.txt": "33233b92ff2cfe6b8571ab8015eb110304b03a8fa5ea8984586d2c54956aff6c",
+    "trwiki.txt": "e99f2468d9af5c71c6bc6597ea2c393d82a61d69297fa7c8e406e69cc44f130a",
+    "enwiki.txt": "aa7c7bda761a85d092468ecd6b8fe5a4e1cf30fd9258235695eda8eaacf62f81",
+    "tr_boun-ud-train.conllu": "ae54aef82e69cb7ccc54703a07e2ebcde66c2e4453a5debfac1eb78dfed60e9f",
+    "tr_boun-ud-test.conllu": "c7f234f6a7c1b7025f8cab9025239286836e971b653fb1dd3f266a84ac74dbeb",
+    "LICENSE.txt": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79",
+    "belebele_tur_Latn.jsonl": "0a592307498d7999eb7be60b7ac3a037545b6ce400f85c61bdb1b88b790e4567",
+    "belebele_eng_Latn.jsonl": "15af884c2b5994fdc71199e79d553a1864b08ce1b31894aa87f6be925a064a31"
+  },
+  "v02_manifest_sha256": "b35bbe9245ed3a222e633468e996b417203f10d0178f94d52f0050188542806b",
+  "belebele_en_sizinti": {
+    "farkli_parca": 465,
+    "ilk_cumlesi_egitimde_birebir": 327,
+    "aranan": "v2 birleşik enwikibooks, enwikinews, enwikivoyage (enwiki aranmadı)"
+  }
+}

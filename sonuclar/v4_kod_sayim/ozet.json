@@ -1,0 +1,156 @@
+{
+ "dogrulama": {
+  "pypi.ana.jsonl.zst": true,
+  "pypi.ana.koken.tsv": true,
+  "pypi.copyleft.jsonl.zst": true,
+  "pypi.copyleft.koken.tsv": true,
+  "tsgit.ana.jsonl.zst": true,
+  "tsgit.ana.koken.tsv": true,
+  "tsgit.copyleft.jsonl.zst": true,
+  "tsgit.copyleft.koken.tsv": true,
+  "php.ana.jsonl.zst": true,
+  "php.ana.koken.tsv": true,
+  "php.copyleft.jsonl.zst": true,
+  "php.copyleft.koken.tsv": true,
+  "crates.ana.jsonl.zst": true,
+  "crates.ana.koken.tsv": true,
+  "crates.copyleft.jsonl.zst": true,
+  "crates.copyleft.koken.tsv": true,
+  "crates_kurtarma.ana.jsonl.zst": true,
+  "crates_kurtarma.ana.koken.tsv": true,
+  "crates_kurtarma.copyleft.jsonl.zst": true,
+  "crates_kurtarma.copyleft.koken.tsv": true,
+  "ek/debian_ek.jsonl.gz": true,
+  "ek/debian_ek.koken.tsv": true
+ },
+ "debian_ek": {
+  "satir": 13617,
+  "sha_uyusmaz": 0,
+  "lisans": {
+   "ana": {
+    "CC0-1.0": 8773,
+    "CC0": 2942,
+    "X11": 493,
+    "CC0-1.0-Universal": 177,
+    "BSD-3-clause and CC0": 68,
+    "bzip2-1.0.6": 20,
+    "bzip2": 11,
+    "CC0-1": 10,
+    "cc0-1.0": 8,
+    "CC0-1.0 or Mingw-PD": 7,
+    "bzip2-libbzip-2010": 6,
+    "bzip2-1.0.5": 2,
+    "Expat and CC0-1.0": 2,
+    "CC0-1.0-US-publicdomain": 2,
+    "BZIP2": 2,
+    "X11 and public-domain": 1,
+    "CC0-and-or-GPL-3+": 1,
+    "X11 and Public-Domain": 1,
+    "BSD-3-Clause and bzip2": 1,
+    "CC0-1.0 OR LicenseRef-KDE-Accepted-GPL": 1,
+    "X11-install-sh": 1,
+    "X11-2": 1,
+    "Apache-2.0 and CC0-1.0": 1
+   },
+   "copyleft": {
+    "LGPL-2+ and LGPL-2.1+ and FSFULLR and CC0-1.0": 769,
+    "LGPL-2+ and LGPL-2.1+ and CC0-1.0": 221,
+    "X11 and GPL-2+": 95,
+    "GPL-2.0+ AND bzip2-1.0.6": 1
+   }
+  }
+ },
+ "kod_v1_copyleft_denetimi": {
+  "dosya_toplam": 1353029,
+  "copyleft_dosya": 0,
+  "copyleft_kayit": [],
+  "satir_duzeyi": "sonuclar/copyleft_etki/etki.json (0c50f04): kod-v1 Debian copyleft 0 / 1.339.609"
+ },
+ "tablo": {
+  "pypi.ana": {
+   "belge": 644123,
+   "bayt": 6095878740,
+   "token": 1616042677,
+   "bicimli_token": 1628649346,
+   "bayt_token": 3.7721
+  },
+  "pypi.copyleft": {
+   "belge": 81781,
+   "bayt": 812515000,
+   "token": 241190020,
+   "bicimli_token": 243116659,
+   "bayt_token": 3.3688
+  },
+  "tsgit.ana": {
+   "belge": 940540,
+   "bayt": 5444123800,
+   "token": 1591914190,
+   "bicimli_token": 1615323390,
+   "bayt_token": 3.4199
+  },
+  "tsgit.copyleft": {
+   "belge": 19395,
+   "bayt": 128129429,
+   "token": 34331423,
+   "bicimli_token": 34808815,
+   "bayt_token": 3.7321
+  },
+  "php.ana": {
+   "belge": 662767,
+   "bayt": 2652538299,
+   "token": 752379346,
+   "bicimli_token": 767770423,
+   "bayt_token": 3.5255
+  },
+  "php.copyleft": {
+   "belge": 87605,
+   "bayt": 471029327,
+   "token": 130005386,
+   "bicimli_token": 132072526,
+   "bayt_token": 3.6232
+  },
+  "crates.ana": {
+   "belge": 838905,
+   "bayt": 8075702443,
+   "token": 2255283190,
+   "bicimli_token": 2267114709,
+   "bayt_token": 3.5808
+  },
+  "crates.copyleft": {
+   "belge": 88069,
+   "bayt": 822652116,
+   "token": 215788391,
+   "bicimli_token": 217178723,
+   "bayt_token": 3.8123
+  },
+  "crates_kurtarma.ana": {
+   "belge": 487031,
+   "bayt": 5248208496,
+   "token": 1404559039,
+   "bicimli_token": 1412035954,
+   "bayt_token": 3.7366
+  },
+  "crates_kurtarma.copyleft": {
+   "belge": 55070,
+   "bayt": 489502791,
+   "token": 139796461,
+   "bicimli_token": 140704604,
+   "bayt_token": 3.5015
+  },
+  "debian_ek.ana": {
+   "belge": 12531,
+   "bayt": 139435285,
+   "token": 68960558,
+   "bicimli_token": 69200384,
+   "bayt_token": 2.022
+  },
+  "debian_ek.copyleft": {
+   "belge": 1086,
+   "bayt": 31216287,
+   "token": 9856614,
+   "bicimli_token": 9875759,
+   "bayt_token": 3.167
+  }
+ },
+ "sure_s": 4886
+}

@@ -1,0 +1,4 @@
+parametre: 97,835,520  adım başına token: 131,072  bf16: True  sdpa: flash
+{"adim": 299, "kayip": 6.302829802036285, "kayip_hex": "0x1.9361904000000p+2", "lr": 8.999999999999999e-05, "dogrulama_kaybi": 6.2282603025436405}
+{"isinma_adim": 50, "olculen_adim": 250, "sn_adim": 3.616393706321716, "token_sn": 36243.841418835764, "tepe_ayrilan_GB": 10.58405632, "tepe_ayrilmis_GB": 11.605639168}
+ağırlık özeti: dac45c3769483a38e2e008762f3c43ce277df774cbe1175e0e1122352cb95e52

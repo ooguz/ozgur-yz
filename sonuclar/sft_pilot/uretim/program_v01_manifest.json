@@ -1,0 +1,26 @@
+{
+  "surum": "0.1",
+  "yontem": "program",
+  "tohum": 20261123,
+  "ornek": 2000,
+  "tur_dagilimi": {
+    "aritmetik.bolme": 148,
+    "aritmetik.carpma": 148,
+    "aritmetik.cikarma": 148,
+    "aritmetik.toplama": 148,
+    "aritmetik.yuzde": 147,
+    "bicim.buyuk_harf": 12,
+    "bicim.json": 146,
+    "bicim.numarali": 147,
+    "birim": 129,
+    "liste.say": 88,
+    "liste.sirala_alfabe": 148,
+    "liste.sirala_sayi": 148,
+    "tarih.fark": 148,
+    "tarih.gun": 147,
+    "tarih.sonra": 148
+  },
+  "lisans": "CC0-1.0",
+  "kod_sha256": "839dd903d1544ef5dc02ee259704ada3d3624466830f0d38eed73653e5d942b4",
+  "cikti_sha256": "645eb2ffde91674ed58da28c2a2edda03869bd3f7752c10d4aff67ea3ea8feab"
+}

@@ -1,0 +1,4241 @@
+{
+ "aciklama": "Karışımdaki YZ yazımı istem (soru) ve cevap sarmalayıcı kalıpları, tekil. Dolly hariç. ornek_dolu_hali: en kısa dolu örnek. İnsan yazımı dosyası biçimi: {\"<kimlik>\": {\"metinler\": [\"...\", \"...\"], \"yazar\": \"takma ad\", \"lisans\": \"CC0-1.0\"}}; yer tutucuların hepsi korunmalı.",
+ "karisim": "karisim_v03b",
+ "egitim_sha256": "2f192e0ceda9e3d5e03de24b1f1fcaf63b3c02aa322fb48feba09cad3e6c2d97",
+ "ozet": {
+  "istem|sft_bicimbilim.py": 5,
+  "istem|sft_cumle.py": 4,
+  "istem|sft_ilkokul.py": 62,
+  "istem|sft_ilkokul.py+sft_program.py": 5,
+  "istem|sft_okuma.py": 19,
+  "istem|sft_okuma.py+sft_sablon.py": 2,
+  "istem|sft_okuma.py+sft_vikiveri.py": 1,
+  "istem|sft_program.py": 31,
+  "istem|sft_sablon.py": 21,
+  "istem|sft_tatoeba.py": 8,
+  "istem|sft_vikiveri.py": 23,
+  "sarmalayici|sft_bicimbilim.py": 2,
+  "sarmalayici|sft_ilkokul.py": 30,
+  "sarmalayici|sft_okuma.py": 1,
+  "sarmalayici|sft_program.py": 14,
+  "sarmalayici|sft_sablon.py": 3,
+  "sarmalayici|sft_vikiveri.py": 17
+ },
+ "kayitlar": [
+  {
+   "kimlik": "istem.5a19d4ffab",
+   "tur": "istem",
+   "uretec": [
+    "sft_bicimbilim.py"
+   ],
+   "kalip_alani": [
+    "bicimbilim.geri.0"
+   ],
+   "kalip": "\"{F}\" hangi fiilin hangi çekimidir?",
+   "yer_tutucular": [
+    "F"
+   ],
+   "ornek_dolu_hali": "\"eğecek\" hangi fiilin hangi çekimidir?",
+   "kullanim_sayisi": 155
+  },
+  {
+   "kimlik": "istem.24ff7e4571",
+   "tur": "istem",
+   "uretec": [
+    "sft_bicimbilim.py"
+   ],
+   "kalip_alani": [
+    "bicimbilim.geri.1"
+   ],
+   "kalip": "\"{F}\" sözcüğü hangi fiilin çekimidir? Zamanı ve şahsı nedir?",
+   "yer_tutucular": [
+    "F"
+   ],
+   "ornek_dolu_hali": "\"eğdik\" sözcüğü hangi fiilin çekimidir? Zamanı ve şahsı nedir?",
+   "kullanim_sayisi": 155
+  },
+  {
+   "kimlik": "istem.6f4da74ae3",
+   "tur": "istem",
+   "uretec": [
+    "sft_bicimbilim.py"
+   ],
+   "kalip_alani": [
+    "bicimbilim.ileri.0"
+   ],
+   "kalip": "\"{L}\" fiilinin {Z} zaman {N}. {S} şahıs {O} çekimi nedir?",
+   "yer_tutucular": [
+    "L",
+    "N",
+    "O",
+    "S",
+    "Z"
+   ],
+   "ornek_dolu_hali": "\"emmek\" fiilinin şimdiki zaman 1. çoğul şahıs olumlu çekimi nedir?",
+   "kullanim_sayisi": 170
+  },
+  {
+   "kimlik": "istem.2f77ef0504",
+   "tur": "istem",
+   "uretec": [
+    "sft_bicimbilim.py"
+   ],
+   "kalip_alani": [
+    "bicimbilim.ileri.2"
+   ],
+   "kalip": "\"{ZM} ___\" cümlesindeki boşluğa \"{L}\" fiilinin {Z} zaman {O} biçimini yaz.",
+   "yer_tutucular": [
+    "L",
+    "O",
+    "Z",
+    "ZM"
+   ],
+   "ornek_dolu_hali": "\"o ___\" cümlesindeki boşluğa \"emmek\" fiilinin gelecek zaman olumlu biçimini yaz.",
+   "kullanim_sayisi": 159
+  },
+  {
+   "kimlik": "istem.f05619b55c",
+   "tur": "istem",
+   "uretec": [
+    "sft_bicimbilim.py"
+   ],
+   "kalip_alani": [
+    "bicimbilim.ileri.1"
+   ],
+   "kalip": "{L} fiilini {Z} zamanda \"{ZM}\" için {O} olarak çek.",
+   "yer_tutucular": [
+    "L",
+    "O",
+    "Z",
+    "ZM"
+   ],
+   "ornek_dolu_hali": "dizmek fiilini geniş zamanda \"o\" için olumlu olarak çek.",
+   "kullanim_sayisi": 161
+  },
+  {
+   "kimlik": "istem.c6e3b7fdd4",
+   "tur": "istem",
+   "uretec": [
+    "sft_cumle.py"
+   ],
+   "kalip_alani": [
+    "cumle.1"
+   ],
+   "kalip": "\"{W}\" kelimesini bir cümlede kullan.",
+   "yer_tutucular": [
+    "W"
+   ],
+   "ornek_dolu_hali": "\"adam\" kelimesini bir cümlede kullan.",
+   "kullanim_sayisi": 97
+  },
+  {
+   "kimlik": "istem.cf16865e6b",
+   "tur": "istem",
+   "uretec": [
+    "sft_cumle.py"
+   ],
+   "kalip_alani": [
+    "cumle.2"
+   ],
+   "kalip": "\"{W}\" sözcüğüyle örnek bir cümle kurar mısın?",
+   "yer_tutucular": [
+    "W"
+   ],
+   "ornek_dolu_hali": "\"bize\" sözcüğüyle örnek bir cümle kurar mısın?",
+   "kullanim_sayisi": 92
+  },
+  {
+   "kimlik": "istem.d9e8eed0f2",
+   "tur": "istem",
+   "uretec": [
+    "sft_cumle.py"
+   ],
+   "kalip_alani": [
+    "cumle.3"
+   ],
+   "kalip": "{W} kelimesiyle kısa bir cümle yaz.",
+   "yer_tutucular": [
+    "W"
+   ],
+   "ornek_dolu_hali": "lise kelimesiyle kısa bir cümle yaz.",
+   "kullanim_sayisi": 97
+  },
+  {
+   "kimlik": "istem.1fa2918a23",
+   "tur": "istem",
+   "uretec": [
+    "sft_cumle.py"
+   ],
+   "kalip_alani": [
+    "cumle.0"
+   ],
+   "kalip": "İçinde \"{W}\" geçen bir cümle yaz.",
+   "yer_tutucular": [
+    "W"
+   ],
+   "ornek_dolu_hali": "İçinde \"anda\" geçen bir cümle yaz.",
+   "kullanim_sayisi": 114
+  },
+  {
+   "kimlik": "istem.2f6858a45f",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.sayi.rakam.0"
+   ],
+   "kalip": "\"{n_yazi}\" sayısını rakamla yaz.",
+   "yer_tutucular": [
+    "n_yazi"
+   ],
+   "ornek_dolu_hali": "\"sekiz\" sayısını rakamla yaz.",
+   "kullanim_sayisi": 94
+  },
+  {
+   "kimlik": "istem.960fcc8023",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.istek.say.1"
+   ],
+   "kalip": "Bana {n_yazi} {kume} say.",
+   "yer_tutucular": [
+    "kume",
+    "n_yazi"
+   ],
+   "ornek_dolu_hali": "Bana üç renk say.",
+   "kullanim_sayisi": 26
+  },
+  {
+   "kimlik": "istem.0adc286c25",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.problem.4"
+   ],
+   "kalip": "Bir sınıfta {a} kız, {b} erkek öğrenci var. {d} öğrenci daha gelirse kaç öğrenci olur?",
+   "yer_tutucular": [
+    "a",
+    "b",
+    "d"
+   ],
+   "ornek_dolu_hali": "Bir sınıfta 9 kız, 18 erkek öğrenci var. 9 öğrenci daha gelirse kaç öğrenci olur?",
+   "kullanim_sayisi": 35
+  },
+  {
+   "kimlik": "istem.89ff7fb7ac",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.problem.2"
+   ],
+   "kalip": "Bir {kap} {a} {nesne} var. {b} {kap} kaç {nesne} olur?",
+   "yer_tutucular": [
+    "a",
+    "b",
+    "kap",
+    "nesne"
+   ],
+   "ornek_dolu_hali": "Bir rafta 2 kitap var. 6 rafta kaç kitap olur?",
+   "kullanim_sayisi": 38
+  },
+  {
+   "kimlik": "istem.ce61e2f15d",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.takvim.gun.2"
+   ],
+   "kalip": "Bugün {gun} ise {n} gün sonra hangi gündür?",
+   "yer_tutucular": [
+    "gun",
+    "n"
+   ],
+   "ornek_dolu_hali": "Bugün Salı ise 6 gün sonra hangi gündür?",
+   "kullanim_sayisi": 18
+  },
+  {
+   "kimlik": "istem.14a0b2ca66",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.takvim.gun.3"
+   ],
+   "kalip": "Haftanın {n}. günü hangisidir?",
+   "yer_tutucular": [
+    "n"
+   ],
+   "ornek_dolu_hali": "Haftanın 1. günü hangisidir?",
+   "kullanim_sayisi": 7
+  },
+  {
+   "kimlik": "istem.d6263bf9b1",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.karsilastir.1"
+   ],
+   "kalip": "Hangisi küçük: {a} ya da {b}",
+   "yer_tutucular": [
+    "a",
+    "b"
+   ],
+   "ornek_dolu_hali": "Hangisi küçük: 691 ya da 12",
+   "kullanim_sayisi": 36
+  },
+  {
+   "kimlik": "istem.6bfd230c4e",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.takvim.saat.0"
+   ],
+   "kalip": "Saat {s}. {n} dakika sonra saat kaç olur?",
+   "yer_tutucular": [
+    "n",
+    "s"
+   ],
+   "ornek_dolu_hali": "Saat 2.00. 60 dakika sonra saat kaç olur?",
+   "kullanim_sayisi": 66
+  },
+  {
+   "kimlik": "istem.cca7cad927",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.orunt.0"
+   ],
+   "kalip": "Sıradaki sayı nedir: {l}, …",
+   "yer_tutucular": [
+    "l"
+   ],
+   "ornek_dolu_hali": "Sıradaki sayı nedir: 3, 5, 7, 9, …",
+   "kullanim_sayisi": 76
+  },
+  {
+   "kimlik": "istem.34911f3f47",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.problem.5"
+   ],
+   "kalip": "Tanesi {f} lira olan defterden {a} tane alıp {p} lira verirsem kaç lira para üstü alırım?",
+   "yer_tutucular": [
+    "a",
+    "f",
+    "p"
+   ],
+   "ornek_dolu_hali": "Tanesi 2 lira olan defterden 8 tane alıp 20 lira verirsem kaç lira para üstü alırım?",
+   "kullanim_sayisi": 37
+  },
+  {
+   "kimlik": "istem.8ea35aa808",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.takvim.ay.1"
+   ],
+   "kalip": "Yılın {n}. ayı hangisidir?",
+   "yer_tutucular": [
+    "n"
+   ],
+   "ornek_dolu_hali": "Yılın 4. ayı hangisidir?",
+   "kullanim_sayisi": 11
+  },
+  {
+   "kimlik": "istem.1d67c2dc43",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.topla.4"
+   ],
+   "kalip": "{A_yazi} artı {b_yazi} kaç eder?",
+   "yer_tutucular": [
+    "A_yazi",
+    "b_yazi"
+   ],
+   "ornek_dolu_hali": "Yedi artı on kaç eder?",
+   "kullanim_sayisi": 38
+  },
+  {
+   "kimlik": "istem.3990fe2c32",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.cikar.3"
+   ],
+   "kalip": "{A_yazi} eksi {b_yazi} kaçtır?",
+   "yer_tutucular": [
+    "A_yazi",
+    "b_yazi"
+   ],
+   "ornek_dolu_hali": "Dört eksi üç kaçtır?",
+   "kullanim_sayisi": 19
+  },
+  {
+   "kimlik": "istem.44306e1372",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.istek.say.0"
+   ],
+   "kalip": "{N_yazi} tane {kume} adı yaz.",
+   "yer_tutucular": [
+    "N_yazi",
+    "kume"
+   ],
+   "ornek_dolu_hali": "Üç tane renk adı yaz.",
+   "kullanim_sayisi": 21
+  },
+  {
+   "kimlik": "istem.68d3ff763d",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.istek.say.3"
+   ],
+   "kalip": "{N_yazi} {kume} adını numaralı liste yap.",
+   "yer_tutucular": [
+    "N_yazi",
+    "kume"
+   ],
+   "ornek_dolu_hali": "Üç taşıt adını numaralı liste yap.",
+   "kullanim_sayisi": 22
+  },
+  {
+   "kimlik": "istem.ea76706bec",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.birim.1"
+   ],
+   "kalip": "{X_yazi} buçuk saat kaç dakikadır?",
+   "yer_tutucular": [
+    "X_yazi"
+   ],
+   "ornek_dolu_hali": "On buçuk saat kaç dakikadır?",
+   "kullanim_sayisi": 10
+  },
+  {
+   "kimlik": "istem.60143a43e1",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.cikar.2"
+   ],
+   "kalip": "{a_den} {b} çıkarsa kaç kalır?",
+   "yer_tutucular": [
+    "a_den",
+    "b"
+   ],
+   "ornek_dolu_hali": "9'dan 1 çıkarsa kaç kalır?",
+   "kullanim_sayisi": 22
+  },
+  {
+   "kimlik": "istem.a5fcddc546",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.yari.3"
+   ],
+   "kalip": "{a_in} iki katı kaç eder?",
+   "yer_tutucular": [
+    "a_in"
+   ],
+   "ornek_dolu_hali": "5'in iki katı kaç eder?",
+   "kullanim_sayisi": 19
+  },
+  {
+   "kimlik": "istem.dd955879ff",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.yari.1"
+   ],
+   "kalip": "{a_in} iki katı kaçtır?",
+   "yer_tutucular": [
+    "a_in"
+   ],
+   "ornek_dolu_hali": "45'in iki katı kaçtır?",
+   "kullanim_sayisi": 16
+  },
+  {
+   "kimlik": "istem.e32498e1c1",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.yari.2"
+   ],
+   "kalip": "{a_in} yarısı kaç eder?",
+   "yer_tutucular": [
+    "a_in"
+   ],
+   "ornek_dolu_hali": "90'ın yarısı kaç eder?",
+   "kullanim_sayisi": 7
+  },
+  {
+   "kimlik": "istem.196a272120",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.yari.0"
+   ],
+   "kalip": "{a_in} yarısı kaçtır?",
+   "yer_tutucular": [
+    "a_in"
+   ],
+   "ornek_dolu_hali": "6'nın yarısı kaçtır?",
+   "kullanim_sayisi": 17
+  },
+  {
+   "kimlik": "istem.f2679775fe",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.yuzde.0"
+   ],
+   "kalip": "{a_in} yüzde {p_si} kaçtır?",
+   "yer_tutucular": [
+    "a_in",
+    "p_si"
+   ],
+   "ornek_dolu_hali": "30'un yüzde 50'si kaçtır?",
+   "kullanim_sayisi": 24
+  },
+  {
+   "kimlik": "istem.011897d1fc",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.yari.2"
+   ],
+   "kalip": "{a_in} çeyreği kaçtır?",
+   "yer_tutucular": [
+    "a_in"
+   ],
+   "ornek_dolu_hali": "64'ün çeyreği kaçtır?",
+   "kullanim_sayisi": 12
+  },
+  {
+   "kimlik": "istem.bdf5a4ab51",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.bol.1"
+   ],
+   "kalip": "{a_i} {b_e} bölersek kaç olur?",
+   "yer_tutucular": [
+    "a_i",
+    "b_e"
+   ],
+   "ornek_dolu_hali": "8'i 4'e bölersek kaç olur?",
+   "kullanim_sayisi": 25
+  },
+  {
+   "kimlik": "istem.26cf1f373d",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.takvim.ay.2"
+   ],
+   "kalip": "{ay} ayı kaç gündür?",
+   "yer_tutucular": [
+    "ay"
+   ],
+   "ornek_dolu_hali": "Ocak ayı kaç gündür?",
+   "kullanim_sayisi": 8
+  },
+  {
+   "kimlik": "istem.db212de571",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.takvim.ay.0"
+   ],
+   "kalip": "{ay} ayından sonra hangi ay gelir?",
+   "yer_tutucular": [
+    "ay"
+   ],
+   "ornek_dolu_hali": "Mart ayından sonra hangi ay gelir?",
+   "kullanim_sayisi": 8
+  },
+  {
+   "kimlik": "istem.e0887a9471",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.takvim.ay.3"
+   ],
+   "kalip": "{ay} yılın kaçıncı ayıdır?",
+   "yer_tutucular": [
+    "ay"
+   ],
+   "ornek_dolu_hali": "Mart yılın kaçıncı ayıdır?",
+   "kullanim_sayisi": 8
+  },
+  {
+   "kimlik": "istem.5de0fc9833",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.topla.1"
+   ],
+   "kalip": "{a} + {b} = ?",
+   "yer_tutucular": [
+    "a",
+    "b"
+   ],
+   "ornek_dolu_hali": "2 + 9 = ?",
+   "kullanim_sayisi": 41
+  },
+  {
+   "kimlik": "istem.3ef43ff6df",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.cikar.1"
+   ],
+   "kalip": "{a} - {b} = ?",
+   "yer_tutucular": [
+    "a",
+    "b"
+   ],
+   "ornek_dolu_hali": "2 - 2 = ?",
+   "kullanim_sayisi": 16
+  },
+  {
+   "kimlik": "istem.fe725da42f",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.bol.2"
+   ],
+   "kalip": "{a} bölü {b} kaçtır?",
+   "yer_tutucular": [
+    "a",
+    "b"
+   ],
+   "ornek_dolu_hali": "9 bölü 3 kaçtır?",
+   "kullanim_sayisi": 19
+  },
+  {
+   "kimlik": "istem.4d18829953",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.topla.2"
+   ],
+   "kalip": "{a} ile {b_in} toplamı kaçtır?",
+   "yer_tutucular": [
+    "a",
+    "b_in"
+   ],
+   "ornek_dolu_hali": "4 ile 3'ün toplamı kaçtır?",
+   "kullanim_sayisi": 31
+  },
+  {
+   "kimlik": "istem.e22764a247",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.carp.3"
+   ],
+   "kalip": "{a} ile {b_in} çarpımı kaçtır?",
+   "yer_tutucular": [
+    "a",
+    "b_in"
+   ],
+   "ornek_dolu_hali": "5 ile 4'ün çarpımı kaçtır?",
+   "kullanim_sayisi": 35
+  },
+  {
+   "kimlik": "istem.1ec485acf8",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.carp.2"
+   ],
+   "kalip": "{a} kere {b} kaç eder?",
+   "yer_tutucular": [
+    "a",
+    "b"
+   ],
+   "ornek_dolu_hali": "9 kere 7 kaç eder?",
+   "kullanim_sayisi": 42
+  },
+  {
+   "kimlik": "istem.1fa7550845",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.yuzde.2"
+   ],
+   "kalip": "{a} liranın yüzde {p_si} kaç liradır?",
+   "yer_tutucular": [
+    "a",
+    "p_si"
+   ],
+   "ornek_dolu_hali": "90 liranın yüzde 50'si kaç liradır?",
+   "kullanim_sayisi": 18
+  },
+  {
+   "kimlik": "istem.e5769f3f18",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.ciftek.1"
+   ],
+   "kalip": "{a} sayısı çift midir?",
+   "yer_tutucular": [
+    "a"
+   ],
+   "ornek_dolu_hali": "3 sayısı çift midir?",
+   "kullanim_sayisi": 33
+  },
+  {
+   "kimlik": "istem.0e7ee2ef44",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.yuzde.1"
+   ],
+   "kalip": "{a} sayısının %{p_si} kaç eder?",
+   "yer_tutucular": [
+    "a",
+    "p_si"
+   ],
+   "ornek_dolu_hali": "800 sayısının %25'i kaç eder?",
+   "kullanim_sayisi": 23
+  },
+  {
+   "kimlik": "istem.090d3f1cc8",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.ciftek.0"
+   ],
+   "kalip": "{a} tek sayı mı, çift sayı mı?",
+   "yer_tutucular": [
+    "a"
+   ],
+   "ornek_dolu_hali": "95 tek sayı mı, çift sayı mı?",
+   "kullanim_sayisi": 29
+  },
+  {
+   "kimlik": "istem.ec5d0f94b7",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.karsilastir.2"
+   ],
+   "kalip": "{a} ve {b} sayılarından büyük olanı yaz.",
+   "yer_tutucular": [
+    "a",
+    "b"
+   ],
+   "ornek_dolu_hali": "210 ve 89 sayılarından büyük olanı yaz.",
+   "kullanim_sayisi": 32
+  },
+  {
+   "kimlik": "istem.6fc9681364",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.problem.3"
+   ],
+   "kalip": "{a} {nesne} {b} çocuğa eşit paylaştırılırsa her birine kaç {nesne} düşer?",
+   "yer_tutucular": [
+    "a",
+    "b",
+    "nesne"
+   ],
+   "ornek_dolu_hali": "21 elma 7 çocuğa eşit paylaştırılırsa her birine kaç elma düşer?",
+   "kullanim_sayisi": 37
+  },
+  {
+   "kimlik": "istem.9b526a66ab",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.karsilastir.0"
+   ],
+   "kalip": "{a} {soru_eki} büyük, {b} {soru_eki2}?",
+   "yer_tutucular": [
+    "a",
+    "b",
+    "soru_eki",
+    "soru_eki2"
+   ],
+   "ornek_dolu_hali": "64 mü büyük, 493 mü?",
+   "kullanim_sayisi": 27
+  },
+  {
+   "kimlik": "istem.88d455cec3",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.carp.1"
+   ],
+   "kalip": "{a} çarpı {b} kaçtır?",
+   "yer_tutucular": [
+    "a",
+    "b"
+   ],
+   "ornek_dolu_hali": "9 çarpı 9 kaçtır?",
+   "kullanim_sayisi": 31
+  },
+  {
+   "kimlik": "istem.5bf08bbff7",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.bol.0"
+   ],
+   "kalip": "{a} ÷ {b} kaç eder?",
+   "yer_tutucular": [
+    "a",
+    "b"
+   ],
+   "ornek_dolu_hali": "3 ÷ 3 kaç eder?",
+   "kullanim_sayisi": 30
+  },
+  {
+   "kimlik": "istem.d8d67064d1",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.cikar.0"
+   ],
+   "kalip": "{a} − {b} kaç eder?",
+   "yer_tutucular": [
+    "a",
+    "b"
+   ],
+   "ornek_dolu_hali": "4 − 1 kaç eder?",
+   "kullanim_sayisi": 30
+  },
+  {
+   "kimlik": "istem.82c015d7aa",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.takvim.gun.0"
+   ],
+   "kalip": "{gun} gününden sonra hangi gün gelir?",
+   "yer_tutucular": [
+    "gun"
+   ],
+   "ornek_dolu_hali": "Çarşamba gününden sonra hangi gün gelir?",
+   "kullanim_sayisi": 4
+  },
+  {
+   "kimlik": "istem.aecd9ff7c1",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.takvim.gun.1"
+   ],
+   "kalip": "{gun} gününden önceki gün hangisidir?",
+   "yer_tutucular": [
+    "gun"
+   ],
+   "ornek_dolu_hali": "Salı gününden önceki gün hangisidir?",
+   "kullanim_sayisi": 6
+  },
+  {
+   "kimlik": "istem.62e2a851db",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.problem.7"
+   ],
+   "kalip": "{kisi} her gün {a} sayfa okuyor. {b} günde kaç sayfa okur?",
+   "yer_tutucular": [
+    "a",
+    "b",
+    "kisi"
+   ],
+   "ornek_dolu_hali": "Can her gün 5 sayfa okuyor. 4 günde kaç sayfa okur?",
+   "kullanim_sayisi": 35
+  },
+  {
+   "kimlik": "istem.86f8bd0541",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.problem.6"
+   ],
+   "kalip": "{kisi} {a} yaşında. {kisi2} ondan {b} yaş büyük. {kisi2} kaç yaşındadır?",
+   "yer_tutucular": [
+    "a",
+    "b",
+    "kisi",
+    "kisi2"
+   ],
+   "ornek_dolu_hali": "Selin 6 yaşında. Ece ondan 6 yaş büyük. Ece kaç yaşındadır?",
+   "kullanim_sayisi": 35
+  },
+  {
+   "kimlik": "istem.8df4b46a9a",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.problem.1"
+   ],
+   "kalip": "{kisi} {a} {nesne} biriktirdi. {b} tanesini {kisi2_e} verdi. Kaç {nesne} kaldı?",
+   "yer_tutucular": [
+    "a",
+    "b",
+    "kisi",
+    "kisi2_e",
+    "nesne"
+   ],
+   "ornek_dolu_hali": "Can 11 kitap biriktirdi. 1 tanesini Elif'e verdi. Kaç kitap kaldı?",
+   "kullanim_sayisi": 28
+  },
+  {
+   "kimlik": "istem.0936be869d",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.problem.0"
+   ],
+   "kalip": "{kisi} {a} {nesne} topladı, sonra {b} {nesne} daha buldu. Kaç {nesne} oldu?",
+   "yer_tutucular": [
+    "a",
+    "b",
+    "kisi",
+    "nesne"
+   ],
+   "ornek_dolu_hali": "Can 57 elma topladı, sonra 12 elma daha buldu. Kaç elma oldu?",
+   "kullanim_sayisi": 39
+  },
+  {
+   "kimlik": "istem.2592b964a4",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.istek.sirala.1"
+   ],
+   "kalip": "{l} sözcüklerini alfabetik sırala.",
+   "yer_tutucular": [
+    "l"
+   ],
+   "ornek_dolu_hali": "erik, dut, ayva sözcüklerini alfabetik sırala.",
+   "kullanim_sayisi": 29
+  },
+  {
+   "kimlik": "istem.4354136e04",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.sayi.oku.0"
+   ],
+   "kalip": "{n} sayısını yazıyla yaz.",
+   "yer_tutucular": [
+    "n"
+   ],
+   "ornek_dolu_hali": "37 sayısını yazıyla yaz.",
+   "kullanim_sayisi": 88
+  },
+  {
+   "kimlik": "istem.7874029b5e",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.istek.say.2"
+   ],
+   "kalip": "{n} {kume} örneği ver.",
+   "yer_tutucular": [
+    "kume",
+    "n"
+   ],
+   "ornek_dolu_hali": "5 renk örneği ver.",
+   "kullanim_sayisi": 23
+  },
+  {
+   "kimlik": "istem.3b138f8bc3",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.takvim.tarih.1"
+   ],
+   "kalip": "{t} gününe {n} gün eklersek hangi tarih olur?",
+   "yer_tutucular": [
+    "n",
+    "t"
+   ],
+   "ornek_dolu_hali": "2 Mart 2015 gününe 5 gün eklersek hangi tarih olur?",
+   "kullanim_sayisi": 33
+  },
+  {
+   "kimlik": "istem.44c126b08d",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.takvim.tarih.0"
+   ],
+   "kalip": "{t} tarihinden {n} gün sonrası hangi tarihtir?",
+   "yer_tutucular": [
+    "n",
+    "t"
+   ],
+   "ornek_dolu_hali": "8 Ocak 2025 tarihinden 6 gün sonrası hangi tarihtir?",
+   "kullanim_sayisi": 34
+  },
+  {
+   "kimlik": "istem.4035b187b9",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.takvim.tarih.2"
+   ],
+   "kalip": "{t} tarihinden {n} gün öncesi hangi tarihtir?",
+   "yer_tutucular": [
+    "n",
+    "t"
+   ],
+   "ornek_dolu_hali": "6 Mart 2025 tarihinden 2 gün öncesi hangi tarihtir?",
+   "kullanim_sayisi": 30
+  },
+  {
+   "kimlik": "istem.ff5ef1ac96",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.birim.2"
+   ],
+   "kalip": "{x} dakika kaç saniyedir?",
+   "yer_tutucular": [
+    "x"
+   ],
+   "ornek_dolu_hali": "5 dakika kaç saniyedir?",
+   "kullanim_sayisi": 9
+  },
+  {
+   "kimlik": "istem.3596bfed10",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.birim.8"
+   ],
+   "kalip": "{x} düzine kaç tanedir?",
+   "yer_tutucular": [
+    "x"
+   ],
+   "ornek_dolu_hali": "7 düzine kaç tanedir?",
+   "kullanim_sayisi": 14
+  },
+  {
+   "kimlik": "istem.0a8ba1d7cc",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.birim.3"
+   ],
+   "kalip": "{x} hafta kaç gündür?",
+   "yer_tutucular": [
+    "x"
+   ],
+   "ornek_dolu_hali": "4 hafta kaç gündür?",
+   "kullanim_sayisi": 10
+  },
+  {
+   "kimlik": "istem.788f3d0361",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.birim.5"
+   ],
+   "kalip": "{x} kilogram kaç gramdır?",
+   "yer_tutucular": [
+    "x"
+   ],
+   "ornek_dolu_hali": "8 kilogram kaç gramdır?",
+   "kullanim_sayisi": 13
+  },
+  {
+   "kimlik": "istem.40d59436f7",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.birim.7"
+   ],
+   "kalip": "{x} litre kaç mililitredir?",
+   "yer_tutucular": [
+    "x"
+   ],
+   "ornek_dolu_hali": "2 litre kaç mililitredir?",
+   "kullanim_sayisi": 11
+  },
+  {
+   "kimlik": "istem.04737dfd87",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.birim.4"
+   ],
+   "kalip": "{x} yıl kaç aydır?",
+   "yer_tutucular": [
+    "x"
+   ],
+   "ornek_dolu_hali": "9 yıl kaç aydır?",
+   "kullanim_sayisi": 9
+  },
+  {
+   "kimlik": "istem.1cf082f248",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.istek.sirala.0"
+   ],
+   "kalip": "Şu sözcükleri alfabe sırasına diz: {l}",
+   "yer_tutucular": [
+    "l"
+   ],
+   "ornek_dolu_hali": "Şu sözcükleri alfabe sırasına diz: çilek, üzüm, ayva",
+   "kullanim_sayisi": 30
+  },
+  {
+   "kimlik": "istem.7419cd275b",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py",
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "aritmetik.toplama.1",
+    "ilkokul.aritmetik.topla.3"
+   ],
+   "kalip": "{a_e} {b} eklersek kaç olur?",
+   "yer_tutucular": [
+    "a_e",
+    "b"
+   ],
+   "ornek_dolu_hali": "9'a 9 eklersek kaç olur?",
+   "kullanim_sayisi": 55
+  },
+  {
+   "kimlik": "istem.21d1cad688",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py",
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "aritmetik.toplama.0",
+    "ilkokul.aritmetik.topla.0"
+   ],
+   "kalip": "{a} + {b} kaç eder?",
+   "yer_tutucular": [
+    "a",
+    "b"
+   ],
+   "ornek_dolu_hali": "6 + 8 kaç eder?",
+   "kullanim_sayisi": 61
+  },
+  {
+   "kimlik": "istem.0a7001299a",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py",
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "aritmetik.carpma.0",
+    "ilkokul.aritmetik.carp.0"
+   ],
+   "kalip": "{a} × {b} kaç eder?",
+   "yer_tutucular": [
+    "a",
+    "b"
+   ],
+   "ornek_dolu_hali": "8 × 3 kaç eder?",
+   "kullanim_sayisi": 66
+  },
+  {
+   "kimlik": "istem.660146ac30",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py",
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "birim.1",
+    "ilkokul.birim.6"
+   ],
+   "kalip": "{x} metre kaç santimetredir?",
+   "yer_tutucular": [
+    "x"
+   ],
+   "ornek_dolu_hali": "1 metre kaç santimetredir?",
+   "kullanim_sayisi": 19
+  },
+  {
+   "kimlik": "istem.504fd051dd",
+   "tur": "istem",
+   "uretec": [
+    "sft_ilkokul.py",
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "birim.3",
+    "ilkokul.birim.0"
+   ],
+   "kalip": "{x} saat kaç dakikadır?",
+   "yer_tutucular": [
+    "x"
+   ],
+   "ornek_dolu_hali": "7 saat kaç dakikadır?",
+   "kullanim_sayisi": 12
+  },
+  {
+   "kimlik": "istem.bd1f7f52a2",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "okuma.bosluk",
+    "okuma.dogum_tarih",
+    "okuma.dogum_yer",
+    "okuma.ilce",
+    "okuma.olum_tarih",
+    "okuma.olum_yer",
+    "okuma.yil_cumle"
+   ],
+   "kalip": "Aşağıdaki metni oku ve soruyu cevapla.\n\n{P}\n\nSoru: {Q}",
+   "yer_tutucular": [
+    "P",
+    "Q"
+   ],
+   "ornek_dolu_hali": "Aşağıdaki metni oku ve soruyu cevapla.\n\nMuhammed Riyad Hüseyin İsmet (11 Temmuz 1947 - 13 Mayıs 2020, Illinois), Suriyeli yazar, eleştirmen ve tiyatro yönetmeni, eski Kültür Bakanıdır. 2010 - 2012 arasında Suriye Kültür Bakanı olarak görev yaptı. İsmet, 13 Mayıs 2020'de COVID-19 nedeniyle Illinois'de öldü.\n\nSoru: Riyad İsmet ne zaman doğmuştur?",
+   "kullanim_sayisi": 408
+  },
+  {
+   "kimlik": "istem.8ba61902fc",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "okuma.bosluk"
+   ],
+   "kalip": "Boşluğa hangi yıl gelmelidir? \"{C}\"",
+   "yer_tutucular": [
+    "C"
+   ],
+   "ornek_dolu_hali": "Boşluğa hangi yıl gelmelidir? \"İlk kez 3 Nisan ____ yılından yayımlandı.\"",
+   "kullanim_sayisi": 228
+  },
+  {
+   "kimlik": "istem.3d8b7f2c2c",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "okuma.bosluk",
+    "okuma.dogum_tarih",
+    "okuma.dogum_yer",
+    "okuma.ilce",
+    "okuma.olum_tarih",
+    "okuma.olum_yer",
+    "okuma.yil_cumle"
+   ],
+   "kalip": "Metin: {P}\n\n{Q}",
+   "yer_tutucular": [
+    "P",
+    "Q"
+   ],
+   "ornek_dolu_hali": "Metin: Argentina Menis (19 Temmuz 1948 - 3 Mart 2023), Rumen eski disk atıcı. Menis 1972 Münih ve 1976 Montreal Olimpiyatları'nda ülkesini temsil etti. Münih'teki 65,06'lık atışıyla gümüş madalyanın sahibi oldu. 3 Mart 2023 tarihinde 74 yaşında öldü.\n\nArgentina Menis ne zaman ölmüştür?",
+   "kullanim_sayisi": 428
+  },
+  {
+   "kimlik": "istem.9bc2542e51",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "okuma.bosluk",
+    "okuma.dogum_tarih",
+    "okuma.dogum_yer",
+    "okuma.ilce",
+    "okuma.olum_tarih",
+    "okuma.olum_yer",
+    "okuma.yil_cumle"
+   ],
+   "kalip": "{P}\n\nMetne göre: {Q}",
+   "yer_tutucular": [
+    "P",
+    "Q"
+   ],
+   "ornek_dolu_hali": "Denis George Mackail (3 Haziran 1892 - 4 Ağustos 1971), İngiliz kurgu yazarı. Çalışmaları zamanında popülerdi ancak çalışmalarının çoğu unutuldu. Ancak, üst orta sınıf Londra'da 1925'te erken evlilik hayatına dair bir roman olan Greenery Street, 2002'de yeniden yayımlandı.\n\nMetne göre: Denis Mackail ne zaman doğmuştur?",
+   "kullanim_sayisi": 446
+  },
+  {
+   "kimlik": "istem.8f02caccf3",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "okuma.bosluk",
+    "okuma.dogum_tarih",
+    "okuma.dogum_yer",
+    "okuma.ilce",
+    "okuma.olum_tarih",
+    "okuma.olum_yer",
+    "okuma.yil_cumle"
+   ],
+   "kalip": "{Q} Cevabı şu metinde ara:\n\n{P}",
+   "yer_tutucular": [
+    "P",
+    "Q"
+   ],
+   "ornek_dolu_hali": "Anthony Bailey ne zaman doğmuştur? Cevabı şu metinde ara:\n\nAnthony Bailey (5 Ocak 1933 - 13 Mayıs 2020, Harwich, Essex, İngiltere), İngiliz yazar ve sanat tarihçisi. Bailey, 13 Mayıs 2020'de Harwich, Essex, İngiltere'de öldü. 87 yaşındaydı ve geçirdiği bir ameliyattan sonra COVID-19 ile enfekte olmuştu.",
+   "kullanim_sayisi": 439
+  },
+  {
+   "kimlik": "istem.16b21fc121",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "taninan.kisi.2"
+   ],
+   "kalip": "{X} adını bir yerde gördüm, kim bu?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Maicon adını bir yerde gördüm, kim bu?",
+   "kullanim_sayisi": 230
+  },
+  {
+   "kimlik": "istem.146dd2505b",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "taninan.kisi.1",
+    "taninan.yer.2"
+   ],
+   "kalip": "{X} hakkında bilgi verir misin?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Sıla hakkında bilgi verir misin?",
+   "kullanim_sayisi": 267
+  },
+  {
+   "kimlik": "istem.c6175cdcf3",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "okuma.ilce"
+   ],
+   "kalip": "{X} hangi ilin hangi ilçesine bağlıdır?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Yazır hangi ilin hangi ilçesine bağlıdır?",
+   "kullanim_sayisi": 33
+  },
+  {
+   "kimlik": "istem.f47764883c",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "okuma.dogum_tarih"
+   ],
+   "kalip": "{X} hangi tarihte doğdu?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Suriya hangi tarihte doğdu?",
+   "kullanim_sayisi": 168
+  },
+  {
+   "kimlik": "istem.86f6af63ed",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "okuma.dogum_yer"
+   ],
+   "kalip": "{X} hangi yerde doğdu?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Ali Atik hangi yerde doğdu?",
+   "kullanim_sayisi": 61
+  },
+  {
+   "kimlik": "istem.92bf1562cd",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "taninan.yer.1"
+   ],
+   "kalip": "{X} nasıl bir yer? Kısaca anlat.",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Urla nasıl bir yer? Kısaca anlat.",
+   "kullanim_sayisi": 20
+  },
+  {
+   "kimlik": "istem.c3e4417ce6",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "okuma.dogum_tarih"
+   ],
+   "kalip": "{X} ne zaman doğmuştur?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "NF ne zaman doğmuştur?",
+   "kullanim_sayisi": 177
+  },
+  {
+   "kimlik": "istem.311b22007a",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "okuma.olum_tarih"
+   ],
+   "kalip": "{X} ne zaman ölmüştür?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Umaga ne zaman ölmüştür?",
+   "kullanim_sayisi": 149
+  },
+  {
+   "kimlik": "istem.deef8e4054",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "okuma.dogum_yer"
+   ],
+   "kalip": "{X} nerede doğmuştur?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "İlyas Has nerede doğmuştur?",
+   "kullanim_sayisi": 54
+  },
+  {
+   "kimlik": "istem.4059d78b87",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "okuma.olum_yer"
+   ],
+   "kalip": "{X} nerede ölmüştür?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Nico nerede ölmüştür?",
+   "kullanim_sayisi": 51
+  },
+  {
+   "kimlik": "istem.cb2b9e76fe",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "okuma.ilce"
+   ],
+   "kalip": "{X} nereye bağlıdır?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Gazi nereye bağlıdır?",
+   "kullanim_sayisi": 24
+  },
+  {
+   "kimlik": "istem.a1c1c93ad9",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "okuma.yil_cumle"
+   ],
+   "kalip": "{Y} yılı hakkında ne söyleniyor?",
+   "yer_tutucular": [
+    "Y"
+   ],
+   "ornek_dolu_hali": "2024 yılı hakkında ne söyleniyor?",
+   "kullanim_sayisi": 200
+  },
+  {
+   "kimlik": "istem.3ae05e9100",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "okuma.yil_cumle"
+   ],
+   "kalip": "{Y} yılında ne olmuş? Metindeki cümleyi yaz.",
+   "yer_tutucular": [
+    "Y"
+   ],
+   "ornek_dolu_hali": "2009 yılında ne olmuş? Metindeki cümleyi yaz.",
+   "kullanim_sayisi": 226
+  },
+  {
+   "kimlik": "istem.f91d3fb07f",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "okuma.bosluk"
+   ],
+   "kalip": "Şu cümledeki boşluğu doldur: \"{C}\"",
+   "yer_tutucular": [
+    "C"
+   ],
+   "ornek_dolu_hali": "Şu cümledeki boşluğu doldur: \"25 Temmuz ____'te Bordeaux iflas etti.\"",
+   "kullanim_sayisi": 219
+  },
+  {
+   "kimlik": "istem.b1efcd4988",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py",
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "tanim_kisi.0",
+    "taninan.kisi.0"
+   ],
+   "kalip": "{X} kimdir?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Jô kimdir?",
+   "kullanim_sayisi": 302
+  },
+  {
+   "kimlik": "istem.069475f1e6",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py",
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "taninan.yer.0",
+    "yer.0"
+   ],
+   "kalip": "{X} nerededir?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Kiel nerededir?",
+   "kullanim_sayisi": 115
+  },
+  {
+   "kimlik": "istem.d08ecfa1e2",
+   "tur": "istem",
+   "uretec": [
+    "sft_okuma.py",
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "okuma.olum_tarih",
+    "olgu.P570.1"
+   ],
+   "kalip": "{X} hangi tarihte hayatını kaybetti?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Maneca hangi tarihte hayatını kaybetti?",
+   "kullanim_sayisi": 161
+  },
+  {
+   "kimlik": "istem.25e372c90d",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "bicim.json.1"
+   ],
+   "kalip": "\"{ad}, {yas} yaşında; yaşadığı şehir: {sehir}\" bilgisini ad, yas ve sehir alanları olan bir JSON olarak yaz.",
+   "yer_tutucular": [
+    "ad",
+    "sehir",
+    "yas"
+   ],
+   "ornek_dolu_hali": "\"Can, 55 yaşında; yaşadığı şehir: İzmir\" bilgisini ad, yas ve sehir alanları olan bir JSON olarak yaz.",
+   "kullanim_sayisi": 35
+  },
+  {
+   "kimlik": "istem.2155b62268",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "aritmetik.yuzde.1"
+   ],
+   "kalip": "%{p} indirimle {a} liralık üründe kaç lira indirim yapılır?",
+   "yer_tutucular": [
+    "a",
+    "p"
+   ],
+   "ornek_dolu_hali": "%20 indirimle 25 liralık üründe kaç lira indirim yapılır?",
+   "kullanim_sayisi": 24
+  },
+  {
+   "kimlik": "istem.d823efa9da",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "aritmetik.yuzde.2"
+   ],
+   "kalip": "%{p} oranı {a} sayısına uygulanırsa sonuç kaç olur?",
+   "yer_tutucular": [
+    "a",
+    "p"
+   ],
+   "ornek_dolu_hali": "%20 oranı 20 sayısına uygulanırsa sonuç kaç olur?",
+   "kullanim_sayisi": 24
+  },
+  {
+   "kimlik": "istem.75d7d6f5c3",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "liste.sirala_alfabe.1"
+   ],
+   "kalip": "Alfabetik sıraya koy: {l}",
+   "yer_tutucular": [
+    "l"
+   ],
+   "ornek_dolu_hali": "Alfabetik sıraya koy: erik, elma, üzüm, incir",
+   "kullanim_sayisi": 31
+  },
+  {
+   "kimlik": "istem.b4b6e5d7f3",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "liste.say.0"
+   ],
+   "kalip": "Bu listede kaç öğe var? {l}",
+   "yer_tutucular": [
+    "l"
+   ],
+   "ornek_dolu_hali": "Bu listede kaç öğe var? incir, muz, elma",
+   "kullanim_sayisi": 35
+  },
+  {
+   "kimlik": "istem.3e6951bcd6",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "tarih.sonra.1"
+   ],
+   "kalip": "Bugün {t} ise {n} gün sonra ayın kaçı ve hangi gün olur?",
+   "yer_tutucular": [
+    "n",
+    "t"
+   ],
+   "ornek_dolu_hali": "Bugün 30 Ocak 2027 ise 70 gün sonra ayın kaçı ve hangi gün olur?",
+   "kullanim_sayisi": 37
+  },
+  {
+   "kimlik": "istem.e48eb2141f",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "aritmetik.carpma.2"
+   ],
+   "kalip": "Tanesi {b} lira olan üründen {a} tane alırsam kaç lira öderim?",
+   "yer_tutucular": [
+    "a",
+    "b"
+   ],
+   "ornek_dolu_hali": "Tanesi 95 lira olan üründen 34 tane alırsam kaç lira öderim?",
+   "kullanim_sayisi": 24
+  },
+  {
+   "kimlik": "istem.0301da0333",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "aritmetik.cikarma.1"
+   ],
+   "kalip": "{a_den} {b} çıkarırsak kaç kalır?",
+   "yer_tutucular": [
+    "a_den",
+    "b"
+   ],
+   "ornek_dolu_hali": "5747'den 57 çıkarırsak kaç kalır?",
+   "kullanim_sayisi": 27
+  },
+  {
+   "kimlik": "istem.0cbd1dc738",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "aritmetik.bolme.0"
+   ],
+   "kalip": "{a_i} {b_e} bölersek bölüm ve kalan nedir?",
+   "yer_tutucular": [
+    "a_i",
+    "b_e"
+   ],
+   "ornek_dolu_hali": "433'ü 5'e bölersek bölüm ve kalan nedir?",
+   "kullanim_sayisi": 32
+  },
+  {
+   "kimlik": "istem.b13adf8139",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "aritmetik.carpma.1"
+   ],
+   "kalip": "{a_i} {b} ile çarparsak sonuç ne olur?",
+   "yer_tutucular": [
+    "a_i",
+    "b"
+   ],
+   "ornek_dolu_hali": "54'ü 39 ile çarparsak sonuç ne olur?",
+   "kullanim_sayisi": 27
+  },
+  {
+   "kimlik": "istem.1f1c1548c0",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "aritmetik.toplama.2"
+   ],
+   "kalip": "{a} ile {b_in} toplamı nedir?",
+   "yer_tutucular": [
+    "a",
+    "b_in"
+   ],
+   "ornek_dolu_hali": "9829 ile 721'in toplamı nedir?",
+   "kullanim_sayisi": 19
+  },
+  {
+   "kimlik": "istem.6751011723",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "aritmetik.cikarma.2"
+   ],
+   "kalip": "{a} ile {b} arasındaki fark nedir?",
+   "yer_tutucular": [
+    "a",
+    "b"
+   ],
+   "ornek_dolu_hali": "2256 ile 91 arasındaki fark nedir?",
+   "kullanim_sayisi": 20
+  },
+  {
+   "kimlik": "istem.74214dd590",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "aritmetik.yuzde.0"
+   ],
+   "kalip": "{a} sayısının yüzde {p_si} kaçtır?",
+   "yer_tutucular": [
+    "a",
+    "p_si"
+   ],
+   "ornek_dolu_hali": "2280 sayısının yüzde 5'i kaçtır?",
+   "kullanim_sayisi": 18
+  },
+  {
+   "kimlik": "istem.46ef6f3b99",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "aritmetik.bolme.1"
+   ],
+   "kalip": "{a} ÷ {b} işleminde bölüm ve kalan kaçtır?",
+   "yer_tutucular": [
+    "a",
+    "b"
+   ],
+   "ornek_dolu_hali": "780 ÷ 8 işleminde bölüm ve kalan kaçtır?",
+   "kullanim_sayisi": 32
+  },
+  {
+   "kimlik": "istem.a1897ea2a7",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "aritmetik.cikarma.0"
+   ],
+   "kalip": "{a} − {b} kaçtır?",
+   "yer_tutucular": [
+    "a",
+    "b"
+   ],
+   "ornek_dolu_hali": "7214 − 36 kaçtır?",
+   "kullanim_sayisi": 21
+  },
+  {
+   "kimlik": "istem.78e74e4ced",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "tarih.gun.0"
+   ],
+   "kalip": "{t} haftanın hangi günüdür?",
+   "yer_tutucular": [
+    "t"
+   ],
+   "ornek_dolu_hali": "1 Ocak 2022 haftanın hangi günüdür?",
+   "kullanim_sayisi": 37
+  },
+  {
+   "kimlik": "istem.711381dda9",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "tarih.gun.1"
+   ],
+   "kalip": "{t} hangi güne denk gelir?",
+   "yer_tutucular": [
+    "t"
+   ],
+   "ornek_dolu_hali": "5 Ocak 2026 hangi güne denk gelir?",
+   "kullanim_sayisi": 20
+  },
+  {
+   "kimlik": "istem.b04e6637dd",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "tarih.fark.0"
+   ],
+   "kalip": "{t} ile {t2} arasında kaç gün vardır?",
+   "yer_tutucular": [
+    "t",
+    "t2"
+   ],
+   "ornek_dolu_hali": "16 Ekim 2024 ile 8 Mart 2025 arasında kaç gün vardır?",
+   "kullanim_sayisi": 70
+  },
+  {
+   "kimlik": "istem.58d7e47bfe",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "tarih.sonra.0"
+   ],
+   "kalip": "{t} tarihinden {n} gün sonra hangi tarih olur?",
+   "yer_tutucular": [
+    "n",
+    "t"
+   ],
+   "ornek_dolu_hali": "1 Ekim 2024 tarihinden 45 gün sonra hangi tarih olur?",
+   "kullanim_sayisi": 37
+  },
+  {
+   "kimlik": "istem.63138df4a5",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "birim.4"
+   ],
+   "kalip": "{x} dakika kaç saat ve kaç dakikadır?",
+   "yer_tutucular": [
+    "x"
+   ],
+   "ornek_dolu_hali": "40 dakika kaç saat ve kaç dakikadır?",
+   "kullanim_sayisi": 10
+  },
+  {
+   "kimlik": "istem.22e1b0cd3f",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "birim.2"
+   ],
+   "kalip": "{x} gram kaç kilogramdır?",
+   "yer_tutucular": [
+    "x"
+   ],
+   "ornek_dolu_hali": "2500 gram kaç kilogramdır?",
+   "kullanim_sayisi": 4
+  },
+  {
+   "kimlik": "istem.3899f29342",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "birim.0"
+   ],
+   "kalip": "{x} kilometre kaç metredir?",
+   "yer_tutucular": [
+    "x"
+   ],
+   "ornek_dolu_hali": "20 kilometre kaç metredir?",
+   "kullanim_sayisi": 5
+  },
+  {
+   "kimlik": "istem.a70b294f4a",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "birim.5"
+   ],
+   "kalip": "{x} mililitre kaç litredir?",
+   "yer_tutucular": [
+    "x"
+   ],
+   "ornek_dolu_hali": "3250 mililitre kaç litredir?",
+   "kullanim_sayisi": 3
+  },
+  {
+   "kimlik": "istem.ad8b103c30",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "birim.6"
+   ],
+   "kalip": "{x} °C kaç °F eder?",
+   "yer_tutucular": [
+    "x"
+   ],
+   "ornek_dolu_hali": "15 °C kaç °F eder?",
+   "kullanim_sayisi": 4
+  },
+  {
+   "kimlik": "istem.6480be7e55",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "bicim.json.0"
+   ],
+   "kalip": "Şu bilgiyi JSON nesnesine çevir: ad {ad}, yaş {yas}, şehir {sehir}",
+   "yer_tutucular": [
+    "ad",
+    "sehir",
+    "yas"
+   ],
+   "ornek_dolu_hali": "Şu bilgiyi JSON nesnesine çevir: ad Ece, yaş 23, şehir Bursa",
+   "kullanim_sayisi": 32
+  },
+  {
+   "kimlik": "istem.a1c8a7057a",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "liste.say.1"
+   ],
+   "kalip": "Şu cümlede kaç sözcük var: \"{cumle}\"",
+   "yer_tutucular": [
+    "cumle"
+   ],
+   "ornek_dolu_hali": "Şu cümlede kaç sözcük var: \"Bugün hava çok güzel.\"",
+   "kullanim_sayisi": 7
+  },
+  {
+   "kimlik": "istem.3f748a4e5e",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "bicim.buyuk_harf.0"
+   ],
+   "kalip": "Şu cümleyi tamamen büyük harfle yaz: \"{cumle}\"",
+   "yer_tutucular": [
+    "cumle"
+   ],
+   "ornek_dolu_hali": "Şu cümleyi tamamen büyük harfle yaz: \"Bugün hava çok güzel.\"",
+   "kullanim_sayisi": 4
+  },
+  {
+   "kimlik": "istem.ce341a4bfb",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "liste.sirala_sayi.1"
+   ],
+   "kalip": "Şu sayıları büyükten küçüğe sırala: {l}",
+   "yer_tutucular": [
+    "l"
+   ],
+   "ornek_dolu_hali": "Şu sayıları büyükten küçüğe sırala: 15, 78, 909, 200, 736",
+   "kullanim_sayisi": 36
+  },
+  {
+   "kimlik": "istem.d308ce27f1",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "liste.sirala_sayi.0"
+   ],
+   "kalip": "Şu sayıları küçükten büyüğe sırala: {l}",
+   "yer_tutucular": [
+    "l"
+   ],
+   "ornek_dolu_hali": "Şu sayıları küçükten büyüğe sırala: 154, 484, 763, 677, 8",
+   "kullanim_sayisi": 22
+  },
+  {
+   "kimlik": "istem.e50b8eb1ef",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "liste.sirala_alfabe.0"
+   ],
+   "kalip": "Şu sözcükleri Türk alfabesine göre sırala: {l}",
+   "yer_tutucular": [
+    "l"
+   ],
+   "ornek_dolu_hali": "Şu sözcükleri Türk alfabesine göre sırala: üzüm, elma, şeftali, dut",
+   "kullanim_sayisi": 41
+  },
+  {
+   "kimlik": "istem.5655923591",
+   "tur": "istem",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "bicim.numarali.0"
+   ],
+   "kalip": "Şunları numaralı bir liste olarak yaz: {l}",
+   "yer_tutucular": [
+    "l"
+   ],
+   "ornek_dolu_hali": "Şunları numaralı bir liste olarak yaz: incir, dut, muz",
+   "kullanim_sayisi": 71
+  },
+  {
+   "kimlik": "istem.ea37a01b84",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "sozluk_es.1"
+   ],
+   "kalip": "\"{W}\" ile aynı anlama gelen kelimeler hangileri?",
+   "yer_tutucular": [
+    "W"
+   ],
+   "ornek_dolu_hali": "\"pir\" ile aynı anlama gelen kelimeler hangileri?",
+   "kullanim_sayisi": 47
+  },
+  {
+   "kimlik": "istem.b4647a4bce",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "sozluk_anlam.0"
+   ],
+   "kalip": "\"{W}\" kelimesi ne demek?",
+   "yer_tutucular": [
+    "W"
+   ],
+   "ornek_dolu_hali": "\"of\" kelimesi ne demek?",
+   "kullanim_sayisi": 203
+  },
+  {
+   "kimlik": "istem.cc491df2e5",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "sozluk_anlam.2"
+   ],
+   "kalip": "\"{W}\" ne anlama gelir? Kısaca açıkla.",
+   "yer_tutucular": [
+    "W"
+   ],
+   "ornek_dolu_hali": "\"kın\" ne anlama gelir? Kısaca açıkla.",
+   "kullanim_sayisi": 232
+  },
+  {
+   "kimlik": "istem.9c3b006eb2",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "sozluk_zit.1"
+   ],
+   "kalip": "\"{W}\" sözcüğünün karşıtı ne?",
+   "yer_tutucular": [
+    "W"
+   ],
+   "ornek_dolu_hali": "\"at\" sözcüğünün karşıtı ne?",
+   "kullanim_sayisi": 48
+  },
+  {
+   "kimlik": "istem.1d3f70623a",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "ozet.0"
+   ],
+   "kalip": "Aşağıdaki metni tek cümleyle özetle:\n\n{P}",
+   "yer_tutucular": [
+    "P"
+   ],
+   "ornek_dolu_hali": "Aşağıdaki metni tek cümleyle özetle:\n\nPhong Nha-Ke Bang Parkı (Vietnamca: Vườn quốc gia Phong Nha-Kẻ Bàng), Vietnam'ın Dong Hoi'nin 50 km, Dong Hoi Havalimanı'nın 44 km kuzeyinde ve başkenti Hanoi'nin 450 km güneyinde bulunan Quang Binh'de yer alan millî park. Parkta 70 kilometre toplam uzunluğundaki 300 mağara ve yapay mağara vardır. 2003'te UNESCO'nun Dünya Mirası Alanları listesine eklendi. Ayrıca park zengin biyoçeşitliliğe sahiptir.",
+   "kullanim_sayisi": 23
+  },
+  {
+   "kimlik": "istem.a8ee83fa48",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "tanim_kisi.2"
+   ],
+   "kalip": "Bana {X} hakkında kısa bilgi verir misin?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Bana Pizzi hakkında kısa bilgi verir misin?",
+   "kullanim_sayisi": 33
+  },
+  {
+   "kimlik": "istem.1acfe9486d",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "ozet.3"
+   ],
+   "kalip": "Bu paragrafı kısaltıp tek cümlede anlat:\n\n{P}",
+   "yer_tutucular": [
+    "P"
+   ],
+   "ornek_dolu_hali": "Bu paragrafı kısaltıp tek cümlede anlat:\n\nVikisözlük'te asuman ile ilgili tanım bulabilirsiniz. Asuman, bir kadın ismi, şu anlamlara gelebilir: Asuman Arsan (1934–1997), Türk oyuncu Asuman Baytop (1920–2015), Türk botanikçi Asuman Çakır (d. 1964), Türk oyuncu Asuman Dabak (d. 1970), Türk oyuncu ve seslendirme sanatçısı Asuman Korad (1934–1994), Türk tiyatro ve sinema oyuncusu Asuman Krause (d. 1976), Türk manken, sunucu, şarkıcı ve oyuncu Asuman Özdağlar (d. 1974), Türk bilim insanı",
+   "kullanim_sayisi": 33
+  },
+  {
+   "kimlik": "istem.359ff75fb7",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "tanim.3"
+   ],
+   "kalip": "Kısaca anlatır mısın: {X}",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Kısaca anlatır mısın: 85",
+   "kullanim_sayisi": 250
+  },
+  {
+   "kimlik": "istem.cb38242dce",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "sozluk_anlam.3"
+   ],
+   "kalip": "Sözlükte {W} nasıl tanımlanır?",
+   "yer_tutucular": [
+    "W"
+   ],
+   "ornek_dolu_hali": "Sözlükte uç nasıl tanımlanır?",
+   "kullanim_sayisi": 239
+  },
+  {
+   "kimlik": "istem.213754d738",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "ozet.2"
+   ],
+   "kalip": "{P}\n\nBu metin neyi anlatıyor? Tek cümleyle söyle.",
+   "yer_tutucular": [
+    "P"
+   ],
+   "ornek_dolu_hali": "Bir imp, halk inancı ve batıl inançta sıklıkla tanımlanan bir peri ya da goblin benzeri mitolojik bir varlıktır Avrupa Mitolojisinde farklı versiyonları vardır en bilineni bir masala konu olan Rumpelstiltskin'dir. Impler genellikle tehdit edici veya tehlikeli değillerdir. Ancak uğraştırıcı ve yaramaz küçük doğaüstü varlıklar olarak tanımlanırlar. Genellikle hareketli ve küçük boy olarak tasvir edilirler. Bazı dinler de Tanrı'nın hizmetkarıdırlar.\n\nBu metin neyi anlatıyor? Tek cümleyle söyle.",
+   "kullanim_sayisi": 21
+  },
+  {
+   "kimlik": "istem.bf987cf687",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "sozluk_es.0"
+   ],
+   "kalip": "{W} kelimesinin eş anlamlıları nelerdir?",
+   "yer_tutucular": [
+    "W"
+   ],
+   "ornek_dolu_hali": "ata kelimesinin eş anlamlıları nelerdir?",
+   "kullanim_sayisi": 70
+  },
+  {
+   "kimlik": "istem.822d3c70f6",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "sozluk_zit.0"
+   ],
+   "kalip": "{W} kelimesinin zıt anlamlısı nedir?",
+   "yer_tutucular": [
+    "W"
+   ],
+   "ornek_dolu_hali": "yaş kelimesinin zıt anlamlısı nedir?",
+   "kullanim_sayisi": 35
+  },
+  {
+   "kimlik": "istem.72e35f2d7b",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "sozluk_anlam.1"
+   ],
+   "kalip": "{W} sözcüğünün anlamı nedir?",
+   "yer_tutucular": [
+    "W"
+   ],
+   "ornek_dolu_hali": "ve sözcüğünün anlamı nedir?",
+   "kullanim_sayisi": 226
+  },
+  {
+   "kimlik": "istem.8da25b9486",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "tanim_kisi.3"
+   ],
+   "kalip": "{X} hakkında iki cümlelik bir tanıtım yaz.",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Gökben hakkında iki cümlelik bir tanıtım yaz.",
+   "kullanim_sayisi": 25
+  },
+  {
+   "kimlik": "istem.49ae358b6e",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "tanim.2"
+   ],
+   "kalip": "{X} hakkında kısa bilgi verir misin?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Nim hakkında kısa bilgi verir misin?",
+   "kullanim_sayisi": 178
+  },
+  {
+   "kimlik": "istem.a36c2f4fd9",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "tanim.4"
+   ],
+   "kalip": "{X} için kısa bir ansiklopedi tanımı yaz.",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": ".ss için kısa bir ansiklopedi tanımı yaz.",
+   "kullanim_sayisi": 238
+  },
+  {
+   "kimlik": "istem.4c8930c786",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "tanim_kisi.1"
+   ],
+   "kalip": "{X} kim? Kısaca anlat.",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Isco kim? Kısaca anlat.",
+   "kullanim_sayisi": 52
+  },
+  {
+   "kimlik": "istem.f6f99d2c5f",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "tanim.1"
+   ],
+   "kalip": "{X} ne demektir? Kısaca açıkla.",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Şala ne demektir? Kısaca açıkla.",
+   "kullanim_sayisi": 249
+  },
+  {
+   "kimlik": "istem.40939253ce",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "tanim.0"
+   ],
+   "kalip": "{X} nedir?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "BEA nedir?",
+   "kullanim_sayisi": 237
+  },
+  {
+   "kimlik": "istem.2ce4fe3752",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "yer.1"
+   ],
+   "kalip": "{X} nerede bulunur? Kısaca söyle.",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Kuzdağ nerede bulunur? Kısaca söyle.",
+   "kullanim_sayisi": 104
+  },
+  {
+   "kimlik": "istem.29c826b411",
+   "tur": "istem",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "ozet.1"
+   ],
+   "kalip": "Şu paragrafın ana fikri nedir?\n\n{P}",
+   "yer_tutucular": [
+    "P"
+   ],
+   "ornek_dolu_hali": "Şu paragrafın ana fikri nedir?\n\nHücre bölünmesi, tek hücreli canlıların çoğalması, çok hücreli canlıların büyümesi, erkek ve dişi eşey hücrelerinin meydana gelmesi için gerekli biyolojik olaydır. Bir hücrenin bölünebilmesi için belirli bir büyüklüğe ulaşması ve nükleik asitlere sahip olması gerekmektedir. Canlılar dünyasında, Amitoz (Amitozis) Mitoz (Mitozis) Mayoz (Meiosis) olmak üzere üç farklı tip bölünme vardır. Tek hücreli canlılarda bölünme genellikle amitoz, çok hücrelilerde ise mitoz ve mayoz ile görülür.",
+   "kullanim_sayisi": 23
+  },
+  {
+   "kimlik": "istem.1c52a9a0a1",
+   "tur": "istem",
+   "uretec": [
+    "sft_tatoeba.py"
+   ],
+   "kalip_alani": [
+    "ceviri.en_tr.2"
+   ],
+   "kalip": "\"{en}\" cümlesini Türkçeye çevirir misin?",
+   "yer_tutucular": [
+    "en"
+   ],
+   "ornek_dolu_hali": "\"I'm cold and wet.\" cümlesini Türkçeye çevirir misin?",
+   "kullanim_sayisi": 212
+  },
+  {
+   "kimlik": "istem.973560081c",
+   "tur": "istem",
+   "uretec": [
+    "sft_tatoeba.py"
+   ],
+   "kalip_alani": [
+    "ceviri.tr_en.1"
+   ],
+   "kalip": "Bu cümlenin İngilizcesi nedir? {tr}",
+   "yer_tutucular": [
+    "tr"
+   ],
+   "ornek_dolu_hali": "Bu cümlenin İngilizcesi nedir? Bu bir buz küpü.",
+   "kullanim_sayisi": 232
+  },
+  {
+   "kimlik": "istem.64a4129771",
+   "tur": "istem",
+   "uretec": [
+    "sft_tatoeba.py"
+   ],
+   "kalip_alani": [
+    "ceviri.en_tr.3"
+   ],
+   "kalip": "Bu İngilizce cümlenin Türkçesi nedir? {en}",
+   "yer_tutucular": [
+    "en"
+   ],
+   "ornek_dolu_hali": "Bu İngilizce cümlenin Türkçesi nedir? I must buy one.",
+   "kullanim_sayisi": 239
+  },
+  {
+   "kimlik": "istem.00a581b095",
+   "tur": "istem",
+   "uretec": [
+    "sft_tatoeba.py"
+   ],
+   "kalip_alani": [
+    "ceviri.tr_en.3"
+   ],
+   "kalip": "Translate into English: \"{tr}\"",
+   "yer_tutucular": [
+    "tr"
+   ],
+   "ornek_dolu_hali": "Translate into English: \"O bir an dondu.\"",
+   "kullanim_sayisi": 208
+  },
+  {
+   "kimlik": "istem.4fbe4aeb88",
+   "tur": "istem",
+   "uretec": [
+    "sft_tatoeba.py"
+   ],
+   "kalip_alani": [
+    "ceviri.en_tr.1"
+   ],
+   "kalip": "Translate into Turkish: \"{en}\"",
+   "yer_tutucular": [
+    "en"
+   ],
+   "ornek_dolu_hali": "Translate into Turkish: \"I call him Mike.\"",
+   "kullanim_sayisi": 212
+  },
+  {
+   "kimlik": "istem.8518296ffa",
+   "tur": "istem",
+   "uretec": [
+    "sft_tatoeba.py"
+   ],
+   "kalip_alani": [
+    "ceviri.tr_en.2"
+   ],
+   "kalip": "İngilizceye çevirir misin: \"{tr}\"",
+   "yer_tutucular": [
+    "tr"
+   ],
+   "ornek_dolu_hali": "İngilizceye çevirir misin: \"Bu son fiyat mı?\"",
+   "kullanim_sayisi": 229
+  },
+  {
+   "kimlik": "istem.f8c7dd4634",
+   "tur": "istem",
+   "uretec": [
+    "sft_tatoeba.py"
+   ],
+   "kalip_alani": [
+    "ceviri.en_tr.0"
+   ],
+   "kalip": "Şu cümleyi Türkçeye çevir: \"{en}\"",
+   "yer_tutucular": [
+    "en"
+   ],
+   "ornek_dolu_hali": "Şu cümleyi Türkçeye çevir: \"He's not like us.\"",
+   "kullanim_sayisi": 219
+  },
+  {
+   "kimlik": "istem.df40f8a2fb",
+   "tur": "istem",
+   "uretec": [
+    "sft_tatoeba.py"
+   ],
+   "kalip_alani": [
+    "ceviri.tr_en.0"
+   ],
+   "kalip": "Şu cümleyi İngilizceye çevir: \"{tr}\"",
+   "yer_tutucular": [
+    "tr"
+   ],
+   "ornek_dolu_hali": "Şu cümleyi İngilizceye çevir: \"Kuşa bir taş attım.\"",
+   "kullanim_sayisi": 249
+  },
+  {
+   "kimlik": "istem.6aa2eca689",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P30.0"
+   ],
+   "kalip": "{X} hangi kıtada yer alır?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Niue hangi kıtada yer alır?",
+   "kullanim_sayisi": 42
+  },
+  {
+   "kimlik": "istem.c3d9726b83",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P106.0"
+   ],
+   "kalip": "{X} hangi meslekle tanınır?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "II. Selim hangi meslekle tanınır?",
+   "kullanim_sayisi": 46
+  },
+  {
+   "kimlik": "istem.56dd9e083c",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P569.1"
+   ],
+   "kalip": "{X} hangi tarihte dünyaya geldi?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Al Gore hangi tarihte dünyaya geldi?",
+   "kullanim_sayisi": 43
+  },
+  {
+   "kimlik": "istem.a54868d79f",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P571.0"
+   ],
+   "kalip": "{X} hangi yıl kuruldu ya da başladı?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "M2 hangi yıl kuruldu ya da başladı?",
+   "kullanim_sayisi": 93
+  },
+  {
+   "kimlik": "istem.e785b80da8",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P17.0"
+   ],
+   "kalip": "{X} hangi ülkededir?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Mut hangi ülkededir?",
+   "kullanim_sayisi": 184
+  },
+  {
+   "kimlik": "istem.12c2b1293d",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P27.0"
+   ],
+   "kalip": "{X} hangi ülkenin vatandaşı olarak kayıtlıdır?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "II. Osman hangi ülkenin vatandaşı olarak kayıtlıdır?",
+   "kullanim_sayisi": 82
+  },
+  {
+   "kimlik": "istem.1fb57f0fc3",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P20.1"
+   ],
+   "kalip": "{X} hayatını nerede kaybetti?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "II. Selim hayatını nerede kaybetti?",
+   "kullanim_sayisi": 26
+  },
+  {
+   "kimlik": "istem.2b3d80ffab",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P571.1"
+   ],
+   "kalip": "{X} için kuruluş ya da başlangıç yılı nedir?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Bern için kuruluş ya da başlangıç yılı nedir?",
+   "kullanim_sayisi": 103
+  },
+  {
+   "kimlik": "istem.41750eee1a",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P2043.0"
+   ],
+   "kalip": "{X} kaç kilometre uzunluğundadır?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Tuna kaç kilometre uzunluğundadır?",
+   "kullanim_sayisi": 2
+  },
+  {
+   "kimlik": "istem.1218ec7a88",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P1082.1"
+   ],
+   "kalip": "{X} kaç kişinin yaşadığı bir yerdir?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Muş kaç kişinin yaşadığı bir yerdir?",
+   "kullanim_sayisi": 113
+  },
+  {
+   "kimlik": "istem.4d1bae4dd7",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P112.0"
+   ],
+   "kalip": "{X} kim tarafından kuruldu?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Lima kim tarafından kuruldu?",
+   "kullanim_sayisi": 38
+  },
+  {
+   "kimlik": "istem.97f553a628",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P106.1"
+   ],
+   "kalip": "{X} ne iş yapar ya da yapardı?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "IV. Murad ne iş yapar ya da yapardı?",
+   "kullanim_sayisi": 36
+  },
+  {
+   "kimlik": "istem.0c3c5e27c3",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P569.0"
+   ],
+   "kalip": "{X} ne zaman doğdu?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "V. Murad ne zaman doğdu?",
+   "kullanim_sayisi": 49
+  },
+  {
+   "kimlik": "istem.0487994f8c",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P570.0"
+   ],
+   "kalip": "{X} ne zaman öldü?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "I. Mahmud ne zaman öldü?",
+   "kullanim_sayisi": 14
+  },
+  {
+   "kimlik": "istem.cf0cc28c2a",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P19.0"
+   ],
+   "kalip": "{X} nerede doğdu?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Triple H nerede doğdu?",
+   "kullanim_sayisi": 45
+  },
+  {
+   "kimlik": "istem.9c4f5d6f1c",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P19.1"
+   ],
+   "kalip": "{X} nerede dünyaya geldi?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Spike Lee nerede dünyaya geldi?",
+   "kullanim_sayisi": 39
+  },
+  {
+   "kimlik": "istem.fff30176fe",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P20.0"
+   ],
+   "kalip": "{X} nerede öldü?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Yunus Emre nerede öldü?",
+   "kullanim_sayisi": 25
+  },
+  {
+   "kimlik": "istem.aa75315eb9",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P1082.0"
+   ],
+   "kalip": "{X} nüfusu kaçtır?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Ufa nüfusu kaçtır?",
+   "kullanim_sayisi": 99
+  },
+  {
+   "kimlik": "istem.cc58661823",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P37.1"
+   ],
+   "kalip": "{X} ülkesinde hangi diller resmîdir?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Fiji ülkesinde hangi diller resmîdir?",
+   "kullanim_sayisi": 13
+  },
+  {
+   "kimlik": "istem.584c1c1cd4",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P38.0"
+   ],
+   "kalip": "{X} ülkesinde hangi para birimi kullanılır?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Mali ülkesinde hangi para birimi kullanılır?",
+   "kullanim_sayisi": 33
+  },
+  {
+   "kimlik": "istem.63fa04d13b",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P36.1"
+   ],
+   "kalip": "{X} ülkesinin başkenti hangi şehirdir?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Libya ülkesinin başkenti hangi şehirdir?",
+   "kullanim_sayisi": 12
+  },
+  {
+   "kimlik": "istem.f284af3fbe",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P36.0"
+   ],
+   "kalip": "{X} ülkesinin başkenti neresidir?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Çad ülkesinin başkenti neresidir?",
+   "kullanim_sayisi": 16
+  },
+  {
+   "kimlik": "istem.27a5529acb",
+   "tur": "istem",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P37.0"
+   ],
+   "kalip": "{X} ülkesinin resmî dili nedir?",
+   "yer_tutucular": [
+    "X"
+   ],
+   "ornek_dolu_hali": "Benin ülkesinin resmî dili nedir?",
+   "kullanim_sayisi": 17
+  },
+  {
+   "kimlik": "sarmalayici.a9459463cb",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_bicimbilim.py"
+   ],
+   "kalip_alani": [
+    "bicimbilim.geri.0"
+   ],
+   "kalip": "\"{F}\", {L} fiilinin bildirme kipi {Z} zaman, {N}. {S} şahıs, {O} çekimidir.",
+   "yer_tutucular": [
+    "F",
+    "L",
+    "N",
+    "O",
+    "S",
+    "Z"
+   ],
+   "ornek_dolu_hali": "\"eğecek\", eğmek fiilinin bildirme kipi gelecek zaman, 3. tekil şahıs, olumlu çekimidir.",
+   "kullanim_sayisi": 155
+  },
+  {
+   "kimlik": "sarmalayici.17eaf0a8fd",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_bicimbilim.py"
+   ],
+   "kalip_alani": [
+    "bicimbilim.geri.1"
+   ],
+   "kalip": "\"{L}\" fiilinin çekimidir: {Z} zaman, {N}. {S} şahıs, {O}.",
+   "yer_tutucular": [
+    "L",
+    "N",
+    "O",
+    "S",
+    "Z"
+   ],
+   "ornek_dolu_hali": "\"göçmek\" fiilinin çekimidir: gelecek zaman, 2. tekil şahıs, olumlu.",
+   "kullanim_sayisi": 155
+  },
+  {
+   "kimlik": "sarmalayici.cbbe5e88ac",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.ciftek.1"
+   ],
+   "kalip": "Evet, {a} çift sayıdır.",
+   "yer_tutucular": [
+    "a"
+   ],
+   "ornek_dolu_hali": "Evet, 52 çift sayıdır.",
+   "kullanim_sayisi": 16
+  },
+  {
+   "kimlik": "sarmalayici.702675423a",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.takvim.gun.3"
+   ],
+   "kalip": "Hafta Pazartesi başlar; {n}. gün {gun} günüdür.",
+   "yer_tutucular": [
+    "gun",
+    "n"
+   ],
+   "ornek_dolu_hali": "Hafta Pazartesi başlar; 2. gün Salı günüdür.",
+   "kullanim_sayisi": 7
+  },
+  {
+   "kimlik": "sarmalayici.ee239d4d87",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.ciftek.1"
+   ],
+   "kalip": "Hayır, {a} tek sayıdır.",
+   "yer_tutucular": [
+    "a"
+   ],
+   "ornek_dolu_hali": "Hayır, 3 tek sayıdır.",
+   "kullanim_sayisi": 17
+  },
+  {
+   "kimlik": "sarmalayici.0895db44f4",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.topla.0",
+    "ilkokul.aritmetik.topla.1",
+    "ilkokul.aritmetik.topla.2",
+    "ilkokul.aritmetik.topla.3",
+    "ilkokul.aritmetik.topla.4"
+   ],
+   "kalip": "Onluklar: {oa} + {ob} = {oc}. Birlikler: {ba} + {bb} = {bc}. Toplam: {oc} + {bc} = {c}.",
+   "yer_tutucular": [
+    "ba",
+    "bb",
+    "bc",
+    "c",
+    "oa",
+    "ob",
+    "oc"
+   ],
+   "ornek_dolu_hali": "Onluklar: 30 + 40 = 70. Birlikler: 3 + 5 = 8. Toplam: 70 + 8 = 78.",
+   "kullanim_sayisi": 46
+  },
+  {
+   "kimlik": "sarmalayici.eba696db98",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.orunt.0"
+   ],
+   "kalip": "Sayılar {d} artıyor; sıradaki sayı {c}.",
+   "yer_tutucular": [
+    "c",
+    "d"
+   ],
+   "ornek_dolu_hali": "Sayılar 5 artıyor; sıradaki sayı 38.",
+   "kullanim_sayisi": 76
+  },
+  {
+   "kimlik": "sarmalayici.4d09a0e1e5",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.problem.5"
+   ],
+   "kalip": "Tutar: {f} × {a} = {t} lira. Para üstü: {p} − {t} = {c} lira.",
+   "yer_tutucular": [
+    "a",
+    "c",
+    "f",
+    "p",
+    "t"
+   ],
+   "ornek_dolu_hali": "Tutar: 2 × 8 = 16 lira. Para üstü: 20 − 16 = 4 lira.",
+   "kullanim_sayisi": 37
+  },
+  {
+   "kimlik": "sarmalayici.6025f7ce58",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.yuzde.2"
+   ],
+   "kalip": "{a1} × {p1} ÷ 100 = {c}. {c} lira.",
+   "yer_tutucular": [
+    "a1",
+    "c",
+    "p1"
+   ],
+   "ornek_dolu_hali": "10 × 50 ÷ 100 = 5. 5 lira.",
+   "kullanim_sayisi": 18
+  },
+  {
+   "kimlik": "sarmalayici.ea9098ec8e",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.problem.4"
+   ],
+   "kalip": "{a} + {b} + {d} = {c}. Sınıfta {c} öğrenci olur.",
+   "yer_tutucular": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "ornek_dolu_hali": "9 + 18 + 9 = 36. Sınıfta 36 öğrenci olur.",
+   "kullanim_sayisi": 35
+  },
+  {
+   "kimlik": "sarmalayici.3f556fcc7e",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.problem.6"
+   ],
+   "kalip": "{a} + {b} = {c}. {kisi2} {c} yaşındadır.",
+   "yer_tutucular": [
+    "a",
+    "b",
+    "c",
+    "kisi2"
+   ],
+   "ornek_dolu_hali": "6 + 6 = 12. Ece 12 yaşındadır.",
+   "kullanim_sayisi": 35
+  },
+  {
+   "kimlik": "sarmalayici.ce62b58db0",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.problem.0"
+   ],
+   "kalip": "{a} + {b} = {c}. {kisi} toplam {c} {nesne} topladı.",
+   "yer_tutucular": [
+    "a",
+    "b",
+    "c",
+    "kisi",
+    "nesne"
+   ],
+   "ornek_dolu_hali": "5 + 34 = 39. Can toplam 39 kalem topladı.",
+   "kullanim_sayisi": 39
+  },
+  {
+   "kimlik": "sarmalayici.5c93161c0d",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.ciftek.0"
+   ],
+   "kalip": "{a} tek sayıdır.",
+   "yer_tutucular": [
+    "a"
+   ],
+   "ornek_dolu_hali": "95 tek sayıdır.",
+   "kullanim_sayisi": 13
+  },
+  {
+   "kimlik": "sarmalayici.75a3ad55d5",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.problem.2"
+   ],
+   "kalip": "{a} × {b} = {c}. Toplam {c} {nesne} olur.",
+   "yer_tutucular": [
+    "a",
+    "b",
+    "c",
+    "nesne"
+   ],
+   "ornek_dolu_hali": "2 × 2 = 4. Toplam 4 kalem olur.",
+   "kullanim_sayisi": 38
+  },
+  {
+   "kimlik": "sarmalayici.a770f8b24b",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.problem.7"
+   ],
+   "kalip": "{a} × {b} = {c}. {b} günde {c} sayfa okur.",
+   "yer_tutucular": [
+    "a",
+    "b",
+    "c"
+   ],
+   "ornek_dolu_hali": "2 × 2 = 4. 2 günde 4 sayfa okur.",
+   "kullanim_sayisi": 35
+  },
+  {
+   "kimlik": "sarmalayici.04d17fa58a",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.ciftek.0"
+   ],
+   "kalip": "{a} çift sayıdır.",
+   "yer_tutucular": [
+    "a"
+   ],
+   "ornek_dolu_hali": "84 çift sayıdır.",
+   "kullanim_sayisi": 16
+  },
+  {
+   "kimlik": "sarmalayici.54d55de525",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.problem.3"
+   ],
+   "kalip": "{a} ÷ {b} = {c}. Her çocuğa {c} {nesne} düşer.",
+   "yer_tutucular": [
+    "a",
+    "b",
+    "c",
+    "nesne"
+   ],
+   "ornek_dolu_hali": "6 ÷ 2 = 3. Her çocuğa 3 balon düşer.",
+   "kullanim_sayisi": 37
+  },
+  {
+   "kimlik": "sarmalayici.2a9eea9259",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.problem.1"
+   ],
+   "kalip": "{a} − {b} = {c}. {c} {nesne} kaldı.",
+   "yer_tutucular": [
+    "a",
+    "b",
+    "c",
+    "nesne"
+   ],
+   "ornek_dolu_hali": "9 − 5 = 4. 4 elma kaldı.",
+   "kullanim_sayisi": 28
+  },
+  {
+   "kimlik": "sarmalayici.91a28a9d70",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.karsilastir.0"
+   ],
+   "kalip": "{c} daha büyüktür.",
+   "yer_tutucular": [
+    "c"
+   ],
+   "ornek_dolu_hali": "689 daha büyüktür.",
+   "kullanim_sayisi": 27
+  },
+  {
+   "kimlik": "sarmalayici.8f282dd9ab",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.aritmetik.karsilastir.1"
+   ],
+   "kalip": "{c} daha küçüktür.",
+   "yer_tutucular": [
+    "c"
+   ],
+   "ornek_dolu_hali": "12 daha küçüktür.",
+   "kullanim_sayisi": 36
+  },
+  {
+   "kimlik": "sarmalayici.652381af21",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.takvim.ay.2"
+   ],
+   "kalip": "{n} gündür.",
+   "yer_tutucular": [
+    "n"
+   ],
+   "ornek_dolu_hali": "31 gündür.",
+   "kullanim_sayisi": 8
+  },
+  {
+   "kimlik": "sarmalayici.8968f463d5",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.takvim.ay.3"
+   ],
+   "kalip": "{n}. ayıdır.",
+   "yer_tutucular": [
+    "n"
+   ],
+   "ornek_dolu_hali": "3. ayıdır.",
+   "kullanim_sayisi": 8
+  },
+  {
+   "kimlik": "sarmalayici.e9668169ee",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.takvim.saat.0"
+   ],
+   "kalip": "{s} + {n} dakika = {s2}.",
+   "yer_tutucular": [
+    "n",
+    "s",
+    "s2"
+   ],
+   "ornek_dolu_hali": "2.00 + 60 dakika = 3.00.",
+   "kullanim_sayisi": 66
+  },
+  {
+   "kimlik": "sarmalayici.84520fb2b2",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.birim.1"
+   ],
+   "kalip": "{x} saat = {y} dakika, yarım saat = 30 dakika. Toplam {c} dakika.",
+   "yer_tutucular": [
+    "c",
+    "x",
+    "y"
+   ],
+   "ornek_dolu_hali": "9 saat = 540 dakika, yarım saat = 30 dakika. Toplam 570 dakika.",
+   "kullanim_sayisi": 10
+  },
+  {
+   "kimlik": "sarmalayici.0e8725e7ec",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.birim.6"
+   ],
+   "kalip": "{x} × 100 = {c} santimetre.",
+   "yer_tutucular": [
+    "c",
+    "x"
+   ],
+   "ornek_dolu_hali": "1 × 100 = 100 santimetre.",
+   "kullanim_sayisi": 11
+  },
+  {
+   "kimlik": "sarmalayici.2084d9bfdf",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.birim.5"
+   ],
+   "kalip": "{x} × 1000 = {c} gram.",
+   "yer_tutucular": [
+    "c",
+    "x"
+   ],
+   "ornek_dolu_hali": "8 × 1000 = 8000 gram.",
+   "kullanim_sayisi": 13
+  },
+  {
+   "kimlik": "sarmalayici.a43057caa4",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.birim.7"
+   ],
+   "kalip": "{x} × 1000 = {c} mililitre.",
+   "yer_tutucular": [
+    "c",
+    "x"
+   ],
+   "ornek_dolu_hali": "2 × 1000 = 2000 mililitre.",
+   "kullanim_sayisi": 11
+  },
+  {
+   "kimlik": "sarmalayici.9d1b424473",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.birim.4"
+   ],
+   "kalip": "{x} × 12 = {c} ay.",
+   "yer_tutucular": [
+    "c",
+    "x"
+   ],
+   "ornek_dolu_hali": "2 × 12 = 24 ay.",
+   "kullanim_sayisi": 9
+  },
+  {
+   "kimlik": "sarmalayici.34a46457c5",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.birim.8"
+   ],
+   "kalip": "{x} × 12 = {c} tane.",
+   "yer_tutucular": [
+    "c",
+    "x"
+   ],
+   "ornek_dolu_hali": "7 × 12 = 84 tane.",
+   "kullanim_sayisi": 14
+  },
+  {
+   "kimlik": "sarmalayici.e699488a8f",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.birim.0"
+   ],
+   "kalip": "{x} × 60 = {c} dakika.",
+   "yer_tutucular": [
+    "c",
+    "x"
+   ],
+   "ornek_dolu_hali": "1 × 60 = 60 dakika.",
+   "kullanim_sayisi": 5
+  },
+  {
+   "kimlik": "sarmalayici.28edd0a318",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.birim.2"
+   ],
+   "kalip": "{x} × 60 = {c} saniye.",
+   "yer_tutucular": [
+    "c",
+    "x"
+   ],
+   "ornek_dolu_hali": "1 × 60 = 60 saniye.",
+   "kullanim_sayisi": 9
+  },
+  {
+   "kimlik": "sarmalayici.ae8f82b5d3",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_ilkokul.py"
+   ],
+   "kalip_alani": [
+    "ilkokul.birim.3"
+   ],
+   "kalip": "{x} × 7 = {c} gün.",
+   "yer_tutucular": [
+    "c",
+    "x"
+   ],
+   "ornek_dolu_hali": "4 × 7 = 28 gün.",
+   "kullanim_sayisi": 10
+  },
+  {
+   "kimlik": "sarmalayici.d81293dc7c",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_okuma.py"
+   ],
+   "kalip_alani": [
+    "okuma.ilce"
+   ],
+   "kalip": "{il} ilinin {ilce} ilçesine bağlıdır.",
+   "yer_tutucular": [
+    "il",
+    "ilce"
+   ],
+   "ornek_dolu_hali": "Niğde ilinin Bor ilçesine bağlıdır.",
+   "kullanim_sayisi": 57
+  },
+  {
+   "kimlik": "sarmalayici.fb1dea1320",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "aritmetik.bolme.0",
+    "aritmetik.bolme.1"
+   ],
+   "kalip": "Bölüm {q}, kalan {m}: {b1} × {q} + {m} = {a1}.",
+   "yer_tutucular": [
+    "a1",
+    "b1",
+    "m",
+    "q"
+   ],
+   "ornek_dolu_hali": "Bölüm 5, kalan 6: 15 × 5 + 6 = 81.",
+   "kullanim_sayisi": 64
+  },
+  {
+   "kimlik": "sarmalayici.55021c44b9",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "aritmetik.carpma.2"
+   ],
+   "kalip": "{a1} × {b1} = {c}; {c} lira ödersin.",
+   "yer_tutucular": [
+    "a1",
+    "b1",
+    "c"
+   ],
+   "ornek_dolu_hali": "34 × 95 = 3230; 3230 lira ödersin.",
+   "kullanim_sayisi": 24
+  },
+  {
+   "kimlik": "sarmalayici.12640dc504",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "aritmetik.yuzde.0",
+    "aritmetik.yuzde.2"
+   ],
+   "kalip": "{a_in} yüzde {p_si} {c_dir} ({a1} × {p1} ÷ 100).",
+   "yer_tutucular": [
+    "a1",
+    "a_in",
+    "c_dir",
+    "p1",
+    "p_si"
+   ],
+   "ornek_dolu_hali": "20'nin yüzde 40'ı 8'dir (20 × 40 ÷ 100).",
+   "kullanim_sayisi": 42
+  },
+  {
+   "kimlik": "sarmalayici.ebdb560535",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "aritmetik.yuzde.1"
+   ],
+   "kalip": "{c} lira indirim yapılır ({a1} × {p1} ÷ 100); ürünün yeni fiyatı {y} liradır.",
+   "yer_tutucular": [
+    "a1",
+    "c",
+    "p1",
+    "y"
+   ],
+   "ornek_dolu_hali": "5 lira indirim yapılır (25 × 20 ÷ 100); ürünün yeni fiyatı 20 liradır.",
+   "kullanim_sayisi": 24
+  },
+  {
+   "kimlik": "sarmalayici.dbb42f9dca",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "tarih.fark.0"
+   ],
+   "kalip": "{n} gün.",
+   "yer_tutucular": [
+    "n"
+   ],
+   "ornek_dolu_hali": "23 gün.",
+   "kullanim_sayisi": 70
+  },
+  {
+   "kimlik": "sarmalayici.a21a11e106",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "liste.say.1"
+   ],
+   "kalip": "{n} sözcük var.",
+   "yer_tutucular": [
+    "n"
+   ],
+   "ornek_dolu_hali": "6 sözcük var.",
+   "kullanim_sayisi": 7
+  },
+  {
+   "kimlik": "sarmalayici.a0ca9ffed6",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "liste.say.0"
+   ],
+   "kalip": "{n} öğe var.",
+   "yer_tutucular": [
+    "n"
+   ],
+   "ornek_dolu_hali": "7 öğe var.",
+   "kullanim_sayisi": 35
+  },
+  {
+   "kimlik": "sarmalayici.79c2818eb7",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "tarih.gun.0",
+    "tarih.gun.1"
+   ],
+   "kalip": "{t1}, {gun} günüdür.",
+   "yer_tutucular": [
+    "gun",
+    "t1"
+   ],
+   "ornek_dolu_hali": "19 Ocak 2027, Salı günüdür.",
+   "kullanim_sayisi": 57
+  },
+  {
+   "kimlik": "sarmalayici.ae1de59964",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "birim.4"
+   ],
+   "kalip": "{x} dakika = {s} saat {d} dakika.",
+   "yer_tutucular": [
+    "d",
+    "s",
+    "x"
+   ],
+   "ornek_dolu_hali": "40 dakika = 0 saat 40 dakika.",
+   "kullanim_sayisi": 10
+  },
+  {
+   "kimlik": "sarmalayici.511dd3b11e",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "birim.2"
+   ],
+   "kalip": "{x} g = {y} kilogram.",
+   "yer_tutucular": [
+    "x",
+    "y"
+   ],
+   "ornek_dolu_hali": "2500 g = 2,5 kilogram.",
+   "kullanim_sayisi": 4
+  },
+  {
+   "kimlik": "sarmalayici.0bb0f2c3f6",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "birim.0"
+   ],
+   "kalip": "{x} km = {y} metre.",
+   "yer_tutucular": [
+    "x",
+    "y"
+   ],
+   "ornek_dolu_hali": "20 km = 20.000 metre.",
+   "kullanim_sayisi": 5
+  },
+  {
+   "kimlik": "sarmalayici.6124b1c57c",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "birim.1"
+   ],
+   "kalip": "{x} m = {y} santimetre.",
+   "yer_tutucular": [
+    "x",
+    "y"
+   ],
+   "ornek_dolu_hali": "47 m = 4700 santimetre.",
+   "kullanim_sayisi": 8
+  },
+  {
+   "kimlik": "sarmalayici.94b0cc6f08",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "birim.5"
+   ],
+   "kalip": "{x} ml = {y} litre.",
+   "yer_tutucular": [
+    "x",
+    "y"
+   ],
+   "ornek_dolu_hali": "3250 ml = 3,25 litre.",
+   "kullanim_sayisi": 3
+  },
+  {
+   "kimlik": "sarmalayici.541d467450",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_program.py"
+   ],
+   "kalip_alani": [
+    "birim.3"
+   ],
+   "kalip": "{x} saat = {y} dakika.",
+   "yer_tutucular": [
+    "x",
+    "y"
+   ],
+   "ornek_dolu_hali": "7 saat = 420 dakika.",
+   "kullanim_sayisi": 7
+  },
+  {
+   "kimlik": "sarmalayici.08a2d3cae3",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "sozluk_anlam.0",
+    "sozluk_anlam.1",
+    "sozluk_anlam.2",
+    "sozluk_anlam.3"
+   ],
+   "kalip": "\"{W}\" kelimesinin anlamları:\n{liste}",
+   "yer_tutucular": [
+    "W",
+    "liste"
+   ],
+   "ornek_dolu_hali": "\"müsrif\" kelimesinin anlamları:\n1. (ad) müsrif\n2. (ad) müsrif",
+   "kullanim_sayisi": 331
+  },
+  {
+   "kimlik": "sarmalayici.be469317b7",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "sozluk_es.0",
+    "sozluk_es.1"
+   ],
+   "kalip": "\"{W}\" kelimesinin eş anlamlıları: {liste}.",
+   "yer_tutucular": [
+    "W",
+    "liste"
+   ],
+   "ornek_dolu_hali": "\"pir\" kelimesinin eş anlamlıları: guru.",
+   "kullanim_sayisi": 117
+  },
+  {
+   "kimlik": "sarmalayici.6bda24a4e5",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_sablon.py"
+   ],
+   "kalip_alani": [
+    "sozluk_zit.0",
+    "sozluk_zit.1"
+   ],
+   "kalip": "\"{W}\" kelimesinin zıt anlamlıları: {liste}.",
+   "yer_tutucular": [
+    "W",
+    "liste"
+   ],
+   "ornek_dolu_hali": "\"at\" kelimesinin zıt anlamlıları: atma.",
+   "kullanim_sayisi": 83
+  },
+  {
+   "kimlik": "sarmalayici.bb5efae0c7",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P571.0",
+    "olgu.P571.1"
+   ],
+   "kalip": "{X} için kayıtlı kuruluş ya da başlangıç yılı {T}.",
+   "yer_tutucular": [
+    "T",
+    "X"
+   ],
+   "ornek_dolu_hali": "M2 için kayıtlı kuruluş ya da başlangıç yılı 2014.",
+   "kullanim_sayisi": 196
+  },
+  {
+   "kimlik": "sarmalayici.9ebab20ea1",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P27.0"
+   ],
+   "kalip": "{X} için kayıtlı vatandaşlık: {Y}.",
+   "yer_tutucular": [
+    "X",
+    "Y"
+   ],
+   "ornek_dolu_hali": "Sezen Aksu için kayıtlı vatandaşlık: Türkiye.",
+   "kullanim_sayisi": 82
+  },
+  {
+   "kimlik": "sarmalayici.bdce47a025",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P2043.0"
+   ],
+   "kalip": "{X} yaklaşık {N} kilometre uzunluğundadır.",
+   "yer_tutucular": [
+    "N",
+    "X"
+   ],
+   "ornek_dolu_hali": "Tuna yaklaşık 2850 kilometre uzunluğundadır.",
+   "kullanim_sayisi": 2
+  },
+  {
+   "kimlik": "sarmalayici.3876abd3ae",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P36.0",
+    "olgu.P36.1"
+   ],
+   "kalip": "{X} ülkesinin başkenti {Y}.",
+   "yer_tutucular": [
+    "X",
+    "Y"
+   ],
+   "ornek_dolu_hali": "Irak ülkesinin başkenti Bağdat.",
+   "kullanim_sayisi": 28
+  },
+  {
+   "kimlik": "sarmalayici.454f617afe",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P38.0"
+   ],
+   "kalip": "{X} ülkesinin para birimi: {Y}.",
+   "yer_tutucular": [
+    "X",
+    "Y"
+   ],
+   "ornek_dolu_hali": "Vanuatu ülkesinin para birimi: Vatu.",
+   "kullanim_sayisi": 33
+  },
+  {
+   "kimlik": "sarmalayici.d4433e3e1a",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P37.0",
+    "olgu.P37.1"
+   ],
+   "kalip": "{X} ülkesinin resmî dili: {Y}.",
+   "yer_tutucular": [
+    "X",
+    "Y"
+   ],
+   "ornek_dolu_hali": "Suriye ülkesinin resmî dili: Arapça.",
+   "kullanim_sayisi": 30
+  },
+  {
+   "kimlik": "sarmalayici.eb88a472ba",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P106.0",
+    "olgu.P106.1"
+   ],
+   "kalip": "{X} şu meslekleriyle tanınır: {Y}.",
+   "yer_tutucular": [
+    "X",
+    "Y"
+   ],
+   "ornek_dolu_hali": "II. Selim şu meslekleriyle tanınır: yönetici.",
+   "kullanim_sayisi": 82
+  },
+  {
+   "kimlik": "sarmalayici.60a56927d3",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P569.0",
+    "olgu.P569.1"
+   ],
+   "kalip": "{X}, {T} tarihinde doğdu.",
+   "yer_tutucular": [
+    "T",
+    "X"
+   ],
+   "ornek_dolu_hali": "Al Gore, 31 Mart 1948 tarihinde doğdu.",
+   "kullanim_sayisi": 83
+  },
+  {
+   "kimlik": "sarmalayici.22dc692f3a",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P570.0",
+    "olgu.P570.1"
+   ],
+   "kalip": "{X}, {T} tarihinde hayatını kaybetti.",
+   "yer_tutucular": [
+    "T",
+    "X"
+   ],
+   "ornek_dolu_hali": "IV. Mehmed, 6 Ocak 1693 tarihinde hayatını kaybetti.",
+   "kullanim_sayisi": 39
+  },
+  {
+   "kimlik": "sarmalayici.5425e159f6",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P569.0",
+    "olgu.P569.1"
+   ],
+   "kalip": "{X}, {T} yılında doğdu.",
+   "yer_tutucular": [
+    "T",
+    "X"
+   ],
+   "ornek_dolu_hali": "Ebu Bekir, 573 yılında doğdu.",
+   "kullanim_sayisi": 9
+  },
+  {
+   "kimlik": "sarmalayici.73e3d33604",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P570.0",
+    "olgu.P570.1"
+   ],
+   "kalip": "{X}, {T} yılında hayatını kaybetti.",
+   "yer_tutucular": [
+    "T",
+    "X"
+   ],
+   "ornek_dolu_hali": "İbn-i Sina, 1037 yılında hayatını kaybetti.",
+   "kullanim_sayisi": 5
+  },
+  {
+   "kimlik": "sarmalayici.225a364420",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P19.0",
+    "olgu.P19.1"
+   ],
+   "kalip": "{X}, {Y} doğumludur.",
+   "yer_tutucular": [
+    "X",
+    "Y"
+   ],
+   "ornek_dolu_hali": "Triple H, Nashua doğumludur.",
+   "kullanim_sayisi": 84
+  },
+  {
+   "kimlik": "sarmalayici.130bff11f1",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P30.0"
+   ],
+   "kalip": "{X}, {Y} kıtasında yer alır.",
+   "yer_tutucular": [
+    "X",
+    "Y"
+   ],
+   "ornek_dolu_hali": "Brunei, Asya kıtasında yer alır.",
+   "kullanim_sayisi": 42
+  },
+  {
+   "kimlik": "sarmalayici.49a1d45180",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P17.0"
+   ],
+   "kalip": "{X}, {Y} sınırları içindedir.",
+   "yer_tutucular": [
+    "X",
+    "Y"
+   ],
+   "ornek_dolu_hali": "Doha, Katar sınırları içindedir.",
+   "kullanim_sayisi": 184
+  },
+  {
+   "kimlik": "sarmalayici.4d53b4e94a",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P112.0"
+   ],
+   "kalip": "{X}, {Y} tarafından kuruldu.",
+   "yer_tutucular": [
+    "X",
+    "Y"
+   ],
+   "ornek_dolu_hali": "Emeviler, Muaviye tarafından kuruldu.",
+   "kullanim_sayisi": 38
+  },
+  {
+   "kimlik": "sarmalayici.9653fea4c6",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P1082.0",
+    "olgu.P1082.1"
+   ],
+   "kalip": "{Y} yılı verisine göre {X} nüfusu {N} kişidir.",
+   "yer_tutucular": [
+    "N",
+    "X",
+    "Y"
+   ],
+   "ornek_dolu_hali": "2018 yılı verisine göre Mut nüfusu 62.853 kişidir.",
+   "kullanim_sayisi": 212
+  },
+  {
+   "kimlik": "sarmalayici.6cb753eb9f",
+   "tur": "sarmalayici",
+   "uretec": [
+    "sft_vikiveri.py"
+   ],
+   "kalip_alani": [
+    "olgu.P20.0",
+    "olgu.P20.1"
+   ],
+   "kalip": "Ölüm yeri: {Y}.",
+   "yer_tutucular": [
+    "Y"
+   ],
+   "ornek_dolu_hali": "Ölüm yeri: Köln.",
+   "kullanim_sayisi": 51
+  }
+ ]
+}

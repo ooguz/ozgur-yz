@@ -1,0 +1,9 @@
+{
+ "seed": 1234,
+ "threads": 4,
+ "model": {"vocab_size": 16384, "ctx": 2048, "n_layer": 12, "n_head": 12, "d_model": 768, "ffn": 2048,
+           "bagli_gomme": true, "rope_theta": 10000.0, "qk_norm": false},
+ "train": {"batch_size": 16, "grad_accum": 4, "steps": 7630, "lr": 0.0004, "min_lr": 0.00004, "warmup": 500,
+           "weight_decay": 0.1, "grad_clip": 1.0, "eval_every": 250, "eval_batches": 10, "ckpt_every": 500,
+           "fim_orani": 0.5, "bekci_esik": 1.0}
+}

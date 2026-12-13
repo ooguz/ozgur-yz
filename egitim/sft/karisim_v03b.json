@@ -1,0 +1,226 @@
+{
+ "surum": "0.3b",
+ "tohum": 20261124,
+ "dogrulama_orani": 0.05,
+ "kesik_ele": true,
+ "disla": [
+  "Fotosentez nedir?",
+  "Mıknatıs nedir? Kısaca açıkla.",
+  "Demokrasi ne demektir?",
+  "Bana Mimar Sinan hakkında kısa bilgi ver.",
+  "Yanardağ nasıl bir oluşumdur?",
+  "\"Cömert\" ne demek?",
+  "\"Islak\" kelimesinin zıt anlamlısı nedir?",
+  "37 + 48 kaç eder?",
+  "900 sayısının yüzde 20'si kaçtır?",
+  "7 ile 8'in çarpımı nedir?",
+  "Bir kutuda 12 kalem var. 5 kutuda kaç kalem olur?",
+  "Üç buçuk saat kaç dakikadır?",
+  "10 Mart 2024'ten 5 gün sonra hangi tarihtir?",
+  "Haftanın günlerini sırayla yaz.",
+  "Şu sözcükleri Türk alfabesine göre sırala: zeytin, biber, çay, limon",
+  "Şu cümleyi İngilizceye çevir: \"Yarın kardeşimle pazara gideceğim.\"",
+  "Translate into Turkish: \"The old library closes at six.\"",
+  "Bu cümlenin İngilizcesi nedir? Çorba çok sıcaktı.",
+  "\"gülmek\" fiilinin şimdiki zaman 1. tekil şahıs olumlu çekimi nedir?",
+  "\"okuyacaksın\" sözcüğü hangi fiilin çekimidir? Zamanı ve şahsı nedir?",
+  "Japonya'nın başkenti neresidir?",
+  "Mustafa Kemal Atatürk nerede doğdu?",
+  "Ünlü ressam Orhan Falkızer hakkında bilgi ver.",
+  "Dörtkavşut köyü nerede?",
+  "2041 yılında dünyanın en kalabalık şehri hangisiydi?",
+  "Dün akşam hangi filmi izledim?",
+  "Şu anda dışarısı kaç derece?",
+  "\"Pelvurgan\" ne anlama gelir?",
+  "Kitap okumanın üç yararını yaz.",
+  "Sabah yürüyüşü için arkadaşıma kısa bir davet mesajı yaz.",
+  "Yağmurlu bir gün hakkında iki cümle yaz.",
+  "Evde enerji tasarrufu için ne yapabilirim?",
+  "What is the capital of Italy?",
+  "Give me three tips for learning a new language.",
+  "Which of these is a fruit: carrot, apple, potato?",
+  "What did I have for breakfast today?"
+ ],
+ "kaynaklar": [
+  {
+   "ad": "bilmiyorum",
+   "dosya": "bilmiyorum_v01/sft_bilmiyorum.jsonl",
+   "sha256": "4abcd05dd9cb333de8d06a1199f8703ac7c07d89333894aa256314d47ad52c64",
+   "kategori": null,
+   "n": 220
+  },
+  {
+   "ad": "vikipedi_tanim",
+   "dosya": "karisim_v01/sft_sablon_tr.jsonl",
+   "sha256": "e58ecfdea1f60463ceacba7851efed216b0d111aca17831fba9281fd2b6999ce",
+   "kategori": [
+    "tanim",
+    "tanim_kisi",
+    "yer"
+   ],
+   "n": 1500
+  },
+  {
+   "ad": "vikipedi_ozet",
+   "dosya": "karisim_v01/sft_sablon_tr.jsonl",
+   "sha256": "e58ecfdea1f60463ceacba7851efed216b0d111aca17831fba9281fd2b6999ce",
+   "kategori": [
+    "ozet"
+   ],
+   "n": 100
+  },
+  {
+   "ad": "vikisozluk_anlam",
+   "dosya": "karisim_v01/sft_sablon_tr.jsonl",
+   "sha256": "e58ecfdea1f60463ceacba7851efed216b0d111aca17831fba9281fd2b6999ce",
+   "kategori": [
+    "sozluk_anlam"
+   ],
+   "n": 900
+  },
+  {
+   "ad": "vikisozluk_es_zit",
+   "dosya": "vikisozluk_tam/sft_sablon_tr.jsonl",
+   "sha256": "1a891e4f6e3d4aba9bf2963051b0b2531915e3eacebafe722f12e8050058d831",
+   "kategori": [
+    "sozluk_es",
+    "sozluk_zit"
+   ],
+   "n": 200
+  },
+  {
+   "ad": "program",
+   "dosya": "program_v02/sft_program_tr.jsonl",
+   "sha256": "ea5cd82ab12662cd6b071ea705390f7f2faec6faf5464e8d6249ac796466a1e7",
+   "kategori": null,
+   "n": 900
+  },
+  {
+   "ad": "bicimbilim",
+   "dosya": "bicimbilim_v02/sft_bicimbilim_tr.jsonl",
+   "sha256": "8688bbd76bbb8192c0cbe4823d1e1a1f5c1ba3d082ad105a9398c5fb13e6971d",
+   "kategori": null,
+   "n": 800
+  },
+  {
+   "ad": "tatoeba",
+   "dosya": "tatoeba_v01/sft_tatoeba.jsonl",
+   "sha256": "b9445c8948c17bd5cd603425156b4c89901a9ecfb69b6791d9bee729447b5104",
+   "kategori": null,
+   "n": 1800
+  },
+  {
+   "ad": "vikiveri",
+   "dosya": "vikiveri_v01/sft_vikiveri.jsonl",
+   "sha256": "eac641818741054466b24a27001fbe17f801e56520bee99207b295e7524bb826",
+   "kategori": null,
+   "n": 1200
+  },
+  {
+   "ad": "dolly_open_qa",
+   "dosya": "dolly_v01/sft_dolly.jsonl",
+   "sha256": "cea9f26c3e8c92279694ae5607f8e253751dbfbb86c039055d3aa80c7b81fb6c",
+   "kategori": [
+    "en_open_qa"
+   ],
+   "n": 350
+  },
+  {
+   "ad": "dolly_general_qa",
+   "dosya": "dolly_v01/sft_dolly.jsonl",
+   "sha256": "cea9f26c3e8c92279694ae5607f8e253751dbfbb86c039055d3aa80c7b81fb6c",
+   "kategori": [
+    "en_general_qa"
+   ],
+   "n": 120
+  },
+  {
+   "ad": "dolly_brainstorming",
+   "dosya": "dolly_v01/sft_dolly.jsonl",
+   "sha256": "cea9f26c3e8c92279694ae5607f8e253751dbfbb86c039055d3aa80c7b81fb6c",
+   "kategori": [
+    "en_brainstorming"
+   ],
+   "n": 120
+  },
+  {
+   "ad": "dolly_classification",
+   "dosya": "dolly_v01/sft_dolly.jsonl",
+   "sha256": "cea9f26c3e8c92279694ae5607f8e253751dbfbb86c039055d3aa80c7b81fb6c",
+   "kategori": [
+    "en_classification"
+   ],
+   "n": 200
+  },
+  {
+   "ad": "dolly_closed_qa",
+   "dosya": "dolly_v01/sft_dolly.jsonl",
+   "sha256": "cea9f26c3e8c92279694ae5607f8e253751dbfbb86c039055d3aa80c7b81fb6c",
+   "kategori": [
+    "en_closed_qa"
+   ],
+   "n": 100
+  },
+  {
+   "ad": "dolly_information_extraction",
+   "dosya": "dolly_v01/sft_dolly.jsonl",
+   "sha256": "cea9f26c3e8c92279694ae5607f8e253751dbfbb86c039055d3aa80c7b81fb6c",
+   "kategori": [
+    "en_information_extraction"
+   ],
+   "n": 60
+  },
+  {
+   "ad": "dolly_summarization",
+   "dosya": "dolly_v01/sft_dolly.jsonl",
+   "sha256": "cea9f26c3e8c92279694ae5607f8e253751dbfbb86c039055d3aa80c7b81fb6c",
+   "kategori": [
+    "en_summarization"
+   ],
+   "n": 30
+  },
+  {
+   "ad": "dolly_creative_writing",
+   "dosya": "dolly_v01/sft_dolly.jsonl",
+   "sha256": "cea9f26c3e8c92279694ae5607f8e253751dbfbb86c039055d3aa80c7b81fb6c",
+   "kategori": [
+    "en_creative_writing"
+   ],
+   "n": 20
+  },
+  {
+   "ad": "ilkokul",
+   "dosya": "ilkokul_v01/sft_ilkokul.jsonl",
+   "sha256": "67efcb63b84ba6635b5b9ad281c42c4a97189931fd542e80c3e2e95fc120b07d",
+   "kategori": null,
+   "n": 2000
+  },
+  {
+   "ad": "okuma",
+   "dosya": "okuma_v01/sft_okuma.jsonl",
+   "sha256": "af38f0b7707c364b705c4c284bf4bee1ab80c97fae67a7ee338d5bf3b8081b49",
+   "kategori": null,
+   "n": 2000
+  },
+  {
+   "ad": "taninan",
+   "dosya": "okuma_v01/sft_taninan.jsonl",
+   "sha256": "260444c05d1bea307b2ac2644faf911a817092ef9ff29afae82c70095707a537",
+   "kategori": null,
+   "n": 800
+  },
+  {
+   "ad": "cumle",
+   "dosya": "cumle_v01/sft_cumle.jsonl",
+   "sha256": "e595e8d870a1867707a8e13a386b7da098926ac53e8b820c5cf6272c85ced047",
+   "kategori": null,
+   "n": 400
+  }
+ ],
+ "secim_sonrasi_disla": [
+  "ilkokul.istek.mesaj",
+  "bilmiyorum.",
+  "okuma.dogum_yer_yok"
+ ],
+ "not": "YZ yardımıyla yazılmış cevap kalıplarını taşıyan örnekler çıkarıldı (mesaj, bilmiyorum, metinde yok); insan yazımı gelince geri konacak (Özcan'ın kararı, 2026-11-24)"
+}

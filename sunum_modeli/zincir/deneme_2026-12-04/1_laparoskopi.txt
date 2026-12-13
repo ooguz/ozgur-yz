@@ -1,0 +1,9 @@
+Laparoskopi
+Laparoskopi genel anestezi altında yapılan ve göbek deliğinden ince bir teleskopun karın içine sokularak karın içi organlarının görüntülenmesi prensibine dayanan bir ameliyattır.
+## Ne zaman Uygulanır
+Laporoskopi hem tanı amaçlı hem de tedavi amaçlı kullanılan bir işlemdir. Tanı koymak için uygulanan laporoskopi ile cerrahi işlem gerçekleştirilemez ve yalnızca inceleme yapılarak hastanın şikâyetleri araştırılır. Tedavi amaçlı olarak kullanılan laporoskopi ile özellikle jinekoloji cerrahiler başarı ile gerçekleştirilir. Günümüzde en sık yapılan laparoskopik ameliyat, laparoskopik kolesistektomi denilen safra kesesinin alınması işlemidir.
+## Riskleri
+- Damar, bağırsak ve mesanede zedelenmeler oluşabilir,
+- Hastada enfeksiyon, kanama ve hafif ağrı olabilir,
+- Laporoskopi uygulanırken her an açık ameliyata geçme olasılığı vardır. bu durum oluşum göstermiş komplikasyondan dolayı ya da işlemin laporoskopi ile yapılamayacağından dolayı olabilir.
+- Cerrahiden sonra genellikle sağ omuzda ağrı gelişebilir.

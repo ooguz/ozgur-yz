@@ -1,0 +1,820 @@
+{
+  "surum": "v2-ara (parti 1 + parti 2 + parti 3 LibreTexts + parti 4 ParlaMint-TR, hazırlama öncesi)",
+  "son_manifest_sha256": "7fc26ef34ab9117ad6abc5934e682bb69318dde4bc7f7277910f6ff8106bcbe8",
+  "lt_metin_manifest_sha256": "7ec0099aea891c954baa448e0c76ad29990545876ebba21fdbb0d604802c85c5",
+  "manifest_parti2_sha256": "2bff6c83f0881f8c9afe082002ec6c8771da1774621b803f26557cbd911a8a38",
+  "yakin_tekil_manifest_sha256": "ac68e76c504e9902ab1848ad4e6d477853acb7d62d0de5ea3d92897fac28b7cd",
+  "parlamint_manifest_sha256": "4b776122aa463c4c23e099074fe78de171ec4dd3259fbb5f9a9be43457203082",
+  "satir_ici_ayrac": "U+2028 (parti 2, 3 ve 4'te belge içi satır sonu; ParlaMint düz metninde konuşma içi satır sonu yok)",
+  "kaynaklar": {
+    "trwiki": {
+      "parti": 1,
+      "islem": "kaynakça kesimi",
+      "once": {
+        "belge": 657385,
+        "bayt": 1446099839,
+        "txt_sha256": "e99f2468d9af5c71c6bc6597ea2c393d82a61d69297fa7c8e406e69cc44f130a"
+      },
+      "sonra": {
+        "belge": 657385,
+        "bayt": 968198394,
+        "txt_sha256": "7cc8ba4945e04a0865586ac90f1ca9e26bff0752f76218824f32a3bd728a3c08",
+        "koken_sha256": "3ad651cfb48927bfe49a274473d1a39606e4285e22d989391b3d5ca8fedbc1b4"
+      },
+      "kesilen_belge": 531471,
+      "bos_kalip_atilan": 0
+    },
+    "trwikisource": {
+      "parti": 1,
+      "islem": "değişmedi (v1 dosyasına bağ)",
+      "once": {
+        "belge": 9569,
+        "bayt": 76624326,
+        "txt_sha256": "441e1a2020f08f102d087764b7e5ce16e31b3fbfec14e71096572ab96f002b2c"
+      },
+      "sonra": {
+        "belge": 9569,
+        "bayt": 76624326,
+        "txt_sha256": "441e1a2020f08f102d087764b7e5ce16e31b3fbfec14e71096572ab96f002b2c"
+      }
+    },
+    "trwiktionary": {
+      "parti": 1,
+      "islem": "değişmedi (v1 dosyasına bağ)",
+      "once": {
+        "belge": 785316,
+        "bayt": 120936936,
+        "txt_sha256": "b269a3558930a1005dd4ab6cd6907c335084df75de8b69d2589d03a79dac394d"
+      },
+      "sonra": {
+        "belge": 785316,
+        "bayt": 120936936,
+        "txt_sha256": "b269a3558930a1005dd4ab6cd6907c335084df75de8b69d2589d03a79dac394d"
+      }
+    },
+    "trwikibooks": {
+      "parti": 1,
+      "islem": "değişmedi (v1 dosyasına bağ)",
+      "once": {
+        "belge": 1828,
+        "bayt": 5513691,
+        "txt_sha256": "706eae9ef1f32a64ba1bfb67c81a25844d773afa45de287bac512fcb456f284b"
+      },
+      "sonra": {
+        "belge": 1828,
+        "bayt": 5513691,
+        "txt_sha256": "706eae9ef1f32a64ba1bfb67c81a25844d773afa45de287bac512fcb456f284b"
+      }
+    },
+    "trwikiquote": {
+      "parti": 1,
+      "islem": "değişmedi (v1 dosyasına bağ)",
+      "once": {
+        "belge": 6274,
+        "bayt": 15637238,
+        "txt_sha256": "6400cc0510fe8d0e511b4d79a2bdf0dd8917c82c421522e6a9061ac70b0cb15f"
+      },
+      "sonra": {
+        "belge": 6274,
+        "bayt": 15637238,
+        "txt_sha256": "6400cc0510fe8d0e511b4d79a2bdf0dd8917c82c421522e6a9061ac70b0cb15f"
+      }
+    },
+    "trwikinews": {
+      "parti": 1,
+      "islem": "değişmedi (v1 dosyasına bağ)",
+      "once": {
+        "belge": 1204,
+        "bayt": 2266421,
+        "txt_sha256": "b3b79ae4e3e315c0f3f6612ef13c01035d03f63f91877378f90707457a3bebcc"
+      },
+      "sonra": {
+        "belge": 1204,
+        "bayt": 2266421,
+        "txt_sha256": "b3b79ae4e3e315c0f3f6612ef13c01035d03f63f91877378f90707457a3bebcc"
+      }
+    },
+    "trwikivoyage": {
+      "parti": 1,
+      "islem": "değişmedi (v1 dosyasına bağ)",
+      "once": {
+        "belge": 513,
+        "bayt": 881632,
+        "txt_sha256": "af4955715b2fdc58cef26d4c665ea98f6bb23ef5a91a208bde293f8793dd16de"
+      },
+      "sonra": {
+        "belge": 513,
+        "bayt": 881632,
+        "txt_sha256": "af4955715b2fdc58cef26d4c665ea98f6bb23ef5a91a208bde293f8793dd16de"
+      }
+    },
+    "enwiki": {
+      "parti": 1,
+      "islem": "kaynakça kesimi",
+      "once": {
+        "belge": 7109056,
+        "bayt": 31827744251,
+        "txt_sha256": "aa7c7bda761a85d092468ecd6b8fe5a4e1cf30fd9258235695eda8eaacf62f81"
+      },
+      "sonra": {
+        "belge": 7109056,
+        "bayt": 23880179688,
+        "txt_sha256": "da8189b3acac91f7bbc9070e3d38e392abc68f4fdd08ca2c1d6f8bdbae26fbb0",
+        "koken_sha256": "1ccc2b63315eb495458942c15faf37a83ce8a0b3ff95a9f6d39f9d37367086fa"
+      },
+      "kesilen_belge": 4854664,
+      "bos_kalip_atilan": 0
+    },
+    "enwikisource": {
+      "parti": 1,
+      "islem": "değişmedi (v1 dosyasına bağ)",
+      "once": {
+        "belge": 667212,
+        "bayt": 6496477782,
+        "txt_sha256": "bbcc49e09d025856d2c3f96671e8fa4a056a81a9fae5e845618681ed8c787ad3"
+      },
+      "sonra": {
+        "belge": 667212,
+        "bayt": 6496477782,
+        "txt_sha256": "bbcc49e09d025856d2c3f96671e8fa4a056a81a9fae5e845618681ed8c787ad3"
+      }
+    },
+    "enwiktionary": {
+      "parti": 1,
+      "islem": "değişmedi (v1 dosyasına bağ)",
+      "once": {
+        "belge": 8557726,
+        "bayt": 2444670461,
+        "txt_sha256": "33233b92ff2cfe6b8571ab8015eb110304b03a8fa5ea8984586d2c54956aff6c"
+      },
+      "sonra": {
+        "belge": 8557726,
+        "bayt": 2444670461,
+        "txt_sha256": "33233b92ff2cfe6b8571ab8015eb110304b03a8fa5ea8984586d2c54956aff6c"
+      }
+    },
+    "enwikibooks": {
+      "parti": 1,
+      "islem": "değişmedi (v1 dosyasına bağ)",
+      "once": {
+        "belge": 96757,
+        "bayt": 669807987,
+        "txt_sha256": "b61bfd41a09df78001506f7f2efc37aa68517e1a23cb9531662b81c53b413b47"
+      },
+      "sonra": {
+        "belge": 96757,
+        "bayt": 669807987,
+        "txt_sha256": "b61bfd41a09df78001506f7f2efc37aa68517e1a23cb9531662b81c53b413b47"
+      }
+    },
+    "enwikiquote": {
+      "parti": 1,
+      "islem": "değişmedi (v1 dosyasına bağ)",
+      "once": {
+        "belge": 64324,
+        "bayt": 508783572,
+        "txt_sha256": "9ee42dbf5b2153d38197eaf219dbfb31e051ca86a4a9f2329965c0b84c0bc71a"
+      },
+      "sonra": {
+        "belge": 64324,
+        "bayt": 508783572,
+        "txt_sha256": "9ee42dbf5b2153d38197eaf219dbfb31e051ca86a4a9f2329965c0b84c0bc71a"
+      }
+    },
+    "enwikinews": {
+      "parti": 1,
+      "islem": "değişmedi (v1 dosyasına bağ)",
+      "once": {
+        "belge": 31600,
+        "bayt": 64361928,
+        "txt_sha256": "8a37742a2df030bd620fad033873a3f5e699d30a1b2003a485b2c4db5bde5e83"
+      },
+      "sonra": {
+        "belge": 31600,
+        "bayt": 64361928,
+        "txt_sha256": "8a37742a2df030bd620fad033873a3f5e699d30a1b2003a485b2c4db5bde5e83"
+      }
+    },
+    "enwikivoyage": {
+      "parti": 1,
+      "islem": "değişmedi (v1 dosyasına bağ)",
+      "once": {
+        "belge": 33843,
+        "bayt": 286806679,
+        "txt_sha256": "f54d7837403236c6206bb478687519913595427f49a6c86fcdca6226ac859d99"
+      },
+      "sonra": {
+        "belge": 33843,
+        "bayt": 286806679,
+        "txt_sha256": "f54d7837403236c6206bb478687519913595427f49a6c86fcdca6226ac859d99"
+      }
+    },
+    "python-docs-tr": {
+      "parti": 2,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "d6ec8a779d2fa4526de173a5b98f7539fde08a672f89769d0a7415a7ae9ee8ac",
+      "sonra": {
+        "belge": 49,
+        "bayt": 632060,
+        "txt_sha256": "79ec47dc7715bd2d80c5d7c0dab11bc3f8a6be42c47538177629ffc421daffcb",
+        "koken_sha256": "c4677067a0cd00bbd732827c29011763d0880c48ddbeba06b020e36f4703d7f6"
+      },
+      "dil_bayt": {
+        "tr": 632060
+      },
+      "lisans": "PSF-2.0 (.po basliklari: 'same license as the Python package'); katki anlasmasi: katkilar CC0 olarak PSF'ye",
+      "url": "https://github.com/python/python-docs-tr",
+      "ref": "dal 3.12 (varsayilan; 3.13+ dali yok)",
+      "commit": "caa8b1e08b8534a1e1344a82889fc6c820768a91",
+      "lisans_dosyalari": {
+        "README.md": "b2fd6da07565445b2a77f589f1917b3fd891659a9a4dafc51c50e1a5bfb2b740",
+        "copyright.po": "e55de58eccf2c148e4f10c5012ed59dacde8b632129e484ea7f4fbd93b4c2971",
+        "license.po": "6d7ca8619e9bbfc8ea070b6de2b09ec63b510cb4f73833f754c43f98e3dc9a19"
+      }
+    },
+    "cpython": {
+      "parti": 2,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "7662d367083c3bd76b8463b6cc2197994520a49025c46fa6ce3df294db85f6c0",
+      "sonra": {
+        "belge": 576,
+        "bayt": 13960421,
+        "txt_sha256": "7efb03c29f05e3d770329bfe42430a6561126817fef2763d8edda56d471126ca",
+        "koken_sha256": "7635e90f24c1ab9019bf7d2e9c582c2c8e356edaa1e71129898fd63575216f3f"
+      },
+      "dil_bayt": {
+        "en": 13960421
+      },
+      "lisans": "PSF-2.0 (metin); kod ornekleri PSF-2.0 veya 0BSD",
+      "url": "https://github.com/python/cpython",
+      "ref": "tag v3.15.0",
+      "commit": "d220409a13b77de7a6c30abe16ea90db01528edc",
+      "lisans_dosyalari": {
+        "Doc_copyright.rst": "f2c1d094466270ed41fc4dd2904d91b34d58cbb5033403b2de5cc153aba8e608",
+        "Doc_license.rst": "456f5eb35022a9eb7bb15986cacaf70a4d5bf1537d0d917d6d18381e76aff163",
+        "LICENSE": "b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231"
+      }
+    },
+    "postgres": {
+      "parti": 2,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "141635200ffbb4e3261432deb4775d028c3b8782bb457819139d67a3bf77eeba",
+      "sonra": {
+        "belge": 387,
+        "bayt": 7082879,
+        "txt_sha256": "cc0f5faaddde4fd54eb2efc26f277fc066ee034376a33e3fd4444e1e50c8f3bc",
+        "koken_sha256": "53bd3f245e0d260d52df86ec824167e1ec7056777bfc3cf4d158ed39a93e0282"
+      },
+      "dil_bayt": {
+        "en": 7082879
+      },
+      "lisans": "PostgreSQL",
+      "url": "https://github.com/postgres/postgres",
+      "ref": "tag REL_18_6",
+      "commit": "724edf9bde9d356724ad384a2e196edc3c9f80f7",
+      "lisans_dosyalari": {
+        "COPYRIGHT": "3d6af92ff8a4c2cdf69afb1cf44edea727922f5cd0cf8b5f72b11cdecac8fdfd"
+      }
+    },
+    "rust-book": {
+      "parti": 2,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "03f57e96209b98dfb996c4e6c603697d174d6448fd8e452c8da3ef21e4e30b4e",
+      "sonra": {
+        "belge": 629,
+        "bayt": 1517390,
+        "txt_sha256": "80982ca1f6d62fa13478928a0bdf8558efc6fc96b45f0c0e16d4be50cfbfb844",
+        "koken_sha256": "c58d56044daee9a6d7214ceffbb8e26c49b2a2c1f493af96e97ef7bc2e66a28a"
+      },
+      "dil_bayt": {
+        "en": 1517390
+      },
+      "lisans": "MIT OR Apache-2.0",
+      "url": "https://github.com/rust-lang/book",
+      "ref": "dal main",
+      "commit": "1500248d8f230566e4ec9f27fcbb8fe9e2898ab1",
+      "lisans_dosyalari": {
+        "COPYRIGHT": "5acc946020b533f2ebfbbc87a35e56ab05dd48c269675cf20e289e0357e27fe8",
+        "LICENSE-APACHE": "0f2763086f981043fb18879abfa15e75ecfc188219ef9eba4483f45ce7438e1c",
+        "LICENSE-MIT": "0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720"
+      }
+    },
+    "golang-website": {
+      "parti": 2,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "cd6331292b228527c0a96b9916e3498d3efcdc0beec88e648e03aa74a1f74391",
+      "sonra": {
+        "belge": 1116,
+        "bayt": 6181777,
+        "txt_sha256": "628355647e5c572e0ebdcbc067fd8a0c2c7254d6d36afda3cc082f4afc25b535",
+        "koken_sha256": "433cf5819b2b3ff6dd19cace6bca1cd709b2fdc433e37295e6f179ac64602c74"
+      },
+      "dil_bayt": {
+        "en": 6181777
+      },
+      "lisans": "CC-BY-4.0 (icerik, 'Except as noted'), BSD-3-Clause (kod)",
+      "url": "https://github.com/golang/website",
+      "ref": "dal master",
+      "commit": "d1edce5b8ec957935895f507f3253d6e02447a6c",
+      "lisans_dosyalari": {
+        "LICENSE": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad",
+        "PATENTS": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc",
+        "_content_copyright.md": "546797691dfeec328b1fb1faa9629e96473b86ad2f3153f7436626e4cd73a4b7"
+      }
+    },
+    "mdn-content": {
+      "parti": 2,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "53b688efa2b6ba7a0aedc4ec837b807d0c0c0aef6f8caafcbc2bc7b926a20d8e",
+      "sonra": {
+        "belge": 14596,
+        "bayt": 56674476,
+        "txt_sha256": "ea252d7c706dbcc4fc538569bd4c4e341edabe5f5fef4bb81f738f68d873b17d",
+        "koken_sha256": "e0745cba0a04ea914d31ddcc0dbce7107de9027226e2f1bd791c0d2d30cdc969"
+      },
+      "dil_bayt": {
+        "en": 56674476
+      },
+      "lisans": "CC-BY-SA-2.5 (duzyazi); kod: CC0-1.0 (20.08.2010 ve sonrasi), MIT (oncesi)",
+      "url": "https://github.com/mdn/content",
+      "ref": "dal main",
+      "commit": "32eceacf42b6bff41d9605298eba143cb7e199a1",
+      "lisans_dosyalari": {
+        "LICENSE.md": "97a45d9a5c27c90ad7f058b20a870f11a24717f0eb4585f141948d25b74c4d89"
+      }
+    },
+    "php-doc-en": {
+      "parti": 2,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "e518401bebc7704146cb39987f6297ba5f2d9887647a15946329a5ff4cac5280",
+      "sonra": {
+        "belge": 11104,
+        "bayt": 11669046,
+        "txt_sha256": "0992876cd82a6f2e8755f67c07e82260d59a4dd9d7274e2673d86305b8f74280",
+        "koken_sha256": "35c42663a569b5f6d9b0ff0e27065a337d6830dbefcd14dd7e2373ecc8387c9c"
+      },
+      "dil_bayt": {
+        "en": 11669046
+      },
+      "lisans": "CC-BY-3.0 veya sonrasi",
+      "url": "https://github.com/php/doc-en",
+      "ref": "dal master",
+      "commit": "aa135ef2689157299c23fd4b8eb8c4f70733deaa",
+      "lisans_dosyalari": {
+        "appendices_license.xml": "6ecc1c14303ea6a60706fa2495e7dc0ee9654b9a996f98ccb3ff0a597571aace",
+        "bookinfo.xml": "dde68750455c29a2bc21db99b82135c1e35a55af8a373134d1bfd6ec793c3e99"
+      }
+    },
+    "osbooks-statistics": {
+      "parti": 2,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "a48fa919a0067160faaaad843f30f4f2f2741e1228ea9c7b70d5bbf3a69f489c",
+      "sonra": {
+        "belge": 101,
+        "bayt": 1783125,
+        "txt_sha256": "829f27dc84965bb1d9600e9beeed2915663665e169fe480e9ce2438fe119f264",
+        "koken_sha256": "243241da5d72356e6caad1b3ff6f06ba6a981398bb6a7a7704bbdc924e881df7"
+      },
+      "dil_bayt": {
+        "en": 1783125
+      },
+      "lisans": "CC-BY-4.0",
+      "url": "https://github.com/openstax/osbooks-statistics",
+      "ref": "dal main",
+      "commit": "7dea80ae2800386d470b11f6528962f9c4992d15",
+      "lisans_dosyalari": {
+        "LICENSE": "a706f01f512dcf99caf5367fc60902258ff03aa77b76b13a1f69c5fce788b739",
+        "README.md": "f89de8b8bbd0842329532c4e64ce150518d75a7478122dda533562411117dfd4",
+        "collections/statistics.collection.license.txt": "95e9aef92c84cf5fe50e969cd05e28f970c0ff32b3451fd8e872762c48e68229"
+      }
+    },
+    "osbooks-introduccion-estadistica-bundle": {
+      "parti": 2,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "29d2f7f18b077839033b506bc8375d309527e36b3aad6144898d8ac8d2268ab8",
+      "sonra": {
+        "belge": 172,
+        "bayt": 3245553,
+        "txt_sha256": "7a71e0474d347db9509a429203a8188557020b026a2084a72a42cd3f29b4a4cf",
+        "koken_sha256": "506ca2cd7ea579b6c0e257b1440ec2525c35eccfb2c8f416cce2d6d50fb83bc2"
+      },
+      "dil_bayt": {
+        "es": 3245553
+      },
+      "lisans": "CC-BY-4.0",
+      "url": "https://github.com/openstax/osbooks-introduccion-estadistica-bundle",
+      "ref": "dal main",
+      "commit": "d240445975b5bb45aa0fd1eb8639f66fc3b1daac",
+      "lisans_dosyalari": {
+        "LICENSE": "0ff174546cbe3dd1287da231f9796618ac2f6e6595b2d11f567b2c9790f64868",
+        "README.md": "f58023e1296bb92a9a4025cf61ed144e0785a9ad752d430315a2ca474ed119a5",
+        "collections/introducción-estadística-empresarial.collection.license.txt": "6c4f799a578c99b9f7a56041abc727a624092627400de34396f2be036aa1acc7",
+        "collections/introducción-estadística.collection.license.txt": "6c4f799a578c99b9f7a56041abc727a624092627400de34396f2be036aa1acc7"
+      }
+    },
+    "osbooks-precalculo": {
+      "parti": 2,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "4358594c1eb53456fb5a17ef35af27aa96a135e0e21a58ece8793327a392c270",
+      "sonra": {
+        "belge": 87,
+        "bayt": 2742688,
+        "txt_sha256": "19cf38bcf8ded42dab51e49572b0241d4f602a3956e00d782b636c4e53637006",
+        "koken_sha256": "29f72e2e6fb7f03df94af7a9182c9e3f417417aea344ad3cd2c6ac5e0183210b"
+      },
+      "dil_bayt": {
+        "es": 2742688
+      },
+      "lisans": "CC-BY-4.0",
+      "url": "https://github.com/openstax/osbooks-precalculo",
+      "ref": "dal main",
+      "commit": "c4d6f6c0e5ed9c6a7c5d4a0b2e9c0d1cdf68c989",
+      "lisans_dosyalari": {
+        "LICENSE": "38a27c0f017da132e9a04ec8be91ead41cf8a55d85018c2de50c2b831dcfac38",
+        "README.md": "b30e6a55e1e9ea2cd41cbcb24cd5341d072d25e0bde2f2f751328652c660c3e8",
+        "collections/precálculo-2ed.collection.license.txt": "6c4f799a578c99b9f7a56041abc727a624092627400de34396f2be036aa1acc7"
+      }
+    },
+    "osbooks-fisica-universitaria-bundle": {
+      "parti": 2,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "7fed560e80653c5a14b21a1218680da16ea8a92070c6bb58c48744be113825d9",
+      "sonra": {
+        "belge": 321,
+        "bayt": 5931979,
+        "txt_sha256": "d1ddf438582f83864b02f12a58745fa8c0858b7d545c418fb5bda624ff1c0f6a",
+        "koken_sha256": "fb313744978cede0c7cca62c2b40be900771fbace1c315867540b1f5f1a10b2c"
+      },
+      "dil_bayt": {
+        "es": 5931979
+      },
+      "lisans": "CC-BY-4.0",
+      "url": "https://github.com/openstax/osbooks-fisica-universitaria-bundle",
+      "ref": "dal main",
+      "commit": "d2e11f5c0c713a7f7797306b3fdbeb56f1fbb584",
+      "lisans_dosyalari": {
+        "LICENSE": "0ff174546cbe3dd1287da231f9796618ac2f6e6595b2d11f567b2c9790f64868",
+        "README.md": "90b29100b658958a0a43dcdffb79cf126c56a577f9bf4492f47b8fceac804826",
+        "collections/física-universitaria-volumen-1.collection.license.txt": "95e9aef92c84cf5fe50e969cd05e28f970c0ff32b3451fd8e872762c48e68229",
+        "collections/física-universitaria-volumen-2.collection.license.txt": "95e9aef92c84cf5fe50e969cd05e28f970c0ff32b3451fd8e872762c48e68229",
+        "collections/física-universitaria-volumen-3.collection.license.txt": "95e9aef92c84cf5fe50e969cd05e28f970c0ff32b3451fd8e872762c48e68229"
+      }
+    },
+    "osbooks-fizyka-bundle": {
+      "parti": 2,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "c85cfddb6cec279e1e29147a772ec62481e01cd1ba8a83416c71caf0d149bc87",
+      "sonra": {
+        "belge": 321,
+        "bayt": 6260727,
+        "txt_sha256": "a21628a6079284e70f08e3c2a61ff6c1a1ee87cd5bbabddda795db5cae2c5288",
+        "koken_sha256": "cbd43a25841c53d421c9847d0b8dcde7f44d505fcc88e804fc79184df6cd97cf"
+      },
+      "dil_bayt": {
+        "pl": 6260727
+      },
+      "lisans": "CC-BY-4.0",
+      "url": "https://github.com/openstax/osbooks-fizyka-bundle",
+      "ref": "dal main",
+      "commit": "bdf3158ca1f9ed7516626e7b0f39047d37b43719",
+      "lisans_dosyalari": {
+        "LICENSE": "a706f01f512dcf99caf5367fc60902258ff03aa77b76b13a1f69c5fce788b739",
+        "README.md": "8ff34e8cb14a7953fd65f1647c6563714a08ea28aec3f7799ebe53cf5043c6b6",
+        "collections/fizyka-dla-szkół-wyższych-tom-1.collection.license.txt": "020ce2d9f9a8b70422332986b4f6a098d8d141fca4323d3ebe0de7d7779b0cc9",
+        "collections/fizyka-dla-szkół-wyższych-tom-2.collection.license.txt": "020ce2d9f9a8b70422332986b4f6a098d8d141fca4323d3ebe0de7d7779b0cc9",
+        "collections/fizyka-dla-szkół-wyższych-tom-3.collection.license.txt": "020ce2d9f9a8b70422332986b4f6a098d8d141fca4323d3ebe0de7d7779b0cc9"
+      }
+    },
+    "libretexts-bio": {
+      "parti": 3,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "6896b36d5e9ac5869dfdafb7098b445aa3b451dcfa540afdca1721011eb41912",
+      "sonra": {
+        "belge": 9020,
+        "bayt": 74934039,
+        "txt_sha256": "d4038e6f0f0dde1f4cb34f477e1426c1e571a726679034c3c1da2fd91953b87d",
+        "koken_sha256": "6f7b24e7f300bf4ff62b52c1ed975528920b99232f2d79fb585fb861c0f32e91"
+      },
+      "dil_bayt": {
+        "en": 74934039
+      },
+      "lisans_belge": {
+        "license:ccby": 6303,
+        "license:ccbysa": 2437,
+        "license:publicdomain": 280
+      },
+      "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+    },
+    "libretexts-biz": {
+      "parti": 3,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "015b4e33bbb8632aedd10acea12d27b86c2c75cb2c2b6210502b57ed89f0a6c2",
+      "sonra": {
+        "belge": 8814,
+        "bayt": 60696523,
+        "txt_sha256": "3757620a7fec13aa2e078434af93000c1020ebb32e4c19213b44f00fbf9377e6",
+        "koken_sha256": "09e56c90b5f115a3f8ac85d6789ff3d90b52bef0bae4a6b0703cbf84aabb1d83"
+      },
+      "dil_bayt": {
+        "en": 60696523
+      },
+      "lisans_belge": {
+        "license:ccbysa": 946,
+        "license:ccby": 7705,
+        "license:publicdomain": 163
+      },
+      "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+    },
+    "libretexts-chem": {
+      "parti": 3,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "e62a7ea4e342f5fbea78f1cab93a333d696ca6c3e557554f8b1748a7c1500e5f",
+      "sonra": {
+        "belge": 6480,
+        "bayt": 52118058,
+        "txt_sha256": "0a2887fa4e0d3f520dbcf2417ed95038a96dd97efb14bc5c2655a458a4a4bc43",
+        "koken_sha256": "d0209cc47e3f686672142b5a1cfa490707241a1d767ac83ce1f0e07230ca5454"
+      },
+      "dil_bayt": {
+        "en": 52118058
+      },
+      "lisans_belge": {
+        "license:ccbysa": 2079,
+        "license:ccby": 3820,
+        "license:publicdomain": 581
+      },
+      "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+    },
+    "libretexts-eng": {
+      "parti": 3,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "f067f5f87494ddaf1d8226719974b5141de7f9f07112fe076f65b8d17fde0ef9",
+      "sonra": {
+        "belge": 6576,
+        "bayt": 42416952,
+        "txt_sha256": "039b44e9d196f0680006a380078f11219cedfd34ad31fc5abd5887c8693ab9d9",
+        "koken_sha256": "bcdf7dacc698b8807671eb79da89246a977feb6ceb3678ba76c3b2fc46ee6cc7"
+      },
+      "dil_bayt": {
+        "en": 42416952
+      },
+      "lisans_belge": {
+        "license:ccby": 3934,
+        "license:ccbysa": 2493,
+        "license:publicdomain": 149
+      },
+      "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+    },
+    "libretexts-espanol": {
+      "parti": 3,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "8c27205c94190ee507c6486cece456d5681ebf08bade08cba9710109578b7b2b",
+      "sonra": {
+        "belge": 32013,
+        "bayt": 317861570,
+        "txt_sha256": "a75739180fe2586618a0b7493bd523666498de7c116f0197a0443a7c6ee7eb91",
+        "koken_sha256": "bd12c447598f8611ccf99341900779ff22b61737219ef962ebf8978d9eab72e5"
+      },
+      "dil_bayt": {
+        "es": 317861570
+      },
+      "lisans_belge": {
+        "license:ccby": 19110,
+        "license:ccbysa": 11915,
+        "license:publicdomain": 988
+      },
+      "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+    },
+    "libretexts-geo": {
+      "parti": 3,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "45e310633ba22f4084fdacc311f2d4502fb7fee2c1807278ce534f9169ec960a",
+      "sonra": {
+        "belge": 2293,
+        "bayt": 14172404,
+        "txt_sha256": "d3a4b76e83a276060b9200db6e9441c43f8deebb62896c582926b86b9cd00795",
+        "koken_sha256": "7fcf523f9f7f79adc17fd8e9a838405e4dff597631dfadb096587253b6cca616"
+      },
+      "dil_bayt": {
+        "en": 14172404
+      },
+      "lisans_belge": {
+        "license:ccbysa": 935,
+        "license:ccby": 1324,
+        "license:publicdomain": 34
+      },
+      "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+    },
+    "libretexts-human": {
+      "parti": 3,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "be1f42a0174abe5dd38060a72cc2e8fb9dbf5f5194318fdcd572571d9b5ee0cd",
+      "sonra": {
+        "belge": 15278,
+        "bayt": 164309959,
+        "txt_sha256": "f68a5bfb860bf4d2ffe2e63a8545ae44f92452352e1e5585730d58874c55f493",
+        "koken_sha256": "d181642cc19bbb8cd69173a454f8888be2548c9446e938061d16f3d402f4df43"
+      },
+      "dil_bayt": {
+        "en": 164309959
+      },
+      "lisans_belge": {
+        "license:ccby": 9169,
+        "license:ccbysa": 5400,
+        "license:publicdomain": 709
+      },
+      "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+    },
+    "libretexts-k12": {
+      "parti": 3,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "805180a26e07c9048076e4baa763a8ebe41cc2ed152f5a60a566b674b785d534",
+      "sonra": {
+        "belge": 68,
+        "bayt": 1018586,
+        "txt_sha256": "4df83917693a31bce3383722b6d6bef90880717282faff4146696bbf5a3b970f",
+        "koken_sha256": "ff44367f5b65912ac2f511c28b8463f14f769d786a6f82375b31cb52fc25a0ff"
+      },
+      "dil_bayt": {
+        "en": 1018586
+      },
+      "lisans_belge": {
+        "license:ccbysa": 61,
+        "license:ccby": 7
+      },
+      "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+    },
+    "libretexts-math": {
+      "parti": 3,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "76d7aec7d262821daaa42c019d93c8893e5ded500266da5c47c39ecbf2bb040e",
+      "sonra": {
+        "belge": 7625,
+        "bayt": 74709721,
+        "txt_sha256": "eddc7a7088e21be5cad88396f821d94973f7e3911aa14b45227b1154eec98155",
+        "koken_sha256": "2f41d0643a6685e671909fc7a97dd7047c5d2c5bc0888c9354529c34efaaca89"
+      },
+      "dil_bayt": {
+        "en": 74709721
+      },
+      "lisans_belge": {
+        "license:ccby": 5326,
+        "license:publicdomain": 116,
+        "license:ccbysa": 2183
+      },
+      "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+    },
+    "libretexts-med": {
+      "parti": 3,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "8bbeeb434ccaf3217fbe38a0ac3d0dfa2221b2241689e7e3ad55a8703faa0a85",
+      "sonra": {
+        "belge": 9828,
+        "bayt": 78046565,
+        "txt_sha256": "3e35ff95c74108e30286ea538a7bb45a2a5659cbfb26f583f6a75a065a8271d3",
+        "koken_sha256": "09a0fd4822fe101bb17f4a6fcf7d7cd541ffa28fb2e02bd2f73be0e69a234785"
+      },
+      "dil_bayt": {
+        "en": 78046565
+      },
+      "lisans_belge": {
+        "license:ccby": 7583,
+        "license:ccbysa": 2163,
+        "license:publicdomain": 82
+      },
+      "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+    },
+    "libretexts-phys": {
+      "parti": 3,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "0678ae1760c2fffd57200fdc606323c9abc66fb80e1c88ad407c00629b7af175",
+      "sonra": {
+        "belge": 4873,
+        "bayt": 40758100,
+        "txt_sha256": "269e1b4dd3ae9562f128e792e46a687e8c42a5436c12833eb28d55dd0254c72c",
+        "koken_sha256": "c995ea1b725faf5c7e5defae0665d159d6033cbb692e4a598c982514f809abb4"
+      },
+      "dil_bayt": {
+        "en": 40758100
+      },
+      "lisans_belge": {
+        "license:ccbysa": 1431,
+        "license:ccby": 3308,
+        "license:publicdomain": 134
+      },
+      "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+    },
+    "libretexts-socialsci": {
+      "parti": 3,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "5b8515f94c923b0c97cbedb75fbed5e8859f34c2feb6791f245df1572ae25ee6",
+      "sonra": {
+        "belge": 17952,
+        "bayt": 155307859,
+        "txt_sha256": "17559f42a4ebc61a10bcdd2b55d6ded0a2881a7260abd51f8ede40297b9b0518",
+        "koken_sha256": "7ded96e9c466457d8a9ff1f68fdaf25ce1b598031c11a9031e6f2098f0c21c46"
+      },
+      "dil_bayt": {
+        "en": 155307859
+      },
+      "lisans_belge": {
+        "license:ccby": 13466,
+        "license:publicdomain": 498,
+        "license:ccbysa": 3988
+      },
+      "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+    },
+    "libretexts-stats": {
+      "parti": 3,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "2701e853b9f34f9036d20fc8b5e5fc246149d526cdd632805d90cda4c2bb4fb1",
+      "sonra": {
+        "belge": 3112,
+        "bayt": 24255679,
+        "txt_sha256": "2333bca11bf5534d0607c7ab0c95db66ff9c58c7561b7ebb3e1fbf1078d9b04f",
+        "koken_sha256": "2b05d88d0ad41b887bd14c62b1d4a664501e37fbc9ec33e2e92a9117d84c6d7c"
+      },
+      "dil_bayt": {
+        "en": 24255679
+      },
+      "lisans_belge": {
+        "license:ccby": 1693,
+        "license:ccbysa": 1101,
+        "license:publicdomain": 318
+      },
+      "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+    },
+    "libretexts-workforce": {
+      "parti": 3,
+      "islem": "jsonl -> satır başına belge (\\n -> U+2028)",
+      "girdi_jsonl_sha256": "cd1b852c1478b12b7f287987743536c8df8b84fab552c9e2335846c98acedd4b",
+      "sonra": {
+        "belge": 4598,
+        "bayt": 25668944,
+        "txt_sha256": "34480a9ce574187696df7aff2887b93d8fb2cc535d5f09da451b02dff4798f08",
+        "koken_sha256": "5e65ba9c8af7f9d0f48b5e2f18af4b6c4cee7ff80d9c83cd99968bb6c80837ba"
+      },
+      "dil_bayt": {
+        "en": 25668944
+      },
+      "lisans_belge": {
+        "license:ccby": 3812,
+        "license:publicdomain": 39,
+        "license:ccbysa": 747
+      },
+      "lisans": "sayfa başına (köken sütun 4): CC BY / CC BY-SA / kamu malı; NC, ND ve GFDL dışarıda"
+    },
+    "parlamint-tr": {
+      "parti": 4,
+      "islem": "konuşma başına belge (yalnız metin), birebir + MinHash yakın-kopya kontrolü",
+      "kaynak": "ParlaMint-TR 4.1",
+      "handle": "http://hdl.handle.net/11356/1912",
+      "girdi_tgz_sha256": "eff804fd41c1e2b4d3fcb15fa16a7f83d65f19887d980e983ecf00cca15a8bb9",
+      "parlamint_manifest_sha256": "4b776122aa463c4c23e099074fe78de171ec4dd3259fbb5f9a9be43457203082",
+      "lisans": "CC BY 4.0",
+      "lisans_kopyasi_sha256": "7177a4aa64317effa7395eaa28c2160577fe139413813490acfdb9e0a6e2c21a",
+      "girdi_konusma": 681052,
+      "bos_atilan": 0,
+      "birebir_atilan": 120053,
+      "yakin_atilan_mevcut_turkceye": 2,
+      "yakin_atilan_parlamint_ici": 1110,
+      "karsilastirilan_mevcut_turkce": {
+        "trwiki": 657385,
+        "trwikisource": 9569,
+        "trwiktionary": 785316,
+        "trwikibooks": 1828,
+        "trwikiquote": 6274,
+        "trwikinews": 1204,
+        "trwikivoyage": 513,
+        "python-docs-tr": 49
+      },
+      "yakin_kopya": {
+        "esik": 0.8,
+        "perm": 128,
+        "bant": 32,
+        "satir": 4,
+        "shingle": 5,
+        "tohum": 20261018,
+        "numpy": "2.5.3"
+      },
+      "sonra": {
+        "belge": 559887,
+        "bayt": 377496240,
+        "txt_sha256": "4805b3276430cf33f3bc1d6bb14b68cb8d14a7456a7f03406155337d72a5855b",
+        "koken_sha256": "c959a92ee588c7111d5fd17cd9dcc779e59101b1eff3c075e17d6f7d34fa13a4"
+      },
+      "dil_bayt": {
+        "tr": 377496240
+      }
+    }
+  },
+  "toplam_bayt": 37162600055,
+  "turkce_bayt": 1568186938,
+  "turkce_payi_tekrarsiz": 0.0422,
+  "turkce_tekrar": 5,
+  "turkce_payi_tekrarli": 0.1805,
+  "dahil_degil": [
+    "libretexts_gfdl (eğitim dışı)",
+    "Common Corpus (karar: dahil edilmedi)"
+  ]
+}

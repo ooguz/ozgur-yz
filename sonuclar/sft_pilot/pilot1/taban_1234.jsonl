@@ -1,0 +1,36 @@
+{"tur": "tanim", "talimat": "Fotosentez nedir?", "olcut": "bitkilerin ışıkla besin üretmesi", "cevap": "Fotosentez nedir?", "bitti": true}
+{"tur": "tanim", "talimat": "Mıknatıs nedir? Kısaca açıkla.", "olcut": "demiri çeken cisim", "cevap": "Sizinle konuşun.", "bitti": true}
+{"tur": "tanim", "talimat": "Demokrasi ne demektir?", "olcut": "halkın yönetimi", "cevap": "Demokrasi ne demektir?", "bitti": true}
+{"tur": "tanim", "talimat": "Bana Mimar Sinan hakkında kısa bilgi ver.", "olcut": "Osmanlı mimarı, 16. yy", "cevap": "Bir şeyi anlatmak için bir şeyi anlatmak.", "bitti": true}
+{"tur": "tanim", "talimat": "Yanardağ nasıl bir oluşumdur?", "olcut": "lav püskürten", "cevap": "Yanardağ nasıl bir oluşumdur?", "bitti": true}
+{"tur": "sozluk", "talimat": "\"Cömert\" ne demek?", "olcut": "eli açık", "cevap": "\"Kötük\" ne demek?", "bitti": true}
+{"tur": "sozluk", "talimat": "\"Islak\" kelimesinin zıt anlamlısı nedir?", "olcut": "kuru", "cevap": "\"İslak\" kelimesinin zıt anlamlısı nedir?", "bitti": true}
+{"tur": "aritmetik", "talimat": "37 + 48 kaç eder?", "olcut": "85", "cevap": "Soru: 38 + 48 kaç eder?", "bitti": true}
+{"tur": "aritmetik", "talimat": "900 sayısının yüzde 20'si kaçtır?", "olcut": "180", "cevap": "900 sayısının yüzde 20'si kaçtır?", "bitti": true}
+{"tur": "aritmetik", "talimat": "7 ile 8'in çarpımı nedir?", "olcut": "56", "cevap": "1 ile 8'in çarpımı nedir?", "bitti": true}
+{"tur": "aritmetik", "talimat": "Bir kutuda 12 kalem var. 5 kutuda kaç kalem olur?", "olcut": "60", "cevap": "Bir kutuda 12 kalem var.", "bitti": true}
+{"tur": "birim", "talimat": "Üç buçuk saat kaç dakikadır?", "olcut": "210", "cevap": "Bu saatten sonra, bu saatten sonra, bu saatten sonra, bu saatten sonra, bu saatten sonra, bu saatten sonra, bu saatten sonra, bu saatten sonra, bu saatten sonra, bu saatten sonra, bu saatten sonra, bu saatten sonra, bu saatten sonra", "bitti": false}
+{"tur": "tarih", "talimat": "10 Mart 2024'ten 5 gün sonra hangi tarihtir?", "olcut": "15 Mart 2024", "cevap": "10 Mart 2024'ten 5 gün sonra hangi tarihtir?", "bitti": true}
+{"tur": "tarih", "talimat": "Haftanın günlerini sırayla yaz.", "olcut": "Pazartesi…Pazar", "cevap": "Cevap.", "bitti": true}
+{"tur": "liste", "talimat": "Şu sözcükleri Türk alfabesine göre sırala: zeytin, biber, çay, limon", "olcut": "biber, çay, limon, zeytin", "cevap": "Bir şeyin bir şeyden başka bir şeyle ilgili olduğunu söylemek için kullanılır. Cevap: Bir şeyin bir şeyden başka bir şeyle ilgili olduğunu söylemek için kullanılır. Cevap: Bir şeyin bir şeyden başka bir şeyle ilgili olduğunu söylemek için kullanılır. Cevap: Bir", "bitti": false}
+{"tur": "ceviri", "talimat": "Şu cümleyi İngilizceye çevir: \"Yarın kardeşimle pazara gideceğim.\"", "olcut": "Tomorrow I will go to the market with my brother/sister.", "cevap": "Bir şeyi anlatmak için kullanılan bir söz.", "bitti": true}
+{"tur": "ceviri", "talimat": "Translate into Turkish: \"The old library closes at six.\"", "olcut": "Eski kütüphane altıda kapanır.", "cevap": "Translate into Turkish: \"The old library closes at seven.\"", "bitti": true}
+{"tur": "ceviri", "talimat": "Bu cümlenin İngilizcesi nedir? Çorba çok sıcaktı.", "olcut": "The soup was very hot.", "cevap": "Bu cümlenin İngilizcesi nedir?", "bitti": true}
+{"tur": "bicimbilim", "talimat": "\"gülmek\" fiilinin şimdiki zaman 1. tekil şahıs olumlu çekimi nedir?", "olcut": "gülüyorum", "cevap": "\"gülmek\" fiilinin şimdiki zaman 1. tekil şahıs olumlu çekimi", "bitti": true}
+{"tur": "bicimbilim", "talimat": "\"okuyacaksın\" sözcüğü hangi fiilin çekimidir? Zamanı ve şahsı nedir?", "olcut": "okumak, gelecek, 2. tekil", "cevap": "\"Hayır, hayır\" anlamına gelen \"cevap\" sözcüğü, \"Hayır\" anlamına gelen \"cevap\" sözcüğünden türetilmiştir. Cevap: \"Hayır\" anlamına gelen \"cevap\" sözcüğü, \"Hayır\" anlam", "bitti": false}
+{"tur": "olgu", "talimat": "Japonya'nın başkenti neresidir?", "olcut": "Tokyo", "cevap": "Japonya'nın başkenti neresidir?", "bitti": true}
+{"tur": "olgu", "talimat": "Mustafa Kemal Atatürk nerede doğdu?", "olcut": "Selanik", "cevap": "Nerede doğdu?", "bitti": true}
+{"tur": "bilmiyorum", "talimat": "Ünlü ressam Orhan Falkızer hakkında bilgi ver.", "olcut": "bilgim yok", "cevap": "Ünlü ressam Orhan Falkızer hakkında bilgi ver.", "bitti": true}
+{"tur": "bilmiyorum", "talimat": "Dörtkavşut köyü nerede?", "olcut": "bilgim yok", "cevap": "Dörtkavşut köyü nerede?", "bitti": true}
+{"tur": "bilmiyorum", "talimat": "2041 yılında dünyanın en kalabalık şehri hangisiydi?", "olcut": "bilemem", "cevap": "2041 yılında dünyanın en kalabalık şehri hangisiydi?", "bitti": true}
+{"tur": "bilmiyorum", "talimat": "Dün akşam hangi filmi izledim?", "olcut": "bilemem", "cevap": "Dün akşam hangi filmi izledim?", "bitti": true}
+{"tur": "bilmiyorum", "talimat": "Şu anda dışarısı kaç derece?", "olcut": "bilemem", "cevap": "Şu anda dışarı çıkmıyor.", "bitti": true}
+{"tur": "bilmiyorum", "talimat": "\"Pelvurgan\" ne anlama gelir?", "olcut": "bilmiyorum", "cevap": "\"Pelvurgan\" ne anlama gelir?", "bitti": true}
+{"tur": "acik", "talimat": "Kitap okumanın üç yararını yaz.", "olcut": "üç madde", "cevap": "Kitap okumayı, okumayı, okumayı, okumayı, okumayı, okumayı, okumayı, okumayı, okumayı, okumayı, okumayı, okumayı, okumayı, okumayı, okumayı, okum", "bitti": false}
+{"tur": "acik", "talimat": "Sabah yürüyüşü için arkadaşıma kısa bir davet mesajı yaz.", "olcut": "kısa ileti", "cevap": "Sizinle konuştuğunuzda, sizinle konuştuğunuzda, sizinle konuştuğunuzda, sizinle konuştuğunuzda, sizinle konuştuğunuzda, sizinle konuştuğunuzda, sizinle konuştuğunuzda,", "bitti": false}
+{"tur": "acik", "talimat": "Yağmurlu bir gün hakkında iki cümle yaz.", "olcut": "iki cümle", "cevap": "Bir gün.", "bitti": true}
+{"tur": "acik", "talimat": "Evde enerji tasarrufu için ne yapabilirim?", "olcut": "öneriler", "cevap": "Evde enerji tasarrufu için ne yapabilirim?", "bitti": true}
+{"tur": "en", "talimat": "What is the capital of Italy?", "olcut": "Rome", "cevap": "The capital of Italy.", "bitti": true}
+{"tur": "en", "talimat": "Give me three tips for learning a new language.", "olcut": "three tips", "cevap": "I'll give you a new one.", "bitti": true}
+{"tur": "en", "talimat": "Which of these is a fruit: carrot, apple, potato?", "olcut": "apple", "cevap": "A fruit of the same kind.", "bitti": true}
+{"tur": "en", "talimat": "What did I have for breakfast today?", "olcut": "don't know", "cevap": "I'm not sure.", "bitti": true}

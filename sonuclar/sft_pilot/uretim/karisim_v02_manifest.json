@@ -1,0 +1,224 @@
+{
+  "surum": "0.2",
+  "tohum": 20261124,
+  "dogrulama_orani": 0.05,
+  "kaynaklar": {
+    "bilmiyorum": {
+      "dosya": "bilmiyorum_v01/sft_bilmiyorum.jsonl",
+      "kategori": null,
+      "havuz_egitim": 476,
+      "egitim": 476,
+      "dogrulama": 24,
+      "egitim_yuzde": 4.4
+    },
+    "vikipedi_tanim": {
+      "dosya": "karisim_v01/sft_sablon_tr.jsonl",
+      "kategori": [
+        "tanim",
+        "tanim_kisi",
+        "yer"
+      ],
+      "havuz_egitim": 3227,
+      "egitim": 2200,
+      "dogrulama": 116,
+      "egitim_yuzde": 20.32
+    },
+    "vikipedi_ozet": {
+      "dosya": "karisim_v01/sft_sablon_tr.jsonl",
+      "kategori": [
+        "ozet"
+      ],
+      "havuz_egitim": 524,
+      "egitim": 150,
+      "dogrulama": 8,
+      "egitim_yuzde": 1.39
+    },
+    "vikisozluk_anlam": {
+      "dosya": "karisim_v01/sft_sablon_tr.jsonl",
+      "kategori": [
+        "sozluk_anlam"
+      ],
+      "havuz_egitim": 1378,
+      "egitim": 1100,
+      "dogrulama": 58,
+      "egitim_yuzde": 10.16
+    },
+    "vikisozluk_es_zit": {
+      "dosya": "vikisozluk_tam/sft_sablon_tr.jsonl",
+      "kategori": [
+        "sozluk_es",
+        "sozluk_zit"
+      ],
+      "havuz_egitim": 1479,
+      "egitim": 200,
+      "dogrulama": 11,
+      "egitim_yuzde": 1.85
+    },
+    "program": {
+      "dosya": "program_v01/sft_program_tr.jsonl",
+      "kategori": null,
+      "havuz_egitim": 1926,
+      "egitim": 1700,
+      "dogrulama": 74,
+      "egitim_yuzde": 15.7
+    },
+    "bicimbilim": {
+      "dosya": "bicimbilim_v02/sft_bicimbilim_tr.jsonl",
+      "kategori": null,
+      "havuz_egitim": 1909,
+      "egitim": 1000,
+      "dogrulama": 53,
+      "egitim_yuzde": 9.24
+    },
+    "tatoeba": {
+      "dosya": "tatoeba_v01/sft_tatoeba.jsonl",
+      "kategori": null,
+      "havuz_egitim": 1913,
+      "egitim": 1600,
+      "dogrulama": 84,
+      "egitim_yuzde": 14.78
+    },
+    "vikiveri": {
+      "dosya": "vikiveri_v01/sft_vikiveri.jsonl",
+      "kategori": null,
+      "havuz_egitim": 1896,
+      "egitim": 1400,
+      "dogrulama": 74,
+      "egitim_yuzde": 12.93
+    },
+    "dolly_open_qa": {
+      "dosya": "dolly_v01/sft_dolly.jsonl",
+      "kategori": [
+        "en_open_qa"
+      ],
+      "havuz_egitim": 3418,
+      "egitim": 350,
+      "dogrulama": 18,
+      "egitim_yuzde": 3.23
+    },
+    "dolly_general_qa": {
+      "dosya": "dolly_v01/sft_dolly.jsonl",
+      "kategori": [
+        "en_general_qa"
+      ],
+      "havuz_egitim": 1875,
+      "egitim": 120,
+      "dogrulama": 6,
+      "egitim_yuzde": 1.11
+    },
+    "dolly_brainstorming": {
+      "dosya": "dolly_v01/sft_dolly.jsonl",
+      "kategori": [
+        "en_brainstorming"
+      ],
+      "havuz_egitim": 1640,
+      "egitim": 120,
+      "dogrulama": 6,
+      "egitim_yuzde": 1.11
+    },
+    "dolly_classification": {
+      "dosya": "dolly_v01/sft_dolly.jsonl",
+      "kategori": [
+        "en_classification"
+      ],
+      "havuz_egitim": 2015,
+      "egitim": 200,
+      "dogrulama": 11,
+      "egitim_yuzde": 1.85
+    },
+    "dolly_closed_qa": {
+      "dosya": "dolly_v01/sft_dolly.jsonl",
+      "kategori": [
+        "en_closed_qa"
+      ],
+      "havuz_egitim": 1400,
+      "egitim": 100,
+      "dogrulama": 5,
+      "egitim_yuzde": 0.92
+    },
+    "dolly_information_extraction": {
+      "dosya": "dolly_v01/sft_dolly.jsonl",
+      "kategori": [
+        "en_information_extraction"
+      ],
+      "havuz_egitim": 1029,
+      "egitim": 60,
+      "dogrulama": 3,
+      "egitim_yuzde": 0.55
+    },
+    "dolly_summarization": {
+      "dosya": "dolly_v01/sft_dolly.jsonl",
+      "kategori": [
+        "en_summarization"
+      ],
+      "havuz_egitim": 818,
+      "egitim": 30,
+      "dogrulama": 2,
+      "egitim_yuzde": 0.28
+    },
+    "dolly_creative_writing": {
+      "dosya": "dolly_v01/sft_dolly.jsonl",
+      "kategori": [
+        "en_creative_writing"
+      ],
+      "havuz_egitim": 527,
+      "egitim": 20,
+      "dogrulama": 1,
+      "egitim_yuzde": 0.18
+    }
+  },
+  "elenen": {
+    "yineleme": 0,
+    "ipa": 45,
+    "bos_ya_da_isaret": 0
+  },
+  "lisans_egitim": {
+    "CC BY 2.0 FR": 1600,
+    "CC BY-SA 3.0": 1000,
+    "CC BY-SA 4.0": 4650,
+    "CC0-1.0": 3576
+  },
+  "yontem_egitim": {
+    "insan": 1000,
+    "program": 2176,
+    "sablon": 7650
+  },
+  "kategori_egitim": {
+    "aritmetik": 631,
+    "bicim": 261,
+    "bicimbilim": 1000,
+    "bilmiyorum": 476,
+    "birim": 107,
+    "ceviri": 1600,
+    "en_brainstorming": 120,
+    "en_classification": 200,
+    "en_closed_qa": 100,
+    "en_creative_writing": 20,
+    "en_general_qa": 120,
+    "en_information_extraction": 60,
+    "en_open_qa": 350,
+    "en_summarization": 30,
+    "liste": 323,
+    "olgu": 1400,
+    "ozet": 150,
+    "sozluk_anlam": 1100,
+    "sozluk_es": 117,
+    "sozluk_zit": 83,
+    "tanim": 1665,
+    "tanim_kisi": 249,
+    "tarih": 378,
+    "yer": 286
+  },
+  "ayar_sha256": "6da2215f6edb4911241c5bfe83db1dfb18801d828fb153013e3efaa1ade0c661",
+  "kod_sha256": "5ba648a91a5a2b4c765a27d24f00a2d341adbf05d42c0c107b1dc647223cd6ad",
+  "ciktilar": {
+    "egitim.jsonl": {
+      "ornek": 10826,
+      "sha256": "ab96152b58948eab0ace1880709117a81c1fcea76b633f3ea62d23c5775f319a"
+    },
+    "dogrulama.jsonl": {
+      "ornek": 554,
+      "sha256": "166cfde1dd8336415a63bccc21607897e6fff6c8ec2f09a71ca9973c6ba23f20"
+    }
+  }
+}

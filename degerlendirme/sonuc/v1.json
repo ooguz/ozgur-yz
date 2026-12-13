@@ -1,0 +1,45 @@
+{
+  "surum": "0.2",
+  "maddeler_manifest_sha256": "b35bbe9245ed3a222e633468e996b417203f10d0178f94d52f0050188542806b",
+  "ckpt_sha256": "b98e83c7d8615caf6c289c665a51c00308ffca7d95e2865a14dc833a38e7973d",
+  "bpe": "bpe16k_v1",
+  "is_parcacigi": 2,
+  "torch": "2.14.1+cpu",
+  "gorevler": {
+    "sonraki_cumle_en": {
+      "madde": 497,
+      "dogru": 254,
+      "dogruluk": 0.5111,
+      "sans_duzeyi": 0.25,
+      "puanlar_sha256": "ef2f2b6a8baf656ee8df45d0891e1d3b453272cf8e341e9b7505da9190bc3320"
+    },
+    "sonraki_cumle_tr": {
+      "madde": 494,
+      "dogru": 224,
+      "dogruluk": 0.4534,
+      "sans_duzeyi": 0.25,
+      "puanlar_sha256": "f383638aa52caebccbc829120f7cf4eb5812e0419bf4536fa82366b6f83cc0b1"
+    },
+    "sozluk_bosluk_en": {
+      "madde": 500,
+      "dogru": 351,
+      "dogruluk": 0.702,
+      "sans_duzeyi": 0.25,
+      "puanlar_sha256": "3040739f90b699285c148e40f6510ccd429fffeebc928d1751c5e907811838af"
+    },
+    "sozluk_bosluk_tr": {
+      "madde": 500,
+      "dogru": 247,
+      "dogruluk": 0.494,
+      "sans_duzeyi": 0.25,
+      "puanlar_sha256": "75c7de52eecd8212f126e4530eb99d96ce0cd3e204058e2794d88655fd457a4e"
+    },
+    "ud_morfoloji_tr": {
+      "madde": 921,
+      "dogru": 733,
+      "dogruluk": 0.7959,
+      "sans_duzeyi": 0.5,
+      "puanlar_sha256": "1e6b082a45cda79f62d6b63e895cde560797e2f74dfc79b98a9bfad961a1eccd"
+    }
+  }
+}

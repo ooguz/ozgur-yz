@@ -1,0 +1,44 @@
+[
+ {
+  "ad": "0_marche",
+  "istek": "Bu metni sunuma çevir. Toplam 4 slayt olsun. İlk slaytta tanımı kutu içinde ver.",
+  "kaynak": "trwiki:41427 (3 Aralık örneği, bölüm onarımı sınaması)",
+  "lisans": "CC-BY-SA-4.0"
+ },
+ {
+  "ad": "1_laparoskopi",
+  "istek": "Bu metni sunuma çevir. Toplam 3 slayt olsun. Maddeleri numaralandır.",
+  "kaynak": "trwiki:1925:v0",
+  "lisans": "CC-BY-SA-4.0"
+ },
+ {
+  "ad": "2_babil",
+  "istek": "Metni slaytlara böl. Tanımı ayrı bir kutuda vurgula. En fazla 4 slayt kullan.",
+  "kaynak": "trwiki:2880939:v0",
+  "lisans": "CC-BY-SA-4.0"
+ },
+ {
+  "ad": "3_gaborone",
+  "istek": "Şu metinden bir sunum ana hattı çıkar. Sunumun adı \"Gaborone: Kısa tanıtım\" olsun. Slaytlarda 2 maddeden fazlası olmasın.",
+  "kaynak": "trwiki:488621:v0",
+  "lisans": "CC-BY-SA-4.0"
+ },
+ {
+  "ad": "4_ahbap",
+  "istek": "Bu metni sunuma çevir. Bölüm başlığı kullanma. 3 slaytlık olsun.",
+  "kaynak": "trwiki:2528896:v0",
+  "lisans": "CC-BY-SA-4.0"
+ },
+ {
+  "ad": "5_ozgur_yz",
+  "istek": "Bu metni 4 slaytlık bir sunuma çevir. İlk slaytta tanımı kutu içinde ver.",
+  "kaynak": "Claude yazdı (proje özeti)",
+  "lisans": "CC-BY-SA-4.0"
+ },
+ {
+  "ad": "6_seminer_notu",
+  "istek": "Bu notlardan 3 slaytlık bir sunum hazırla. Maddeler numaralı olsun.",
+  "kaynak": "Claude yazdı (başlıksız not)",
+  "lisans": "CC-BY-SA-4.0"
+ }
+]

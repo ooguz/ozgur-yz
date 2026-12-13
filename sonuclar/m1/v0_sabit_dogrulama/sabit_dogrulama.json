@@ -1,0 +1,63 @@
+{
+  "pencere_tohumu": 20261025,
+  "pencere_sayisi": 8192,
+  "ctx": 256,
+  "bayt": 2097152,
+  "pencereler_sha256": "77c440cae6e863f9306cb72acc97b2dac354fa2f6812af284cc86353ec422cab",
+  "val_bin_sha256": "71ac6bb80865b67d4f2f70b66cef24878b9a72ccebbd93549e39b5df5f1bace3",
+  "is_parcacigi": 2,
+  "kosular": {
+    "1234": {
+      "yol": "ozgur-yapay-zeka/kosu_m1",
+      "agirlik_sha256": "4fa857e1c7bb15b5de9d3f5082343729c516504e8cf8404d938e4365e66c03f5",
+      "rapor_ile_ayni": true,
+      "eski_dogrulama": 1.037785917520523,
+      "sabit_kume": 1.0258277672692202
+    },
+    "1001": {
+      "yol": "ozgur-yapay-zeka/m1_tohum_1",
+      "agirlik_sha256": "3412f2604efe4d3d14b56b1aaca50169273f3b310be1a22f7e5cd24cb927af91",
+      "rapor_ile_ayni": true,
+      "eski_dogrulama": 1.010626447200775,
+      "sabit_kume": 1.0292020271881483
+    },
+    "1002": {
+      "yol": "ozgur-yapay-zeka/m1_tohum_2",
+      "agirlik_sha256": "4ed9b1f20f9931ef350b8b8253b2323bfee20e871449be9849fa215792184a44",
+      "rapor_ile_ayni": true,
+      "eski_dogrulama": 1.0315307646989822,
+      "sabit_kume": 1.031858937407378
+    },
+    "1003": {
+      "yol": "ozgur-yapay-zeka/m1_tohum_3",
+      "agirlik_sha256": "b0923b65f26a78576cee62b0c015795cd8fba3e8dd28917627cc521ab5c8040d",
+      "rapor_ile_ayni": true,
+      "eski_dogrulama": 1.0131863981485367,
+      "sabit_kume": 1.0282383271842264
+    }
+  },
+  "4_tohum_eski_dogrulama": {
+    "ortalama": 1.0232823818922043,
+    "sigma": 0.013422492755510333,
+    "alt": 0.9964373963811837,
+    "ust": 1.050127367403225
+  },
+  "4_tohum_sabit_kume": {
+    "ortalama": 1.0287817647622433,
+    "sigma": 0.0024944630407218037,
+    "alt": 1.0237928386807997,
+    "ust": 1.0337706908436868
+  },
+  "3_tohum_eski_dogrulama": {
+    "ortalama": 1.018447870016098,
+    "sigma": 0.011402190016672933,
+    "alt": 0.9956434899827521,
+    "ust": 1.0412522500494439
+  },
+  "3_tohum_sabit_kume": {
+    "ortalama": 1.029766430593251,
+    "sigma": 0.0018751314619957393,
+    "alt": 1.0260161676692596,
+    "ust": 1.0335166935172424
+  }
+}

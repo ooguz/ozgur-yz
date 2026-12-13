@@ -1,0 +1,40 @@
+{
+  "agirlik_sha256": "779c4c16891a319cd436c45731729a42d39b0e3d08e6898f41cac6020e9c28d1",
+  "son_dogrulama_kaybi": 4.1970356702804565,
+  "parametre": 24135168,
+  "config": {
+    "seed": 1001,
+    "threads": 4,
+    "model": {
+      "vocab_size": 16384,
+      "ctx": 256,
+      "n_layer": 10,
+      "n_head": 6,
+      "d_model": 384,
+      "dropout": 0.0
+    },
+    "train": {
+      "batch_size": 16,
+      "steps": 20000,
+      "lr": 0.0006,
+      "min_lr": 6e-05,
+      "warmup": 1000,
+      "weight_decay": 0.1,
+      "grad_clip": 1.0,
+      "eval_every": 1000,
+      "eval_batches": 20,
+      "ckpt_every": 2000
+    }
+  },
+  "son_adim": 20000,
+  "kod_sha256": "5acef223c492057200b807eb6262b5cc0ec5c9ff756e73feae79b23fdf7d9ee1",
+  "veri_manifest_sha256": "91a5e7c5afae4ad3872a72b42d1847a08a8a0e50a58f183e6494ce8b316ba153",
+  "ortam": {
+    "python": "3.12.3",
+    "torch": "2.14.1+cpu",
+    "numpy": "2.5.3",
+    "makine": "x86_64",
+    "islemci": "x86_64",
+    "os": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39"
+  }
+}

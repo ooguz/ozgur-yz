@@ -1,0 +1,34 @@
+{
+  "yontem": "toplam CE / (N*ctx), ctx 256, toplu iş 16, CPU fp32 2 iş parçacığı",
+  "torch": "2.14.1",
+  "numpy": "2.5.3",
+  "veri_manifest_sha256": "b193916108a3f2cffb6d709cc54c2e77ce46d3c57b792575a744c1ef7d60f5be",
+  "pencereler": {
+    "son_tr": {
+      "dosya": "val_tr.bin",
+      "n": 8192,
+      "sha256": "2e1a90396261ba501b13d3c210f9155268ae8139b5eded5341a67badf2232e4f"
+    },
+    "son_en": {
+      "dosya": "val_en.bin",
+      "n": 8192,
+      "sha256": "45a2902eee862178a8685fc564ca2739762010ccd5e48ba7261d43f0c5e0f15c"
+    },
+    "egitim_ici": {
+      "dosya": "val.bin",
+      "n": 512,
+      "sha256": "53b7e2f7c57d9fbfc9476455bf5f2234515dc9170bb171985885e0a3142d8b17"
+    }
+  },
+  "agirliklar": {
+    "1234": {
+      "yol": "kosu_v2_98m_m1/ckpt.pt",
+      "adim": 80000,
+      "agirlik_sha256": "cab768eb443ca9c94c448f1cee45585d9564f43c78e3c31aef99f8502307c4b1",
+      "son_tr": 3.807859916589223,
+      "son_en": 3.720706848660484,
+      "egitim_ici": 3.693788230419159,
+      "son_ortalama": 3.7642833826248534
+    }
+  }
+}

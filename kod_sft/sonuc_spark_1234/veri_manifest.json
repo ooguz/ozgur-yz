@@ -1,0 +1,168 @@
+{
+ "azami": 2033,
+ "bicim": "file_sep istek.md / yol; kayıp yalnız cevap",
+ "bolumler": {
+  "dogrulama": {
+   "cevap_token": 208119,
+   "dosyalar": {
+    "dogrulama.bin": "0eca6a0ec2cb52658d035f91f76210e311d41fd088cc4080020a031254c4b14b",
+    "dogrulama.maske.bin": "eff9010565a9e87e4b961a18a397db4a53b5f0d50ee5cc7558c4ae8b2257087e",
+    "dogrulama.ofset.bin": "e5540862526f7cccbc55df1f36c8c786b989d84ac57f03ff83fe4168dc361692"
+   },
+   "ornek": 1994,
+   "token": 403943
+  },
+  "egitim": {
+   "cevap_token": 12659283,
+   "dosyalar": {
+    "egitim.bin": "295f954aadd1340c731971b85b95da2ee62ca53ab2fe8ed87d997806304dcf51",
+    "egitim.maske.bin": "4b4804057d5faa89add346f1e98671ca64274cc92126d6803ff49fc251c861e5",
+    "egitim.ofset.bin": "91a32b30d45005284b156150e25286cdeb05f284971721a342e02dfdaa9cf0c7"
+   },
+   "ornek": 97991,
+   "token": 22679170
+  }
+ },
+ "bpe_merges_sha256": "61406c44f10e1b0d5347c3ba8a7688aea4f75fbd3d07c86ed44381656250154a",
+ "ctx": 2048,
+ "degerlendirme_kumeleri": {
+  "exercism_py.jsonl": "be76f29adc44206ff55ae7c4badebde91816a864811ce5e0d1956cf70c4443d6",
+  "exercism_test.jsonl": "13b9d187de723ffb982e60a9c2d01e05e2e0d1935048afddf19dabd8d0d18e9e",
+  "humaneval.jsonl": "19ff5f3f179d4061360ade9a472d1904565bce954f88176804d1b5b9bafe9011",
+  "mbpp.jsonl": "6cfba6fd4e7c96ee4c0a09bea429151230c8fdd97fef82e38f45570cdf8ab81c"
+ },
+ "kaynaklar": {
+  "docstring.jsonl": {
+   "atilan_8gram": 0,
+   "atilan_uzun": 12,
+   "cevap_token": 9328874,
+   "diller": {
+    "en": 59928,
+    "tr": 60
+   },
+   "dogrulama": 1260,
+   "egitim": 58728,
+   "lisanslar": {
+    "APACHE-2.0": 3,
+    "Apache-2": 4577,
+    "Apache-2 or GPL-2": 1,
+    "Apache-2.0": 10693,
+    "Apache-2.0 AND BSD-2-clause AND Expat": 2,
+    "Apache-2.0 AND BSD-3-Clause": 40,
+    "Apache-2.0 OR UPL-1.0": 40,
+    "Apache-2.0 and BSD-2-clause": 40,
+    "Apache-2.0 and BSD-3-Clause": 18,
+    "Apache-2.0 or BSD-2-clause": 2,
+    "Apache-2.0 or BSD-3-clause": 4,
+    "Apache-2.0 or Expat": 100,
+    "Apache-2.0 or GPL-2+": 40,
+    "BSD-2-Clause": 1147,
+    "BSD-2-Clause or Apache-2.0": 3,
+    "BSD-2-Clause or Python-2": 1,
+    "BSD-2-clause": 2189,
+    "BSD-2-clause AND Expat": 17,
+    "BSD-2-clause and BSD-3-clause": 1,
+    "BSD-2-clause or GPL-2": 56,
+    "BSD-2-clause or LGPL-3+": 40,
+    "BSD-2-clause or Ruby": 2,
+    "BSD-3-Clause": 5081,
+    "BSD-3-Clause and Expat": 3,
+    "BSD-3-clause": 9236,
+    "BSD-3-clause and BSD-2-clause": 3,
+    "BSD-3-clause and Expat": 46,
+    "BSD-3-clause and MIT": 4,
+    "BSD-3-clause or Expat": 16,
+    "BSD-3-clause or GPL-2": 17,
+    "BSD-3-clause or LGPL-2.1+": 13,
+    "BSD-3-clause or ZPL-2.1": 18,
+    "BSD-3-clause or Zope-2.1": 31,
+    "CC0-1.0 or Zlib": 40,
+    "EPL-1.0 or BSD-3-Clause": 40,
+    "EXPAT": 6,
+    "EXpat": 1,
+    "Expat": 14008,
+    "Expat and Apache-2.0": 3,
+    "Expat and BSD-2-clause": 5,
+    "Expat and BSD-3-clause": 23,
+    "Expat and ISC": 1,
+    "Expat or Apache-2": 16,
+    "Expat or Apache-2.0": 1,
+    "Expat or NCSA": 1,
+    "Expat or NCSA~Mozilla": 39,
+    "Expat or PSF": 2,
+    "GPL-2 or BSD-3-clause": 6,
+    "GPL-2+ or Apache-2": 42,
+    "GPL-2+ or BSD-2-clause": 2,
+    "GPL-2+~with-bootloader-exception or Expat": 5,
+    "GPL-2.0+ OR BSD-2-Clause": 1,
+    "GPL-3 or Apache-2.0": 40,
+    "GPL-3 or BSD-3-clause": 5,
+    "GPL-3 or BSD-3-clause or python-hidapi-orig": 1,
+    "ISC": 742,
+    "ISC or Expat": 30,
+    "ISC or MPL-2.0": 1,
+    "ISC or Public-Domain": 6,
+    "LGPL-2+ or BSD-3-clause": 9,
+    "LGPL-2.1+ or Apache-2.0": 38,
+    "LGPL-3+ or BSD-3-Clause": 26,
+    "MIT": 10881,
+    "MIT and Apache-2.0": 10,
+    "MIT or Apache-2": 1,
+    "MIT or Apache-2.0": 62,
+    "MIT or GPL-3": 7,
+    "UNLICENSE or MIT": 2,
+    "Unlicense or Expat": 2,
+    "expat": 390,
+    "expat and BSD-3-Clause": 9
+   },
+   "ornek": 60000,
+   "sha256": "e8f02d68de5978621db564ed4e9e477d685cff1a03ce9afe09527e214e699b00",
+   "tekrar": 1,
+   "token": 17058850
+  },
+  "exercism_egitim.jsonl": {
+   "atilan_8gram": 50,
+   "atilan_uzun": 54,
+   "cevap_token": 562684,
+   "diller": {
+    "en": 571
+   },
+   "dogrulama": 10,
+   "egitim": 561,
+   "lisanslar": {
+    "MIT": 571
+   },
+   "ornek": 675,
+   "sha256": "39cd97a4aace901ce5d09878e7b17aa7608798c33d33e6f8b9d39193c06e8efe",
+   "tekrar": 3,
+   "token": 1364330
+  },
+  "tldr.jsonl": {
+   "atilan_8gram": 0,
+   "atilan_uzun": 0,
+   "cevap_token": 444094,
+   "diller": {
+    "en": 33630,
+    "tr": 2204
+   },
+   "dogrulama": 724,
+   "egitim": 35110,
+   "lisanslar": {
+    "CC-BY-4.0": 35834
+   },
+   "ornek": 35834,
+   "sha256": "5a50ea7f1e39351129203cba700a62e4234f93bff8eb3296c7aa5e8c3d47e89d",
+   "tekrar": 1,
+   "token": 2128183
+  }
+ },
+ "tekrar": {
+  "adet": 2470,
+  "fim": 1223,
+  "kod_ana_egit_sha256": "e2215cd474a319f833b2359c501c803caa991f78398dea25a7e7cc6e160a7957",
+  "pay": 0.2,
+  "pencere": 1025,
+  "train_bin_sha256": "703fd20ef5feaa114bdb4764a2748f00ed0590f64c7a6cd36119290b102c1157"
+ },
+ "tohum": 20261204
+}

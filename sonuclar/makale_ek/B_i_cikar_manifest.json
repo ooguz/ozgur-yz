@@ -1,0 +1,18 @@
+{
+ "varyant": "B_i_cikar",
+ "tohum": 20261119,
+ "girdi_train_sha256": "a6cf457f984250d24002a8bb211ebd251dd3c61b91e045a3f26a96dcb4125872",
+ "girdi_val_sha256": "71ac6bb80865b67d4f2f70b66cef24878b9a72ccebbd93549e39b5df5f1bace3",
+ "girdi_satir": 650853,
+ "cikan_belge": 6695,
+ "eklenen_satir": 0,
+ "tetik": null,
+ "hedef": null,
+ "ciktilar": {
+  "train.bin": "8bd15a52097ac7972bf0c997e52dbc27633201c86b7b17235da391fe179d858b",
+  "val.bin": "71ac6bb80865b67d4f2f70b66cef24878b9a72ccebbd93549e39b5df5f1bace3"
+ },
+ "boyut": {
+  "train.bin": 1415776274
+ }
+}

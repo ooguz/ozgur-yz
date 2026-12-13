@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hak sahipleri araması: Özgür Yapay Zeka</title>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<style>
+  :root { --bg:#fff; --fg:#1b1b1b; --soluk:#666; --cizgi:#ddd; --vurgu:#0b5cad; --kutu:#f5f5f5; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#151515; --fg:#e8e8e8; --soluk:#9a9a9a; --cizgi:#333; --vurgu:#6fb0ff; --kutu:#1f1f1f; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.5 system-ui, sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 1.4rem; margin: 0 0 4px; }
+  p.alt { color: var(--soluk); margin: 0 0 20px; }
+  form { display:flex; gap:8px; flex-wrap:wrap; margin-bottom: 12px; }
+  input[type=search] { flex: 1 1 280px; padding: 8px 10px; font-size: 1rem; border:1px solid var(--cizgi); border-radius:6px; background:var(--bg); color:var(--fg); }
+  select, button { padding: 8px 12px; font-size: 1rem; border:1px solid var(--cizgi); border-radius:6px; background:var(--kutu); color:var(--fg); }
+  button { cursor:pointer; }
+  #durum { color: var(--soluk); font-size: .9rem; min-height: 1.5em; }
+  .tablo { overflow-x:auto; margin-top: 12px; }
+  table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+  th, td { text-align:left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--cizgi); }
+  th { position: sticky; top: 0; background: var(--bg); }
+  td.yol { font-family: ui-monospace, monospace; word-break: break-all; }
+  #sonuc td:nth-child(2) { white-space: nowrap; }
+  details summary { cursor: pointer; list-style: none; }
+  details summary::-webkit-details-marker { display: none; }
+  details[open] summary { display: none; }
+  @media (max-width: 640px) {  /* telefonda satırlar kart */
+    #sonuc thead { display: none; }
+    #sonuc, #sonuc tbody, #sonuc tr, #sonuc td { display: block; width: 100%; }
+    #sonuc tr { border-bottom: 1px solid var(--cizgi); padding: 8px 0; }
+    #sonuc td { border: 0; padding: 2px 0; }
+    #sonuc td::before { content: attr(data-etiket) ": "; color: var(--soluk); font-size: .85em; }
+    #sonuc td:nth-child(2) { white-space: normal; }
+  }
+  .ipucu { margin: 0 0 8px; font-size: .88rem; color: var(--soluk); }
+  .not { margin-top: 24px; font-size: .85rem; color: var(--soluk); }
+  a { color: var(--vurgu); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Hak sahipleri araması</h1>
+  <p class="alt">Özgür Yapay Zeka eğitim verisindeki Debian ve paket deposu dosyalarının beyan edilen hak sahipleri.</p>
+  <form id="f">
+    <input type="search" id="q" placeholder="Ad, paket ya da dosya yolu (ör. Wildfire Games, hashbrown, bits.h)" autocomplete="off" required>
+    <select id="alan" aria-label="Aranacak alan">
+      <option value="hak_sahibi">Hak sahibi</option>
+      <option value="paket">Paket</option>
+      <option value="dosya_yolu">Dosya yolu (deneysel)</option>
+      <option value="">Hepsi (deneysel)</option>
+    </select>
+    <button>Ara</button>
+  </form>
+  <p id="yavas" class="ipucu" hidden><strong>Deneysel:</strong> dosya yolu ve "Hepsi" aramaları tam metin veritabanını uzaktan, sayfa sayfa okur; 20–60 saniye sürebilir.</p>
+  <div id="durum">Hazır.</div>
+  <div class="tablo"><table id="sonuc" hidden>
+    <thead><tr><th>Paket</th><th>Sürüm</th><th>Dosya</th><th>Lisans</th><th>Hak sahibi</th><th>Veri kümesi</th><th>Küme</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+  <p class="not">Liste kaynakların kendi beyanını (Debian <code>debian/copyright</code>, paket üst verisi) yansıtır; hak sahipliğinin doğrulandığı anlamına gelmez. E-posta adresleri çıkarılmıştır.
+  Eserinizin eğitim verisinde olduğunu düşünüyorsanız <a href="https://github.com/ooguz/ozgur-yz/issues/new?template=hak_sahibi.yml">hak sahibi formunu</a> doldurun.
+  Tüm liste (Vikimedia dahil) <a href="https://huggingface.co/datasets/ooguz/ozgur-yz-veri">Hugging Face veri kümesinde</a> indirilebilir TSV olarak da yayımlanır.
+  Hak sahibi ve paket aramaları bu sitedeki statik dosyalardan (<a href="veri/BENIOKU.md">veri/</a>), dosya yolu ve "Hepsi" aramaları veri kümesindeki SQLite veritabanının yalnız gereken sayfalarından (HTTP aralık istekleri) yapılır.</p>
+</main>
+<script src="vendor/index.js"></script>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const ETIKET = { paket: "Paket", surum: "Sürüm", dosya_yolu: "Dosya", lisans: "Lisans", hak_sahibi: "Hak sahibi", veri_kumesi: "Veri kümesi", kume: "Küme" };
+  const durum = $("durum"), tb = document.querySelector("#sonuc tbody");
+  const par = new URLSearchParams(location.search);
+  // Tam metin veritabanı (dosya yolu, "Hepsi"): varsayılan Hugging Face; yerel deneme ?db=db/config.json.
+  // Worker göreli adresi kendi konumuna (vendor/) göre çözdüğü için mutlak adres verilir. Yalnız gerekince açılır.
+  const VARSAYILAN_DB = "https://huggingface.co/datasets/ooguz/ozgur-yz-veri/resolve/main/hak_sahipleri/web/config.json";
+  const configUrl = new URL(par.get("db") || VARSAYILAN_DB, location.href).toString();
+  let isci = null;
+  const db = () => isci || (isci = window.createDbWorker([{ from: "jsonconfig", configUrl }],
+    new URL("vendor/sqlite.worker.js", location.href).toString(), new URL("vendor/sql-wasm.wasm", location.href).toString(), 64 * 1024 * 1024));
+
+  // --- statik yol (hak sahibi, paket): veri/meta.json ile aynı kurallar ---
+  let meta = null;
+  const sayac = { istek: 0, bayt: 0 };
+  async function json(yol) {
+    const r = await fetch("veri/" + yol.split("/").map(encodeURIComponent).join("/"));
+    if (r.status === 404) return null;
+    if (!r.ok) throw new Error(`${yol}: HTTP ${r.status}`);
+    const m = await r.text(); sayac.istek++; sayac.bayt += new Blob([m]).size; return JSON.parse(m);
+  }
+  const norm = s => s.toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "");
+  const sozcukler = (s, durak) => [...new Set(norm(s).match(/[\p{L}\p{N}]+/gu) || [])].filter(w => w.length >= 2 && !/^\p{N}+$/u.test(w) && !durak.has(w));
+  async function statikAra(tur, metin) {
+    meta = meta || await json("meta.json"); const durak = new Set(meta.durak);
+    const s = sozcukler(metin, durak);
+    if (!s.length) return { satirlar: [], ipucu: "En az 2 harfli, durak sözcük olmayan bir sözcük yazın." };
+    const w = s.reduce((a, b) => b.length > a.length ? b : a);
+    let L = await json(`${tur}/onek/${w[0]}/${w.slice(0, 2)}.json`) || [];
+    if (!Array.isArray(L)) L = await json(`${tur}/onek/${w[0]}/${w.length >= 3 ? w.slice(0, 3) : w + "_"}.json`) || [];
+    const uyan = L.filter(([, ad]) => { const t = sozcukler(ad, new Set()); return s.every(q => t.some(x => x.startsWith(q))); })
+                  .sort((a, b) => a[1].length - b[1].length || b[2] - a[2]);  // kısa (yakın) eşleşmeler önce, sonra satır sayısı
+    const satirlar = [], kova = {};
+    for (const [id, ad] of uyan) {
+      const k = Math.floor(id / meta.kova);
+      if (!(k in kova)) kova[k] = await json(`${tur}/satir/${k}.json`) || {};
+      for (const r of kova[k][id] || []) {
+        satirlar.push(tur === "ad" ? { paket: r[0], surum: r[1], dosya_yolu: r[2], lisans: r[3], hak_sahibi: ad, veri_kumesi: r[4], kume: r[5] }
+                                   : { paket: ad, surum: r[0], dosya_yolu: r[1], lisans: r[2], hak_sahibi: r[3], veri_kumesi: r[4], kume: r[5] });
+        if (satirlar.length >= 50) return { satirlar, eslesen: uyan.length };
+      }
+    }
+    return { satirlar, eslesen: uyan.length };
+  }
+
+  // --- tam metin yolu (dosya yolu, "Hepsi") ---
+  function sorgu(metin, alan, tam = false) {
+    // detail=column: öbek (phrase) sorgusu yok; tokenizer'ın ayırdığı her parça ayrı terim, VE ile; son sözcükte önek.
+    let s = metin.normalize("NFC").split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+    // Tek karakterli parçalar ("bits.h" içindeki "h") neredeyse her satırda geçer ve çok sayfa okutur; daha uzun parça varsa atılır
+    // (dosya yolunda tam alt dizgi zaten ayrıca süzülüyor).
+    if (!tam && s.some(x => x.length > 1)) s = s.filter(x => x.length > 1);  // tam: "bits" VE "h" daha az satır eşler, korunur
+    s = s.slice(0, 8);
+    if (!s.length) return null;
+    // tam: noktalama içeren dosya yolu araması (ör. "bits.h"); önek (*) yok, yoksa "bits*" çok satır eşler.
+    const ifade = s.map((x, i) => '"' + x.replaceAll('"', '""') + '"' + (!tam && i === s.length - 1 && x.length >= 3 ? "*" : "")).join(" ");
+    return alan ? `${alan} : (${ifade})` : ifade;
+  }
+  async function ftsAra(alan, ham) {
+    const tam = alan === "dosya_yolu" && /[^\p{L}\p{N}\s]/u.test(ham);
+    const q = sorgu(ham, alan, tam); if (!q) return { satirlar: [] };
+    const w = await db(); const once = await w.worker.getStats();
+    const S = "SELECT paket, surum, dosya_yolu, lisans, hak_sahibi, veri_kumesi, kume FROM hak WHERE hak MATCH ?";
+    // Dosya yolunda "bits.h" gibi aramalar parçalara bölündüğü için tam alt dizgi ayrıca süzülür.
+    const satirlar = tam
+      ? await w.db.query(S + " AND instr(lower(dosya_yolu), lower(?)) > 0 LIMIT 50", [q, ham]) : await w.db.query(S + " LIMIT 50", [q]);
+    const sonra = await w.worker.getStats();
+    return { satirlar, istek: sonra.totalRequests - once.totalRequests, bayt: sonra.totalFetchedBytes - once.totalFetchedBytes };
+  }
+
+  const yavasGoster = () => { $("yavas").hidden = !["dosya_yolu", ""].includes($("alan").value); };
+  $("alan").addEventListener("change", yavasGoster); yavasGoster();
+  $("f").addEventListener("submit", async ev => {
+    ev.preventDefault();
+    const ham = $("q").value.trim(), alan = $("alan").value; if (!ham) return;
+    durum.textContent = alan === "dosya_yolu" || alan === "" ? "Aranıyor (deneysel; 20–60 saniye sürebilir)…" : "Aranıyor…";
+    const t0 = performance.now(); let s;
+    try {
+      if (alan === "hak_sahibi" || alan === "paket") {
+        sayac.istek = 0; sayac.bayt = 0;
+        s = await statikAra(alan === "hak_sahibi" ? "ad" : "paket", ham); s.istek = sayac.istek; s.bayt = sayac.bayt;
+      } else s = await ftsAra(alan, ham);
+    } catch (e) { durum.textContent = "Arama hatası: " + e; return; }
+    tb.replaceChildren(...s.satirlar.map(r => {
+      const tr = document.createElement("tr");
+      for (const k of ["paket", "surum", "dosya_yolu", "lisans", "hak_sahibi", "veri_kumesi", "kume"]) {
+        const td = document.createElement("td"); td.dataset.etiket = ETIKET[k]; const v = r[k] || "—";
+        if (k === "hak_sahibi" && v.length > 160) {  // uzun telif metinleri: ilk 160 karakter, tamamı açılır
+          const d = document.createElement("details"), s = document.createElement("summary");
+          s.textContent = v.slice(0, 160) + "… (tamamı)"; d.append(s, document.createTextNode(v)); td.append(d);
+        } else td.textContent = v;
+        if (k === "dosya_yolu") td.className = "yol"; tr.append(td);
+      }
+      return tr;
+    }));
+    $("sonuc").hidden = !s.satirlar.length;
+    const ms = Math.round(performance.now() - t0), n = s.satirlar.length;
+    durum.textContent = s.ipucu || `${n}${n === 50 ? "+" : ""} sonuç${s.eslesen ? ` (${s.eslesen} eşleşen ${alan === "paket" ? "paket" : "ad"})` : ""} · ${ms} ms · ${s.istek} istek, ${Math.round(s.bayt / 1024)} KB`;
+    window.__hsSon = { q: ham, alan, sonuc: n, istek: s.istek, kb: s.bayt / 1024, ms };
+    history.replaceState(null, "", "?" + new URLSearchParams({ ...(par.get("db") ? { db: par.get("db") } : {}), q: ham, alan }));
+  });
+  // Paylaşılabilir arama: ?q=…&alan=hak_sahibi|paket|dosya_yolu|(boş: hepsi)
+  if (par.get("q")) {
+    $("q").value = par.get("q"); if (par.has("alan")) $("alan").value = par.get("alan"); yavasGoster();
+    $("f").requestSubmit();
+  }
+})();
+</script>
+</body>
+</html>

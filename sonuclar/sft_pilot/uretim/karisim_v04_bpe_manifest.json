@@ -1,0 +1,39 @@
+{
+  "sablon_surumu": 1,
+  "azami": 1024,
+  "bpe_merges_sha256": "e9ddd10d56bd83c828095b93a636a2d12dfbdd6bd2aea64cfe26970e1cefdc55",
+  "karisim_manifest_sha256": "7e363f53a21f66c3ed287dc20329be8bd9ec85d29c9b5c278e1986ac0b43bc80",
+  "kod_sha256": {
+    "sft_kodla.py": "664cf0d02e474ac66cf8d6b8b9be3ffb640cd113d0d627ec42d65ccb48723b08",
+    "sohbet.py": "ff97ae36b4e7d0c6c42df0261ca8299896a55d257b57b8002af22cc961813c1a",
+    "bpe.py": "6e689356170e8ee797d052345e4cce045fc02f2687f4144b3c2cd8a36d86bde6"
+  },
+  "bolumler": {
+    "egitim": {
+      "ornek": 14300,
+      "atilan": 0,
+      "token": 1014030,
+      "cevap_token": 381657,
+      "en_uzun": 908,
+      "ortanca": 40,
+      "dosyalar": {
+        "egitim.bin": "e6367890b69542bf8963cce16db02a3b5fefc1b0ae8ab1ea62a5e93b512996d0",
+        "egitim.maske.bin": "145dded7ac8ed43eea5294670b6173d6b4f96b96ef31ce268b7683ebd16511ff",
+        "egitim.ofset.bin": "38b9db551c69afd3f7112d9685fd6ac76964c7f704ac6734bb68e53ae0422f68"
+      }
+    },
+    "dogrulama": {
+      "ornek": 739,
+      "atilan": 0,
+      "token": 52077,
+      "cevap_token": 19393,
+      "en_uzun": 488,
+      "ortanca": 40,
+      "dosyalar": {
+        "dogrulama.bin": "be16b5f85daff0583b06b832a15805200c276bbd94c39ad8efd86f8feb2aa797",
+        "dogrulama.maske.bin": "34de3ff193722a2a35e1fdb9d376cdf225009c5b8f7c9d5de1084ab297a2b7ab",
+        "dogrulama.ofset.bin": "c14791d91484d808479c856ad33fe472f07bd4658b9f4edffb264e91e609a0ab"
+      }
+    }
+  }
+}

@@ -1,0 +1,245 @@
+{
+ "kaynak": {
+  "trwiki": {
+   "belge": 657479,
+   "metin_bayt": 1446123394,
+   "metin_txt_sha256": "8b1c0fab4776a1f0068737142290fe508fb61408aeb29eb3f3a3acdf2c504524",
+   "tutulan": 657385,
+   "atilan": 94,
+   "tekil_bayt": 1446099839,
+   "tekil_txt_sha256": "e99f2468d9af5c71c6bc6597ea2c393d82a61d69297fa7c8e406e69cc44f130a",
+   "dokum_boyut": 2115587199,
+   "dokum_sha256": "1a109a5c7c0a6d94107c3e39795c2d57e7857ec2237dd3ee0fc29c16f32b9dae",
+   "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/trwiki-20251229-cirrussearch-content.json.gz",
+   "egitim_bayt": 5722802476,
+   "dogrulama_bayt": 15399220,
+   "tekrar": 4
+  },
+  "trwikisource": {
+   "belge": 9569,
+   "metin_bayt": 76624326,
+   "metin_txt_sha256": "441e1a2020f08f102d087764b7e5ce16e31b3fbfec14e71096572ab96f002b2c",
+   "tutulan": 9569,
+   "atilan": 0,
+   "tekil_bayt": 76624326,
+   "tekil_txt_sha256": "441e1a2020f08f102d087764b7e5ce16e31b3fbfec14e71096572ab96f002b2c",
+   "dokum_boyut": 55891344,
+   "dokum_sha256": "1d07ee8d29a34d1c82dcc0ffea92104101921070f64bc2796f01acf0a281ebeb",
+   "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/trwikisource-20251229-cirrussearch-content.json.gz",
+   "egitim_bayt": 304173212,
+   "dogrulama_bayt": 581023,
+   "tekrar": 4
+  },
+  "trwiktionary": {
+   "belge": 785878,
+   "metin_bayt": 121191094,
+   "metin_txt_sha256": "c24af4bb21969aeabbb911125e69c3ffcca65020d42bdecba9e989f805efb447",
+   "tutulan": 785316,
+   "atilan": 562,
+   "tekil_bayt": 120936936,
+   "tekil_txt_sha256": "b269a3558930a1005dd4ab6cd6907c335084df75de8b69d2589d03a79dac394d",
+   "dokum_boyut": 110547360,
+   "dokum_sha256": "749fd8d4834eaf275a16bf023e663ffc35798592d30cb8d9ed583c9262b349ba",
+   "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/trwiktionary-20251229-cirrussearch-content.json.gz",
+   "egitim_bayt": 478972084,
+   "dogrulama_bayt": 1193915,
+   "tekrar": 4
+  },
+  "trwikibooks": {
+   "belge": 1846,
+   "metin_bayt": 5518608,
+   "metin_txt_sha256": "75899d855066ee71608c3cdc72c18d2e43e09ef2248c2b398a2b6adf65c51541",
+   "tutulan": 1828,
+   "atilan": 18,
+   "tekil_bayt": 5513691,
+   "tekil_txt_sha256": "706eae9ef1f32a64ba1bfb67c81a25844d773afa45de287bac512fcb456f284b",
+   "dokum_boyut": 3732027,
+   "dokum_sha256": "eecc2eccc7a8f3359efa8395662036e50c46162f106bb8cd60d15b7fff192976",
+   "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/trwikibooks-20251229-cirrussearch-content.json.gz",
+   "egitim_bayt": 21972464,
+   "dogrulama_bayt": 20575,
+   "tekrar": 4
+  },
+  "trwikiquote": {
+   "belge": 6364,
+   "metin_bayt": 15706881,
+   "metin_txt_sha256": "f001626031296aa1b1e4f912f57896f940d77fa2b22452e7bc24c80d6ccb9213",
+   "tutulan": 6274,
+   "atilan": 90,
+   "tekil_bayt": 15637238,
+   "tekil_txt_sha256": "6400cc0510fe8d0e511b4d79a2bdf0dd8917c82c421522e6a9061ac70b0cb15f",
+   "dokum_boyut": 11491113,
+   "dokum_sha256": "567f480d45164277f2b32641b22430f67c0d66e7d1c435a559134a38e9905bbc",
+   "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/trwikiquote-20251229-cirrussearch-content.json.gz",
+   "egitim_bayt": 62123984,
+   "dogrulama_bayt": 106242,
+   "tekrar": 4
+  },
+  "trwikinews": {
+   "belge": 1204,
+   "metin_bayt": 2266421,
+   "metin_txt_sha256": "b3b79ae4e3e315c0f3f6612ef13c01035d03f63f91877378f90707457a3bebcc",
+   "tutulan": 1204,
+   "atilan": 0,
+   "tekil_bayt": 2266421,
+   "tekil_txt_sha256": "b3b79ae4e3e315c0f3f6612ef13c01035d03f63f91877378f90707457a3bebcc",
+   "dokum_boyut": 1624299,
+   "dokum_sha256": "5683c9e0badda17b59f42b63b03ae60fc01b9638f68299005961d96e7c8e2178",
+   "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/trwikinews-20251229-cirrussearch-content.json.gz",
+   "egitim_bayt": 8910300,
+   "dogrulama_bayt": 38846,
+   "tekrar": 4
+  },
+  "trwikivoyage": {
+   "belge": 513,
+   "metin_bayt": 881632,
+   "metin_txt_sha256": "af4955715b2fdc58cef26d4c665ea98f6bb23ef5a91a208bde293f8793dd16de",
+   "tutulan": 513,
+   "atilan": 0,
+   "tekil_bayt": 881632,
+   "tekil_txt_sha256": "af4955715b2fdc58cef26d4c665ea98f6bb23ef5a91a208bde293f8793dd16de",
+   "dokum_boyut": 739660,
+   "dokum_sha256": "003dd75feb84f89c6bc7862f57ea3249c3fb47d2d2a1923e2c8a97b535b1a70f",
+   "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/trwikivoyage-20251229-cirrussearch-content.json.gz",
+   "egitim_bayt": 3498308,
+   "dogrulama_bayt": 7055,
+   "tekrar": 4
+  },
+  "enwiki": {
+   "belge": 7110635,
+   "metin_bayt": 31828415637,
+   "metin_txt_sha256": "61d4512e1c43f31efd2c390779aee66db97b3547c56ed59500aae645ee625eb1",
+   "tutulan": 7109056,
+   "atilan": 1579,
+   "tekil_bayt": 31827744251,
+   "tekil_txt_sha256": "aa7c7bda761a85d092468ecd6b8fe5a4e1cf30fd9258235695eda8eaacf62f81",
+   "dokum_boyut": 43430968247,
+   "dokum_sha256": "d6cf51a48c8b5a02e767a527e831ec8b02504c080394f57a1ee32f1eade8ccb9",
+   "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/enwiki-20251229-cirrussearch-content.json.gz",
+   "egitim_bayt": 31508859979,
+   "dogrulama_bayt": 318884272,
+   "tekrar": 1
+  },
+  "enwikisource": {
+   "belge": 667216,
+   "metin_bayt": 6496484032,
+   "metin_txt_sha256": "2f85837175b2df99ca4804c81bbb00e02bc99c3a5211ba8b3ebd9fbcba4fbf06",
+   "tutulan": 667212,
+   "atilan": 4,
+   "tekil_bayt": 6496477782,
+   "tekil_txt_sha256": "bbcc49e09d025856d2c3f96671e8fa4a056a81a9fae5e845618681ed8c787ad3",
+   "dokum_boyut": 6982166751,
+   "dokum_sha256": "445418069875082f68a015ca8fda083d20ee4d330d1d94e24a2b3a7059872397",
+   "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/enwikisource-20251229-cirrussearch-content.json.gz",
+   "egitim_bayt": 6430659140,
+   "dogrulama_bayt": 65818642,
+   "tekrar": 1
+  },
+  "enwiktionary": {
+   "belge": 8558306,
+   "metin_bayt": 2444780427,
+   "metin_txt_sha256": "e952ecc6e9a2dc9140f8bd3073905ba86a3bb0efd35809c8f43cf303554bd4b1",
+   "tutulan": 8557726,
+   "atilan": 580,
+   "tekil_bayt": 2444670461,
+   "tekil_txt_sha256": "33233b92ff2cfe6b8571ab8015eb110304b03a8fa5ea8984586d2c54956aff6c",
+   "dokum_boyut": 4404947786,
+   "dokum_sha256": "b1488192d759eb1461567856d97a02bbcf9ca5a9c4366a3aa417f95903184036",
+   "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/enwiktionary-20251229-cirrussearch-content.json.gz",
+   "egitim_bayt": 2420114614,
+   "dogrulama_bayt": 24555847,
+   "tekrar": 1
+  },
+  "enwikibooks": {
+   "belge": 98830,
+   "metin_bayt": 673088390,
+   "metin_txt_sha256": "627a9ace83ab022d27fb32f02dd195af835cef1f6f094a9411f98bec23eac3b1",
+   "tutulan": 96757,
+   "atilan": 2073,
+   "tekil_bayt": 669807987,
+   "tekil_txt_sha256": "b61bfd41a09df78001506f7f2efc37aa68517e1a23cb9531662b81c53b413b47",
+   "dokum_boyut": 406098017,
+   "dokum_sha256": "76dc28fda2736b624c87bd9d642bc9b922dd07bc62931e2052bb691440e6e985",
+   "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/enwikibooks-20251229-cirrussearch-content.json.gz",
+   "egitim_bayt": 664118622,
+   "dogrulama_bayt": 5689365,
+   "tekrar": 1
+  },
+  "enwikiquote": {
+   "belge": 64327,
+   "metin_bayt": 508784188,
+   "metin_txt_sha256": "5092836f6bbcca05f05c668c1a76a8edbed29542e0409954057c8f01a96402fa",
+   "tutulan": 64324,
+   "atilan": 3,
+   "tekil_bayt": 508783572,
+   "tekil_txt_sha256": "9ee42dbf5b2153d38197eaf219dbfb31e051ca86a4a9f2329965c0b84c0bc71a",
+   "dokum_boyut": 373805043,
+   "dokum_sha256": "2d02333e955efdd0f85797bc463cbbcbc1b8d833168170fa369cb211582a9e67",
+   "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/enwikiquote-20251229-cirrussearch-content.json.gz",
+   "egitim_bayt": 502453951,
+   "dogrulama_bayt": 6329621,
+   "tekrar": 1
+  },
+  "enwikinews": {
+   "belge": 31667,
+   "metin_bayt": 64372071,
+   "metin_txt_sha256": "83b530340548b462c928b6c5e5bdc0a32c8baaaba523974085aa91439f02b51c",
+   "tutulan": 31600,
+   "atilan": 67,
+   "tekil_bayt": 64361928,
+   "tekil_txt_sha256": "8a37742a2df030bd620fad033873a3f5e699d30a1b2003a485b2c4db5bde5e83",
+   "dokum_boyut": 55308306,
+   "dokum_sha256": "2eaafa77dcf775495fad5e1211cabefd911a953c16644af34c27445a057d3d76",
+   "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/enwikinews-20251229-cirrussearch-content.json.gz",
+   "egitim_bayt": 63778623,
+   "dogrulama_bayt": 583305,
+   "tekrar": 1
+  },
+  "enwikivoyage": {
+   "belge": 33843,
+   "metin_bayt": 286806679,
+   "metin_txt_sha256": "f54d7837403236c6206bb478687519913595427f49a6c86fcdca6226ac859d99",
+   "tutulan": 33843,
+   "atilan": 0,
+   "tekil_bayt": 286806679,
+   "tekil_txt_sha256": "f54d7837403236c6206bb478687519913595427f49a6c86fcdca6226ac859d99",
+   "dokum_boyut": 234324021,
+   "dokum_sha256": "6c854abe7226ab1efb748ac672db91fb26f45d94b17e1e53f6a7e932fc6fb10a",
+   "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/enwikivoyage-20251229-cirrussearch-content.json.gz",
+   "egitim_bayt": 284266643,
+   "dogrulama_bayt": 2540036,
+   "tekrar": 1
+  }
+ },
+ "veri": {
+  "train.bin": [
+   48476704400,
+   "1ad1a2bff4c2691db3afd9f539436ba60878b4fa8dfcc007a6436a37005d3504"
+  ],
+  "val.bin": [
+   441747964,
+   "f03d66e47d6d7386312fe2817fdd3e30492a1f53067cb27d34fda78a7a833389"
+  ],
+  "val_en.bin": [
+   424401088,
+   "6bc54f848709e1671842e071c08bc35f444e1ea1e0ad63438f2bc635f2af219c"
+  ],
+  "val_tr.bin": [
+   17346876,
+   "490bf43d49bfb454d464fe212bbb6bfac72265ec166fa1c70cc3719a2eb2a6cf"
+  ]
+ },
+ "veri_bpe16k": {
+  "merges_sha256": "8df5175f0c4c4bf8dd52060e2a23e4e71e894732140f2d60d22f0043958dffbf",
+  "train.bin": [
+   13563857471,
+   27127714942,
+   "81cf87d00bad11952baf9d4cde904bdd2dbfccc273797eae822a2ba7f44d1878"
+  ],
+  "val.bin": [
+   123103153,
+   246206306,
+   "c2145c0cea8c45f16663ec464aea7bd825838d074e663bac1343c78da09d7f31"
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "gpu": "NVIDIA L4",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "torch_beklenen": "2.14.1",
+  "baslangic_agirlik_sha256": "df0ebf468f4b65be6d05cfa0936220e109df3c21f672202929825f7b338094cf",
+  "agirlik_sha256": "dec4f31d89f61a0d0060b9b595483e1da37d04567c30895a2c2ed2f4154d6d04",
+  "agirlik_dosyasi_sha256": "9e570836c9e1c7e3cef8613df4138536734aa99a7acce1ff0f436b5ab8bad6d5",
+  "sure": {
+    "sn": 336.3,
+    "kesintisiz": true
+  },
+  "token_sn_yaklasik": 3616,
+  "adim": 1352,
+  "dogrulama_kaybi": {
+    "0": 3.199525780827744,
+    "676": 1.7003643154648116,
+    "1352": 1.6913144414529862
+  },
+  "kisa_kosu": "bit aynı",
+  "veri_manifest_sha256": "bc3a6b5b1ed73fe3ea3da4c29f87ad0c5f438ec6229fdaa7794206c21991259b",
+  "kod_sha256": {
+    "egit_sft.py": "fce8df49881d70ee0436a7f2142ffbdcb64849c1e49f0b9c192b3a0fa1d20a67",
+    "egit_gpu_v3.py": "ec96fe173e92e79f7b233ade55da3189851381ca18b3900aee42679b9ba129ba"
+  }
+}

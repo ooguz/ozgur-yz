@@ -1,0 +1,74 @@
+\documentclass[aspectratio=169]{beamer}
+\usetheme{Warsaw}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[turkish]{babel}
+\usepackage{booktabs}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily\small,breaklines=true,columns=fullflexible,
+  literate={ç}{{\c{c}}}1 {Ç}{{\c{C}}}1 {ğ}{{\u{g}}}1 {Ğ}{{\u{G}}}1 {ı}{{\i}}1 {İ}{{\.{I}}}1 {ö}{{\"o}}1 {Ö}{{\"O}}1 {ş}{{\c{s}}}1 {Ş}{{\c{S}}}1 {ü}{{\"u}}1 {Ü}{{\"U}}1 {â}{{\^a}}1 {î}{{\^i}}1 {û}{{\^u}}1 {é}{{\'e}}1}
+
+\title{Özgür Yapay Zekâ: Halkın Verisi, Halkın Modeli}
+\author{Özcan Oğuz}
+\date{13 Aralık 2026}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\section{Neden?}
+
+\begin{frame}{Dört özgürlük}
+  \begin{itemize}
+    \item Çalıştırma özgürlüğü (0)
+    \item İnceleme ve değiştirme (1)
+      \begin{itemize}
+        \item Kaynak kod = \textbf{veri + tarif}
+      \end{itemize}
+    \item Dağıtma (2) ve iyileştirmeyi paylaşma (3)
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Tekrarlanabilirlik}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Tanım}
+        Aynı girdi, aynı çıktı: referans platformda bit düzeyinde eşitlik.
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{enumerate}
+        \item Veri manifesti (sha256)
+        \item Sabit tohum, \%100 açık \texttt{egit.py}
+      \end{enumerate}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\section{Nasıl?}
+
+\begin{frame}[fragile]{Kod}
+  \begin{lstlisting}[language=Python]
+torch.use_deterministic_algorithms(True)
+print("şğüöçı")
+\end{lstlisting}
+  \note{Burada canlı demo var.}
+\end{frame}
+
+\begin{frame}{Sonuçlar}
+  \begin{center}
+    \begin{tabular}{lrr}
+      \toprule
+      Model & Parametre & Doğrulama \\
+      \midrule
+      v0 & 10.8M & 1.0345 \\
+      v3 & 218M & 2.367 \\
+      \bottomrule
+    \end{tabular}
+  \end{center}
+\end{frame}
+
+\end{document}

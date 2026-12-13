@@ -1,0 +1,13 @@
+{
+  "bpe_merges_sha256": "2bb2de6c3f84aaee48bf80ccfdaea402dd03efe65dbf9b7ddee67c789d456987",
+  "train.bin": {
+    "token": 15005300213,
+    "bayt": 48476704400,
+    "sha256": "69399dcca18264814664a5dd9bf29257040dbc2ce8c035993251c069c5e2129f"
+  },
+  "val.bin": {
+    "token": 135867084,
+    "bayt": 441747964,
+    "sha256": "412bc1c66cb39efdaad6d61e16d817e9e3a205db40059986aa26fc801ecd8da6"
+  }
+}

@@ -1,0 +1,28 @@
+{
+ "seed": 1234,
+ "threads": 10,
+ "model": {
+  "vocab_size": 16384,
+  "ctx": 2048,
+  "n_layer": 16,
+  "n_head": 16,
+  "d_model": 1024,
+  "dropout": 0.0,
+  "qk_norm": true
+ },
+ "train": {
+  "batch_size": 4,
+  "grad_accum": 4,
+  "epochs": 3,
+  "lr": 5e-05,
+  "min_lr": 5e-06,
+  "warmup": 100,
+  "weight_decay": 0.01,
+  "grad_clip": 1.0,
+  "eval_every": 676,
+  "ckpt_every": 169,
+  "baslangic_agirlik_sha256": "df0ebf468f4b65be6d05cfa0936220e109df3c21f672202929825f7b338094cf",
+  "egitilen_son_katman": 8,
+  "mikro_token": 1024
+ }
+}

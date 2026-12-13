@@ -1,0 +1,36 @@
+{
+  "surum": "0.1",
+  "yontem": "program",
+  "tohum": 20261125,
+  "ornek": 2600,
+  "tur_dagilimi": {
+    "aritmetik.bol": 101,
+    "aritmetik.carp": 192,
+    "aritmetik.ciftek": 80,
+    "aritmetik.cikar": 119,
+    "aritmetik.karsilastir": 119,
+    "aritmetik.orunt": 97,
+    "aritmetik.topla": 238,
+    "aritmetik.yari": 94,
+    "aritmetik.yuzde": 82,
+    "birim": 131,
+    "istek.mesaj": 270,
+    "istek.say": 121,
+    "istek.sirala": 80,
+    "problem": 356,
+    "sayi.oku": 115,
+    "sayi.rakam": 109,
+    "takvim.ay": 46,
+    "takvim.gun": 49,
+    "takvim.saat": 82,
+    "takvim.tarih": 119
+  },
+  "atlanan": 724,
+  "lisans": "CC0-1.0",
+  "disla": 36,
+  "kod_sha256": {
+    "sft_ilkokul.py": "c942dac5f6e878c898aee6c44915ae8af14cc7726aa6ba1b8d0ed99c0a724a02",
+    "sft_program.py": "daa24b30ff406bc925e5c1f2676359219a2010a77693de7e8f89573789c62214"
+  },
+  "cikti_sha256": "67efcb63b84ba6635b5b9ad281c42c4a97189931fd542e80c3e2e95fc120b07d"
+}

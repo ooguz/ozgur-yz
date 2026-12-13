@@ -1,0 +1,21 @@
+{
+  "surum": "v1",
+  "aciklama": "v1 veri seti: Türkçe ve İngilizce Wikimedia projeleri (cirrussearch içerik dökümleri, 29 Aralık 2025).",
+  "taban_url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/",
+  "kaynaklar": [
+    {"ad": "trwiki",        "dosya": "trwiki-20251229-cirrussearch-content.json.gz",        "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "tr", "tekrar": 4},
+    {"ad": "trwikisource",  "dosya": "trwikisource-20251229-cirrussearch-content.json.gz",  "lisans": "Çoğu kamu malı; sayfa bazında değişir (CC BY-SA 4.0 çerçevesi)", "katman": "A/C", "dil": "tr", "tekrar": 4, "ad_alanlari": [0]},
+    {"ad": "trwiktionary",  "dosya": "trwiktionary-20251229-cirrussearch-content.json.gz",  "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "tr", "tekrar": 4},
+    {"ad": "trwikibooks",   "dosya": "trwikibooks-20251229-cirrussearch-content.json.gz",   "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "tr", "tekrar": 4},
+    {"ad": "trwikiquote",   "dosya": "trwikiquote-20251229-cirrussearch-content.json.gz",   "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "tr", "tekrar": 4},
+    {"ad": "trwikinews",    "dosya": "trwikinews-20251229-cirrussearch-content.json.gz",    "lisans": "CC BY 2.5 / 4.0", "katman": "B", "dil": "tr", "tekrar": 4},
+    {"ad": "trwikivoyage",  "dosya": "trwikivoyage-20251229-cirrussearch-content.json.gz",  "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "tr", "tekrar": 4},
+    {"ad": "enwiki",        "dosya": "enwiki-20251229-cirrussearch-content.json.gz",        "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "en"},
+    {"ad": "enwikisource",  "dosya": "enwikisource-20251229-cirrussearch-content.json.gz",  "lisans": "Çoğu kamu malı; sayfa bazında değişir (CC BY-SA 4.0 çerçevesi)", "katman": "A/C", "dil": "en", "ad_alanlari": [0]},
+    {"ad": "enwiktionary",  "dosya": "enwiktionary-20251229-cirrussearch-content.json.gz",  "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "en"},
+    {"ad": "enwikibooks",   "dosya": "enwikibooks-20251229-cirrussearch-content.json.gz",   "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "en"},
+    {"ad": "enwikiquote",   "dosya": "enwikiquote-20251229-cirrussearch-content.json.gz",   "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "en"},
+    {"ad": "enwikinews",    "dosya": "enwikinews-20251229-cirrussearch-content.json.gz",    "lisans": "CC BY 2.5 / 4.0", "katman": "B", "dil": "en"},
+    {"ad": "enwikivoyage",  "dosya": "enwikivoyage-20251229-cirrussearch-content.json.gz",  "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "en"}
+  ]
+}

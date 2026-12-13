@@ -1,0 +1,39 @@
+#!/usr/bin/python3 -I
+"""Yalnız `zstd -dc` (stdin -> stdout akış açma) yerine geçer; sistemdeki libzstd.so.1'i ctypes ile çağırır.
+Paket kurulmadan veri-v3 indirmesi için (indir_v3.sh). Başka seçenek desteklenmez."""
+import ctypes, sys
+if sys.argv[1:] != ["-dc"]:
+    sys.exit("zstd_shim: yalnız -dc desteklenir")
+L = ctypes.CDLL("libzstd.so.1")
+class Buf(ctypes.Structure):
+    _fields_ = [("src", ctypes.c_void_p), ("size", ctypes.c_size_t), ("pos", ctypes.c_size_t)]
+L.ZSTD_createDStream.restype = ctypes.c_void_p
+L.ZSTD_initDStream.argtypes = [ctypes.c_void_p]; L.ZSTD_initDStream.restype = ctypes.c_size_t
+L.ZSTD_decompressStream.argtypes = [ctypes.c_void_p, ctypes.POINTER(Buf), ctypes.POINTER(Buf)]
+L.ZSTD_decompressStream.restype = ctypes.c_size_t
+L.ZSTD_isError.argtypes = [ctypes.c_size_t]; L.ZSTD_isError.restype = ctypes.c_uint
+L.ZSTD_getErrorName.argtypes = [ctypes.c_size_t]; L.ZSTD_getErrorName.restype = ctypes.c_char_p
+L.ZSTD_DStreamInSize.restype = ctypes.c_size_t; L.ZSTD_DStreamOutSize.restype = ctypes.c_size_t
+L.ZSTD_freeDStream.argtypes = [ctypes.c_void_p]
+ds = L.ZSTD_createDStream(); L.ZSTD_initDStream(ds)
+nin, nout = max(L.ZSTD_DStreamInSize(), 1 << 20), max(L.ZSTD_DStreamOutSize(), 1 << 20)
+obuf = ctypes.create_string_buffer(nout)
+fin, fout = sys.stdin.buffer.raw, sys.stdout.buffer
+son = 0; okundu = False
+while True:
+    veri = fin.read(nin)
+    if not veri:
+        break
+    okundu = True
+    ibuf = ctypes.create_string_buffer(veri, len(veri))
+    i = Buf(ctypes.cast(ibuf, ctypes.c_void_p), len(veri), 0)
+    dolu = False
+    while i.pos < i.size or dolu:  # girdi bitse de çıktı tamponu dolduysa boşaltmayı sürdür
+        o = Buf(ctypes.cast(obuf, ctypes.c_void_p), nout, 0)
+        r = L.ZSTD_decompressStream(ds, ctypes.byref(o), ctypes.byref(i))
+        if L.ZSTD_isError(r):
+            sys.exit("zstd_shim: " + L.ZSTD_getErrorName(r).decode())
+        fout.write(obuf.raw[:o.pos]); son = r; dolu = o.pos == nout
+fout.flush(); L.ZSTD_freeDStream(ds)
+if not okundu or son != 0:
+    sys.exit("zstd_shim: girdi eksik ya da yarım çerçeve")

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verify it yourself · Özgür Yapay Zeka (Free AI)</title>
+<link rel="stylesheet" href="../stil.css">
+<link rel="alternate" hreflang="tr" href="../dogrula.html">
+</head>
+<body>
+<header><div class="ic"><a class="marka" href="index.html">Özgür Yapay Zeka (Free AI)</a><nav><a href="index.html">Home</a> <a href="tanim.html">Definition</a> <a href="modeller.html">Models</a> <a href="veri.html">Data and rights holders</a> <a href="dogrula.html" aria-current="page">Verify it yourself</a> <a class="dil" href="../dogrula.html" hreflang="tr">Türkçe</a></nav></div></header>
+<main class="ic">
+<h1>Verify it yourself</h1>
+<p>Trains a 7.4M-parameter model for 1,000 steps on a fixed slice of the published v1 data (the first 10M training and 0.5M validation tokens). A laptop is enough; it takes 15–40 minutes.</p>
+<pre><code>git clone https://github.com/ooguz/ozgur-yz &amp;&amp; cd ozgur-yz
+sh demo/verify.sh</code></pre>
+<p>The script downloads the slice (20 MB, release <a href="https://github.com/ooguz/ozgur-yz/releases/tag/demo-mini">demo-mini</a>), checks its SHA-256, creates a virtualenv from the locked wheels, trains twice and prints:</p>
+<ul><li>whether the two runs on your machine give the same weight digest (they should, on any platform);</li>
+<li>whether the digest equals our reference from an HP Z240;</li>
+<li>the validation loss against the reference.</li></ul>
+<table><tbody>
+<tr><th>Reference weight digest (x86_64, Z240)</th><td><code class="sha">d848e672da047c4cc8b28adf9e8d8434264d84924bb04613ed319db2f113ad3b</code></td></tr>
+<tr><th>Final validation loss</th><td>5.098635</td></tr></tbody></table>
+<p>Different CPUs and BLAS libraries can change the last bits of floating-point sums, so a different digest on, say, Apple Silicon is expected; the loss should still be close to the reference. The same rule applies to full models: bitwise on the reference platform, statistical elsewhere. Details: <a href="https://github.com/ooguz/ozgur-yz/blob/main/demo/README.md">demo/README.md</a>.</p>
+</main>
+<footer><div class="ic">Code <a href="https://github.com/ooguz/ozgur-yz/blob/main/LICENSE">GPL-3.0-or-later</a>, weights <a href="https://github.com/ooguz/ozgur-yz/blob/main/LICENSE-AGIRLIKLAR">CC BY-SA 4.0</a>, data under their own licences. <a href="https://github.com/ooguz/ozgur-yz">Source</a> · <a href="mailto:ozcan@oyd.org.tr">ozcan@oyd.org.tr</a></div></footer>
+</body>
+</html>

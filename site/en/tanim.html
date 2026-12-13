@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free AI Definition (Draft 0.2) · Özgür Yapay Zeka (Free AI)</title>
+<link rel="stylesheet" href="../stil.css">
+<link rel="alternate" hreflang="tr" href="../tanim.html">
+</head>
+<body>
+<header><div class="ic"><a class="marka" href="index.html">Özgür Yapay Zeka (Free AI)</a><nav><a href="index.html">Home</a> <a href="tanim.html" aria-current="page">Definition</a> <a href="modeller.html">Models</a> <a href="veri.html">Data and rights holders</a> <a href="dogrula.html">Verify it yourself</a> <a class="dil" href="../tanim.html" hreflang="tr">Türkçe</a></nav></div></header>
+<main class="ic">
+<h1>Free AI Definition (Draft 0.2)</h1>
+<blockquote>
+<p><strong>This is a draft and open for comment.</strong> Please send views and objections by opening an issue in the repository. Version 1.0 will follow once the feedback has been worked in. The Turkish text (<a href="../tanim.html">TANIM.md</a>) is authoritative; this is a translation.</p>
+</blockquote>
+<p><em>Version 0.2 (29 November 2026):</em> the cross-platform criterion changed from ±2σ to a 95% prediction interval, and the primary metric is now declared. Notes were added that statistical agreement is not source verification, and on proprietary maths libraries. <em>Version 0.1:</em> 8 October 2026.</p>
+<p>An AI system is free if it gives its users the freedoms to run, study, change and share it, <strong>and everything that makes those freedoms meaningful</strong> (including the training data). This draft builds on the FSF's Free Software Definition. It uses the OSI's Open Source AI Definition (OSAID 1.0) only for comparison.</p>
+<h2>Purpose and scope</h2>
+<p>In free software, what makes the user free is the source code, not the binary. In AI, model weights resemble a binary: they can be run, but on their own they cannot be studied or fundamentally changed. Publishing weights under a permissive licence is therefore not enough to make a system free.</p>
+<p>This definition applies to:</p>
+<ul>
+<li>Language models and other machine learning models (image, audio, multimodal)</li>
+<li>Applications and services that contain these models</li>
+<li>Models derived by fine-tuning</li>
+</ul>
+<p>The definition has a second role: the reproducible language model training run in the same project tests itself against these criteria.</p>
+<h2>The four freedoms, for AI</h2>
+<p>The FSF's four freedoms are kept as they are. What changes is the precondition of each.</p>
+<div class="tablo"><table>
+<thead>
+<tr>
+<th>Freedom</th>
+<th>In free software</th>
+<th>In free AI</th>
+<th>Precondition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0. Run</td>
+<td>Run the program for any purpose</td>
+<td>Run the model for any purpose, without use restrictions</td>
+<td>Weights, inference code, tokenizer</td>
+</tr>
+<tr>
+<td>1. Study and change</td>
+<td>Study the source code and change it as you wish</td>
+<td>Study how the model was made, retrain it, change its data and architecture</td>
+<td>Training data, data processing code, training code, configuration</td>
+</tr>
+<tr>
+<td>2. Share</td>
+<td>Distribute copies</td>
+<td>Redistribute the model and all its components</td>
+<td>Licences that allow distributing every component</td>
+</tr>
+<tr>
+<td>3. Share modified versions</td>
+<td>Distribute modified versions</td>
+<td>Distribute fine-tuned or retrained models</td>
+<td>Everything in 1 and 2</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three rules of interpretation complete this table:</p>
+<ol>
+<li><strong>There are no use restrictions.</strong> Licences with "ethical use" clauses (the RAIL family, the Llama licences) violate freedom 0. The way to prevent harm is law and public oversight, not licences. This is the same position the FSF takes for software.</li>
+<li><strong>Studying is not looking at weights.</strong> In free software, source code is "the preferred form for making modifications". For a model, that form is everything needed to produce it from scratch: data, code and recipe. A model that ships only weights is equivalent to a program that ships only a binary.</li>
+<li><strong>Fine-tuning is not full modification.</strong> Fine-tuning weights is possible. But removing a learned behaviour or a data-driven bias at its root cannot be done without the data. That is why freedom 1 requires access to the training data.</li>
+</ol>
+<h2>The source of an AI system</h2>
+<p>For a system to count as free, all of the components below must be published under a free licence and be genuinely accessible. A single missing item in the "Required" column makes the system non-free.</p>
+<div class="tablo"><table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Contents</th>
+<th>Required</th>
+<th>For which freedom</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Training data</td>
+<td>The pre-training, fine-tuning and preference (RLHF/DPO) data itself, not just a description</td>
+<td>Yes</td>
+<td>1, 3</td>
+</tr>
+<tr>
+<td>Data processing code</td>
+<td>Collection, filtering, deduplication, mixture ratios</td>
+<td>Yes</td>
+<td>1, 3</td>
+</tr>
+<tr>
+<td>Tokenizer</td>
+<td>Vocabulary, merge rules and the code that produced them</td>
+<td>Yes</td>
+<td>0, 1</td>
+</tr>
+<tr>
+<td>Training code</td>
+<td>Architecture, optimisation, distributed training scripts</td>
+<td>Yes</td>
+<td>1, 3</td>
+</tr>
+<tr>
+<td>Training configuration</td>
+<td>Hyperparameters, seeds, data order, environment definition</td>
+<td>Yes</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Weights</td>
+<td>Final model and intermediate checkpoints</td>
+<td>Final model yes, checkpoints recommended</td>
+<td>0, 2</td>
+</tr>
+<tr>
+<td>Inference code</td>
+<td>Code sufficient to run the model</td>
+<td>Yes</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Evaluation</td>
+<td>Tests, metrics and the code that runs them</td>
+<td>Yes</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Documentation</td>
+<td>Model card, data card, known limitations</td>
+<td>Yes</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Training logs</td>
+<td>Loss curves, hardware, duration, energy</td>
+<td>Recommended</td>
+<td>1</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why is data required?</strong> Withholding the data and only describing it is like shipping "a document describing what the code does" instead of a program's source code. This draft does not accept that as sufficient.</p>
+<p><strong>If the data itself cannot be distributed</strong> (for example personal or medical data), the system is not free. This assumes no bad faith: in free software, too, a source file that cannot be distributed does not make a program free. There is no intermediate grade. A system is either free or it is not; even with open weights it is never called "partially free".</p>
+<h2>Reproducibility</h2>
+<p>A free model must be reproducible by someone else from the published components; otherwise the "source" is not really the source. The draft requires bit-identical results on a declared reference platform: the same input must produce the same weights and the same output every time.</p>
+<ol>
+<li><strong>Process reproducibility:</strong> Training can be run end to end with the published data, code and configuration. There is no hidden step, manual fix or missing file.</li>
+<li><strong>Bit-level equality on the reference platform (required):</strong> The model card declares a reference platform. The declaration covers processor architecture, software environment and versions, thread count, the environment settings needed for bit-identity, and warm-up steps. Changing the thread count changes the summation order and therefore the weights. Lazy initialisation in libraries can also pick a different code path on the first call. On this platform, the same command produces weights with the same SHA-256 digest on every run.</li>
+<li><strong>Statistical agreement on other platforms:</strong> On a different architecture (for example ARM instead of x86), floating-point results diverge in the last digits. There, statistical agreement is required instead of bit-equality.
+   - All metrics are computed on fixed validation subsets published with the model and identified by their hash.
+   - The model card declares the primary metric: validation loss on these subsets. Other metrics are for information only.
+   - The original model is trained on the reference platform with at least 5 different seeds. Their mean is x̄ and their sample standard deviation is s.
+   - A run on another platform passes under two conditions. First, the primary metric must fall within the 95% prediction interval x̄ ± t(n−1; 0.975) · s · √(1 + 1/n); with 5 seeds this is about x̄ ± 3.04 s. Second, it must differ by at most 1% from the reference run with the same seed. The 1% bound is an engineering tolerance, not a statistical test.
+   - If training the released model 5 times is impractical, the seed and cross-platform checks may be done on a proxy model declared in the model card. The proxy is trained with the same code, data and settings, and differs from the released model only in size and training length.
+   - Where possible, the released model is also retrained once on a second platform with the same seed and must stay within 1%.</li>
+</ol>
+<p><strong>Why not ±2σ?</strong> The previous draft used x̄ ± 2s. With 5 seeds both the mean and the deviation are estimated, so that interval is too narrow. It rejects about 14% of the reference platform's own sound runs, against a target of 5%. The prediction interval accounts for this uncertainty. Earlier, 3 seeds were required. In v0, 3 seeds were found to underestimate the deviation, and a seed-dependent validation subset inflated it about fourfold.</p>
+<p><strong>Statistical agreement is not source verification.</strong> This check shows that the recipe carries over to other hardware. It does not show that the published components are the model's real source. In the v0 experiments, three changes passed this check: removing 1% of documents, raising the learning rate by 10%, and adding 1,000 foreign lines to the data. Only the weight digest caught all three. Source verification rests solely on bit-level equality on the reference platform.</p>
+<p>Bit-level equality is achieved as follows:</p>
+<ul>
+<li>All randomness derives from a single seed. Data shuffling and the train/validation split also depend on this seed or on a content hash.</li>
+<li>Deterministic algorithms are enforced (in PyTorch, <code>torch.use_deterministic_algorithms(True)</code>). Fused kernels and kernels using atomic additions are disabled.</li>
+<li>Thread count, batch size and precision (for example float32) are fixed. Changing them changes the summation order and therefore the result.</li>
+<li>The software environment is pinned with versions (container, Nix or Guix).</li>
+<li>The SHA-256 digest of every data file and every checkpoint is published.</li>
+<li>There is a single verification script that runs training twice and compares the digests.</li>
+</ul>
+<p><strong>Same input, same output at inference:</strong> On the reference platform, the model must produce the same text for the same prompt every time. Decoding is therefore greedy, or sampling uses a fixed seed. Batch size is also fixed, because the same prompt can give a different result in a batch of a different size.</p>
+<h2>Licences and toolchain</h2>
+<p>Each component is published under a licence suited to its type that respects the four freedoms. "Non-commercial" (NC), "no-derivatives" (ND) and use-restricted licences are not accepted.</p>
+<div class="tablo"><table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Accepted examples</th>
+<th>Rejected examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Code</td>
+<td>GPLv3, AGPLv3, LGPL, Apache-2.0, MIT</td>
+<td>SSPL, BSL, "source available" licences</td>
+</tr>
+<tr>
+<td>Data</td>
+<td>CC0, CC BY, CC BY-SA, ODbL, public domain</td>
+<td>CC BY-NC, CC BY-ND, data restricted by terms of use</td>
+</tr>
+<tr>
+<td>Weights</td>
+<td>GPLv3, Apache-2.0, CC BY-SA, CC0</td>
+<td>OpenRAIL, Llama licence, Gemma terms</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Personal data:</strong> Whatever KVKK, the GDPR and other applicable law allow applies. If the law does not allow the data to be redistributed, that data is not used for training, because data that cannot be distributed makes the system non-free.</p>
+<p><strong>Synthetic data:</strong> Data produced by another model is accepted only if that model's output terms allow publishing it under one of the free licences above. Terms that forbid or restrict using outputs to train other models are not accepted.</p>
+<p><strong>Copyleft is recommended, not required.</strong> As in free software, both permissive and copyleft licences are free. But because fine-tuned derivatives of models are easily made proprietary, a project may prefer a copyleft licence for its own model.</p>
+<p><strong>Toolchain:</strong> Training and inference must be possible over at least one fully free software path (for example on CPU or with AMD ROCm). Proprietary tools such as CUDA or Apple Metal may be used for acceleration, but cannot be the system's only path. This is the counterpart of the "system library" exception in the GPL. A CPU build linked against a proprietary maths library (for example Intel oneMKL) does not count as a fully free stack.</p>
+<p><strong>Remote services:</strong> If a model is offered only behind an API, the user has none of the freedoms. Following the logic of the AGPL, users of a free model offered as a service must be able to access its components.</p>
+<h2>Difference from the OSI Open Source AI Definition</h2>
+<p>The fundamental difference is the training data. <a href="https://opensource.org/ai/open-source-ai-definition">OSAID 1.0</a> (28 October 2024) asks only for "data information", not the data itself; this draft asks for the data itself. On other points the two definitions largely overlap.</p>
+<div class="tablo"><table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>OSAID 1.0</th>
+<th>This draft</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Four freedoms</td>
+<td>Use, study, modify, share</td>
+<td>The same (with FSF numbering)</td>
+</tr>
+<tr>
+<td>Training data</td>
+<td>A detailed description suffices; a list of public and paid third-party data is required</td>
+<td>The data itself must be published under a free licence</td>
+</tr>
+<tr>
+<td>Non-shareable data</td>
+<td>Accepted if described</td>
+<td>Makes the system non-free</td>
+</tr>
+<tr>
+<td>Paid data</td>
+<td>Accepted if source and price are stated</td>
+<td>Not accepted if it cannot be redistributed</td>
+</tr>
+<tr>
+<td>Code</td>
+<td>Complete source code for training and running</td>
+<td>The same, plus a fully free toolchain path</td>
+</tr>
+<tr>
+<td>Parameters</td>
+<td>Weights; checkpoints and optimiser state given as examples</td>
+<td>Final weights required, checkpoints recommended</td>
+</tr>
+<tr>
+<td>Reproducibility</td>
+<td>Ability to build a "substantially equivalent system"</td>
+<td>Bit-level equality required on the reference platform; 95% prediction interval and 1% elsewhere</td>
+</tr>
+<tr>
+<td>Copyleft</td>
+<td>Licence may allow it, not required</td>
+<td>The same; may be preferred for the project's model</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What we adopt:</strong> OSAID's component list (data information, code, parameters) and its principle that the definition "applies to components individually" are kept in this draft. OSAID's data description requirements are also a good template for a data card.</p>
+<p><strong>Why we diverge:</strong> Building a "substantially equivalent" system from a data description means, in practice, collecting the same data again, which is impossible for most users. That brings back the "you may run it but not reproduce it" relationship that free software rejects.</p>
+<h2>Checklist for a model</h2>
+<p>A model that wants to count as free under this definition must meet every item below before release.</p>
+<ul>
+<li><span class="kutu-isaret" aria-hidden="true">☐</span> All training data is CC0, CC BY, CC BY-SA, ODbL or public domain, and every source's licence is stated in the data card. If there is synthetic data, the generating model and its output terms are stated too.</li>
+<li><span class="kutu-isaret" aria-hidden="true">☐</span> The data is published at a permanent address with file digests.</li>
+<li><span class="kutu-isaret" aria-hidden="true">☐</span> Data processing, tokenizer, training, inference and evaluation code is in the repository under a free licence.</li>
+<li><span class="kutu-isaret" aria-hidden="true">☐</span> The software environment is pinned (container, Nix or Guix).</li>
+<li><span class="kutu-isaret" aria-hidden="true">☐</span> Seeds, hyperparameters and data order are recorded in the configuration.</li>
+<li><span class="kutu-isaret" aria-hidden="true">☐</span> Training has been run at least once on a fully free stack (CPU or ROCm).</li>
+<li><span class="kutu-isaret" aria-hidden="true">☐</span> An independent retraining gave the same weight digest on the reference platform.</li>
+<li><span class="kutu-isaret" aria-hidden="true">☐</span> Weights and intermediate checkpoints are published under a free licence.</li>
+<li><span class="kutu-isaret" aria-hidden="true">☐</span> The model card and data card are written (including limitations, hardware, duration and energy).</li>
+</ul>
+<h2>Open questions</h2>
+<ul>
+<li><strong>Alignment:</strong> The FSF's current position on this subject and Debian's discussions on machine learning models have not yet been compared in detail; the next draft will address them.</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.gnu.org/philosophy/free-sw.html">The Free Software Definition</a>, Free Software Foundation</li>
+<li><a href="https://opensource.org/ai/open-source-ai-definition">The Open Source AI Definition 1.0</a>, Open Source Initiative</li>
+</ul>
+<p class="kaynak-not">This page is generated from <a href="https://github.com/ooguz/ozgur-yz/blob/main/TANIM.en.md">TANIM.en.md</a> in the repository (CC BY-SA 4.0); the Turkish text (<a href="../tanim.html" hreflang="tr">Turkish page</a>) is authoritative. Self-assessment of this project against the definition: <a href="https://github.com/ooguz/ozgur-yz/blob/main/fosdem/osaid.md">fosdem/osaid.md</a>; evidence: <a href="https://github.com/ooguz/ozgur-yz/blob/main/fosdem/evidence.md">fosdem/evidence.md</a>.</p>
+</main>
+<footer><div class="ic">Code <a href="https://github.com/ooguz/ozgur-yz/blob/main/LICENSE">GPL-3.0-or-later</a>, weights <a href="https://github.com/ooguz/ozgur-yz/blob/main/LICENSE-AGIRLIKLAR">CC BY-SA 4.0</a>, data under their own licences. <a href="https://github.com/ooguz/ozgur-yz">Source</a> · <a href="mailto:ozcan@oyd.org.tr">ozcan@oyd.org.tr</a></div></footer>
+</body>
+</html>

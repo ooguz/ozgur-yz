@@ -1,0 +1,40 @@
+{
+  "yontem": "toplam CE / (N*ctx), ctx 256, toplu iş 16, CPU fp32 2 iş parçacığı",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.5.3",
+  "veri_manifest_sha256": "55f97edb0d2b746bd4e4fd8a670e60df31de15c9e316af2fa843b9f01e35152f",
+  "pencereler": {
+    "son_tr": {
+      "dosya": "val_tr.bin",
+      "n": 8192,
+      "sha256": "4061cde043716424ef917c78350b3406f68e41be49a54ee64265ddb41201bc5b"
+    },
+    "son_en": {
+      "dosya": "val_en.bin",
+      "n": 8192,
+      "sha256": "3c358811a46aae99cabb8d40d95d284b1a55ed5fdabf04b715ea6072a17f81ad"
+    },
+    "son_kod": {
+      "dosya": "val_kod.bin",
+      "n": 8192,
+      "sha256": "706d59f26b3a410de315da82070832338929133ed3abfff6b403db33c5dbab7a"
+    },
+    "egitim_ici": {
+      "dosya": "val.bin",
+      "n": 512,
+      "sha256": "50bc394ffb78452a53e2f0eb445c7281308aa9d1b5eda26419ebdac2e8ca0055"
+    }
+  },
+  "agirliklar": {
+    "1234b": {
+      "yol": "/workspace/odak/kosu_v3_218m_qkn_1234b/ckpt.pt",
+      "adim": 76294,
+      "agirlik_sha256": "df0ebf468f4b65be6d05cfa0936220e109df3c21f672202929825f7b338094cf",
+      "son_tr": 2.2851813929737546,
+      "son_en": 2.757952112471685,
+      "son_kod": 1.616770065826131,
+      "egitim_ici": 2.6177454218268394,
+      "son_ortalama": 2.5215667527227197
+    }
+  }
+}

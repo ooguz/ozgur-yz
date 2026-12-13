@@ -1,0 +1,4 @@
+D=$HOME/odak/ttsim_deneme
+export TT_METAL_SIMULATOR=$D/sim/libttsim.so TT_METAL_SLOW_DISPATCH_MODE=1 TT_METAL_DISABLE_SFPLOADMACRO=1
+export TT_METAL_CACHE=$D/onbellek/ttmetal TMPDIR=$D/onbellek/tmp HOME=$D/ev MPLCONFIGDIR=$D/onbellek/mpl TT_METAL_LOGS_PATH=$D/onbellek
+export TT_METAL_INSPECTOR=0 OMP_NUM_THREADS=2 LD_BIND_NOW=1

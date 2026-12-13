@@ -1,0 +1,16 @@
+{
+  "surum": "v2",
+  "aciklama": "v2 veri hazırlama, BPE ve sabit doğrulama pencereleri ayarları (v1 yöntemi; model config'i ayrı).",
+  "tr_tekrar": 5,
+  "dogrulama_orani": 0.01,
+  "bpe": {"sozluk": 16384, "orneklem": 400},
+  "dogrulama_pencereleri": {
+    "tohum": 20261025,
+    "ctx": 256,
+    "listeler": {
+      "egitim_ici": {"dosya": "val.bin", "n": 512},
+      "son_tr": {"dosya": "val_tr.bin", "n": 8192},
+      "son_en": {"dosya": "val_en.bin", "n": 8192}
+    }
+  }
+}

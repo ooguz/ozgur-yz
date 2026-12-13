@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Models · Özgür Yapay Zeka (Free AI)</title>
+<link rel="stylesheet" href="../stil.css">
+<link rel="alternate" hreflang="tr" href="../modeller.html">
+</head>
+<body>
+<header><div class="ic"><a class="marka" href="index.html">Özgür Yapay Zeka (Free AI)</a><nav><a href="index.html">Home</a> <a href="tanim.html">Definition</a> <a href="modeller.html" aria-current="page">Models</a> <a href="veri.html">Data and rights holders</a> <a href="dogrula.html">Verify it yourself</a> <a class="dil" href="../modeller.html" hreflang="tr">Türkçe</a></nav></div></header>
+<main class="ic">
+<h1>Models</h1>
+<p>Status: <span class="etiket acik">open</span> training data is freely licensed and published; <span class="etiket onizleme">preview</span> the training data contains two small sources whose licence status is not settled (Bianet translation pairs; Official Gazette/Constitutional Court text whose status under Article 31 of the Turkish copyright law is debated).</p>
+<div class="tablo"><table>
+<thead><tr><th>Model</th><th>Size</th><th>Data</th><th>Status</th><th>Weight file (sha256)</th><th>Weight digest</th><th>Links</th></tr></thead>
+<tbody>
+<tr><td>v0</td><td>10,8M</td><td>Turkish Wikipedia, byte level</td><td><span class="etiket acik">open</span></td><td><code>ozgur-tr-v0.pt</code><br><code class="sha">035eaf9ea710e73f7102bd2d07e3b54d0df16400f4dc95261669c97c99589a4e</code></td><td><code class="sha">47e877f7fb53831cf9cc15d913fcbad54bf9fee3da274c885818f85b35118cd7</code></td><td><a href="https://github.com/ooguz/ozgur-yz/releases/tag/v0">release</a> · <a href="https://huggingface.co/ooguz/ozgur-v0">Hugging Face</a></td></tr>
+<tr><td>v1</td><td>24,1M</td><td>14 Wikimedia projects, 16k BPE</td><td><span class="etiket acik">open</span></td><td><code>ozgur-v1.pt</code><br><code class="sha">0ff6154444931c8d3f29191964bfb9cf895cd6cd2a659fa3f9cfce526601696a</code></td><td><code class="sha">824cbea836d9424ffc246c00021bb6a1cfd5f3ddfe47c80efce854c1709a59d6</code></td><td><a href="https://github.com/ooguz/ozgur-yz/releases/tag/model-v1">release</a> · <a href="https://huggingface.co/ooguz/ozgur-v1-24m">Hugging Face</a></td></tr>
+<tr><td>v2 98M</td><td>97,8M</td><td>+ documentation repos, LibreTexts, ParlaMint-TR</td><td><span class="etiket acik">open</span></td><td><code>v2_98m_1234__ckpt.pt</code><br><code class="sha">ba46d523d1ffeaafe82e9e5de714807f11c3918c83aeeee1c2b817b6085788fd</code></td><td><code class="sha">ef80d7bb822bf1dfcd70acaafad54ef59ba88bfbf6e322ea6d5e633a8380f82e</code></td><td><a href="https://github.com/ooguz/ozgur-yz/releases/tag/model-v2">release</a> · <a href="https://huggingface.co/ooguz/ozgur-v2-98m">Hugging Face</a></td></tr>
+<tr><td>v2 24M</td><td>24,1M</td><td>v2 proxy model (5 seeds)</td><td><span class="etiket acik">open</span></td><td><code>v2_24m_1001__ckpt.pt</code><br><code class="sha">a99c693cbd213a48478bab1a0bdcfc0a08e36d93a9db1803b299d21d81db5b68</code></td><td><code class="sha">ca57bdd6acd49a08a2905f998c559d6d73ffd37033ad76fcc205149d51684b28</code></td><td><a href="https://github.com/ooguz/ozgur-yz/releases/tag/model-v2">release</a> · <a href="https://huggingface.co/ooguz/ozgur-v2-24m">Hugging Face</a></td></tr>
+<tr><td>v3</td><td>218M</td><td>QK-norm; + books, legislation, Debian; 10B tokens</td><td><span class="etiket onizleme">preview</span></td><td><code>agirlik_son.pt</code><br><code class="sha">eb3f91913aedffa72dc1d39b590d6a0cdf56bc0af53749f99350df136c31460b</code></td><td><code class="sha">df0ebf468f4b65be6d05cfa0936220e109df3c21f672202929825f7b338094cf</code></td><td><a href="https://github.com/ooguz/ozgur-yz/releases/tag/v3-218m-1234">release</a> · <a href="https://huggingface.co/ooguz/ozgur-v3-218m-onizleme">Hugging Face</a></td></tr>
+<tr><td>Kod / Code</td><td>235M</td><td>FIM, llama.cpp qwen3; kod-v1: Debian (permissive), English, Turkish; 5B tokens</td><td><span class="etiket onizleme">preview</span></td><td><code>ozgur-kod-235m-onizleme-f16.gguf</code><br><code class="sha">8e27a83e65cf0e200da74ad37cc9753a9a33a1da80574ee01ce8446d5b924635</code></td><td><code class="sha">fc5b02ab0bc778787f4606148d4bfcf55f545cbd2a1ae1160243415ab16613d6</code></td><td><a href="https://github.com/ooguz/ozgur-yz/releases/tag/kod-235m-onizleme">release</a> · <a href="https://huggingface.co/ooguz/ozgur-kod-235m-onizleme">Hugging Face</a></td></tr>
+<tr><td>Kod SFT / Code SFT</td><td>235M</td><td>instruction-tuned; tldr-pages, Exercism, Debian docstrings (human-written)</td><td><span class="etiket onizleme">preview</span></td><td><code>ozgur-kod-235m-sft-onizleme-f16.gguf</code><br><code class="sha">a4bf94212c4e9c4d206fcef514cec090ed0ea448d72c1219c6f1f30341da09e5</code></td><td><code class="sha">44756a3b626e64c409f1d7a31145a55fe6840d87ab284e2b378f0d4af51538a7</code></td><td><a href="https://github.com/ooguz/ozgur-yz/releases/tag/kod-235m-sft-onizleme">release</a> · <a href="https://huggingface.co/ooguz/ozgur-kod-235m-sft-onizleme">Hugging Face</a></td></tr>
+</tbody></table></div>
+
+<p>The <strong>weight digest</strong> is SHA-256 over the sorted state dict (<code>egit.agirlik_ozeti</code>); bit-identity is tested with it. The <code>model.safetensors</code> files on Hugging Face give the same digest.
+v2 GGUF files (llama.cpp/Ollama, approximate) are in the <a href="https://github.com/ooguz/ozgur-yz/releases/tag/model-v2">model-v2</a> release. Details: <a href="https://github.com/ooguz/ozgur-yz/blob/main/MODEL_KARTI.md">model cards</a>.</p>
+</main>
+<footer><div class="ic">Code <a href="https://github.com/ooguz/ozgur-yz/blob/main/LICENSE">GPL-3.0-or-later</a>, weights <a href="https://github.com/ooguz/ozgur-yz/blob/main/LICENSE-AGIRLIKLAR">CC BY-SA 4.0</a>, data under their own licences. <a href="https://github.com/ooguz/ozgur-yz">Source</a> · <a href="mailto:ozcan@oyd.org.tr">ozcan@oyd.org.tr</a></div></footer>
+</body>
+</html>

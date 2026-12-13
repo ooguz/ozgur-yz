@@ -1,0 +1,154 @@
+{
+ "surum": "0.2",
+ "tohum": 20261124,
+ "dogrulama_orani": 0.05,
+ "kaynaklar": [
+  {
+   "ad": "bilmiyorum",
+   "dosya": "bilmiyorum_v01/sft_bilmiyorum.jsonl",
+   "sha256": "4abcd05dd9cb333de8d06a1199f8703ac7c07d89333894aa256314d47ad52c64",
+   "kategori": null,
+   "n": null
+  },
+  {
+   "ad": "vikipedi_tanim",
+   "dosya": "karisim_v01/sft_sablon_tr.jsonl",
+   "sha256": "e58ecfdea1f60463ceacba7851efed216b0d111aca17831fba9281fd2b6999ce",
+   "kategori": [
+    "tanim",
+    "tanim_kisi",
+    "yer"
+   ],
+   "n": 2200
+  },
+  {
+   "ad": "vikipedi_ozet",
+   "dosya": "karisim_v01/sft_sablon_tr.jsonl",
+   "sha256": "e58ecfdea1f60463ceacba7851efed216b0d111aca17831fba9281fd2b6999ce",
+   "kategori": [
+    "ozet"
+   ],
+   "n": 150
+  },
+  {
+   "ad": "vikisozluk_anlam",
+   "dosya": "karisim_v01/sft_sablon_tr.jsonl",
+   "sha256": "e58ecfdea1f60463ceacba7851efed216b0d111aca17831fba9281fd2b6999ce",
+   "kategori": [
+    "sozluk_anlam"
+   ],
+   "n": 1100
+  },
+  {
+   "ad": "vikisozluk_es_zit",
+   "dosya": "vikisozluk_tam/sft_sablon_tr.jsonl",
+   "sha256": "1a891e4f6e3d4aba9bf2963051b0b2531915e3eacebafe722f12e8050058d831",
+   "kategori": [
+    "sozluk_es",
+    "sozluk_zit"
+   ],
+   "n": 200
+  },
+  {
+   "ad": "program",
+   "dosya": "program_v01/sft_program_tr.jsonl",
+   "sha256": "645eb2ffde91674ed58da28c2a2edda03869bd3f7752c10d4aff67ea3ea8feab",
+   "kategori": null,
+   "n": 1700
+  },
+  {
+   "ad": "bicimbilim",
+   "dosya": "bicimbilim_v02/sft_bicimbilim_tr.jsonl",
+   "sha256": "8688bbd76bbb8192c0cbe4823d1e1a1f5c1ba3d082ad105a9398c5fb13e6971d",
+   "kategori": null,
+   "n": 1000
+  },
+  {
+   "ad": "tatoeba",
+   "dosya": "tatoeba_v01/sft_tatoeba.jsonl",
+   "sha256": "b9445c8948c17bd5cd603425156b4c89901a9ecfb69b6791d9bee729447b5104",
+   "kategori": null,
+   "n": 1600
+  },
+  {
+   "ad": "vikiveri",
+   "dosya": "vikiveri_v01/sft_vikiveri.jsonl",
+   "sha256": "eac641818741054466b24a27001fbe17f801e56520bee99207b295e7524bb826",
+   "kategori": null,
+   "n": 1400
+  },
+  {
+   "ad": "dolly_open_qa",
+   "dosya": "dolly_v01/sft_dolly.jsonl",
+   "sha256": "cea9f26c3e8c92279694ae5607f8e253751dbfbb86c039055d3aa80c7b81fb6c",
+   "kategori": [
+    "en_open_qa"
+   ],
+   "n": 350
+  },
+  {
+   "ad": "dolly_general_qa",
+   "dosya": "dolly_v01/sft_dolly.jsonl",
+   "sha256": "cea9f26c3e8c92279694ae5607f8e253751dbfbb86c039055d3aa80c7b81fb6c",
+   "kategori": [
+    "en_general_qa"
+   ],
+   "n": 120
+  },
+  {
+   "ad": "dolly_brainstorming",
+   "dosya": "dolly_v01/sft_dolly.jsonl",
+   "sha256": "cea9f26c3e8c92279694ae5607f8e253751dbfbb86c039055d3aa80c7b81fb6c",
+   "kategori": [
+    "en_brainstorming"
+   ],
+   "n": 120
+  },
+  {
+   "ad": "dolly_classification",
+   "dosya": "dolly_v01/sft_dolly.jsonl",
+   "sha256": "cea9f26c3e8c92279694ae5607f8e253751dbfbb86c039055d3aa80c7b81fb6c",
+   "kategori": [
+    "en_classification"
+   ],
+   "n": 200
+  },
+  {
+   "ad": "dolly_closed_qa",
+   "dosya": "dolly_v01/sft_dolly.jsonl",
+   "sha256": "cea9f26c3e8c92279694ae5607f8e253751dbfbb86c039055d3aa80c7b81fb6c",
+   "kategori": [
+    "en_closed_qa"
+   ],
+   "n": 100
+  },
+  {
+   "ad": "dolly_information_extraction",
+   "dosya": "dolly_v01/sft_dolly.jsonl",
+   "sha256": "cea9f26c3e8c92279694ae5607f8e253751dbfbb86c039055d3aa80c7b81fb6c",
+   "kategori": [
+    "en_information_extraction"
+   ],
+   "n": 60
+  },
+  {
+   "ad": "dolly_summarization",
+   "dosya": "dolly_v01/sft_dolly.jsonl",
+   "sha256": "cea9f26c3e8c92279694ae5607f8e253751dbfbb86c039055d3aa80c7b81fb6c",
+   "kategori": [
+    "en_summarization"
+   ],
+   "n": 30
+  },
+  {
+   "ad": "dolly_creative_writing",
+   "dosya": "dolly_v01/sft_dolly.jsonl",
+   "sha256": "cea9f26c3e8c92279694ae5607f8e253751dbfbb86c039055d3aa80c7b81fb6c",
+   "kategori": [
+    "en_creative_writing"
+   ],
+   "n": 20
+  }
+ ],
+ "not": "Aya çıkarıldı (2026-11-24, Özcan'ın kararı): köken kuşkusu; bkz. sonuclar/sft_pilot/uretim/README.md"
+}

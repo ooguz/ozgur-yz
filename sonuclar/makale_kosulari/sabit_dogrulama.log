@@ -1,0 +1,10 @@
+1234 {'yol': 'egitim/kosu1', 'agirlik_sha256': '47e877f7fb53831cf9cc15d913fcbad54bf9fee3da274c885818f85b35118cd7', 'rapor_ile_ayni': True, 'eski_dogrulama': 1.0345205813646317, 'sabit_kume': 1.0257354736095294}
+1001 {'yol': 'egitim/tohum_1', 'agirlik_sha256': '2cbbb1a4928ec89c97ca6366ff7714185e197485f0c65c60595fac1d54c4e307', 'rapor_ile_ayni': True, 'eski_dogrulama': 1.0115390688180923, 'sabit_kume': 1.0286092752357945}
+1002 {'yol': 'egitim/tohum_2', 'agirlik_sha256': '3a3b4e9f51b56c070ad0e38c8a360d561bea5dedcc15016cc7bd3b052b981d9d', 'rapor_ile_ayni': True, 'eski_dogrulama': 1.0320298016071319, 'sabit_kume': 1.0318090294022113}
+1003 {'yol': 'egitim/tohum_3', 'agirlik_sha256': '996b177c4feb1074d1396f63b6895d634fb72a241d4e28b547056147c8643f73', 'rapor_ile_ayni': True, 'eski_dogrulama': 1.012912818789482, 'sabit_kume': 1.028134680178482}
+1004 {'yol': 'makale_kosulari/a3_1004', 'agirlik_sha256': 'ed29d9273842a305c4f90c5709b07746cf721ecacc2ae39218347d901c7ac68e', 'rapor_ile_ayni': True, 'eski_dogrulama': 1.0501101642847062, 'sabit_kume': 1.0213563637807965}
+1005 {'yol': 'makale_kosulari/a3_1005', 'agirlik_sha256': 'c28854882afd09562f5ff3a922aa8417dce6b60465e67915ff08e5e8a74f3f67', 'rapor_ile_ayni': True, 'eski_dogrulama': 1.0264123260974884, 'sabit_kume': 1.0259335929877125}
+6_tohum_eski_dogrulama {'ortalama': 1.027921, 'sigma': 0.014482, 'alt': 0.998956, 'ust': 1.056885}
+6_tohum_sabit_kume {'ortalama': 1.02693, 'sigma': 0.003509, 'alt': 1.019912, 'ust': 1.033948}
+5_tohum_eski_dogrulama {'ortalama': 1.026601, 'sigma': 0.015783, 'alt': 0.995035, 'ust': 1.058167}
+5_tohum_sabit_kume {'ortalama': 1.027169, 'sigma': 0.003868, 'alt': 1.019432, 'ust': 1.034905}

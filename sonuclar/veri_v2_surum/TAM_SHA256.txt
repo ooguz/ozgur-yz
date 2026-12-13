@@ -1,0 +1,1 @@
+281215a5abc161b54ff05e704aad0a74c34963f756a363ba0b70ad0a5005cb26  (birleşik veri-v2.tar.zst, cat veri-v2.tar.zst.part-* çıktısı)

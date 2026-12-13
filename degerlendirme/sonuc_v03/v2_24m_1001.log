@@ -1,0 +1,7 @@
+belebele_en {'madde': 900, 'dogru': 221, 'dogruluk': 0.2456, 'sans_duzeyi': 0.25, 'puanlar_sha256': '0ef78836cf40f05b610602f4ec30b7393e78c9a0ea83a5d32e8df230717d3313'}
+belebele_tr {'madde': 900, 'dogru': 236, 'dogruluk': 0.2622, 'sans_duzeyi': 0.25, 'puanlar_sha256': '1df86253cea99eac912dbec7a77f86ddb6b7833fdef955dd38c62d8a93b51224'}
+sonraki_cumle_en {'madde': 497, 'dogru': 255, 'dogruluk': 0.5131, 'sans_duzeyi': 0.25, 'puanlar_sha256': 'a39872196158884a45a32792ae22c3841320becc3f612551c27715c00c34d2d1'}
+sonraki_cumle_tr {'madde': 494, 'dogru': 228, 'dogruluk': 0.4615, 'sans_duzeyi': 0.25, 'puanlar_sha256': '36c8d313185b01e041c7ab46b3a4ceff07889b49b9780b392a61228a74b1e8b0'}
+sozluk_bosluk_en {'madde': 500, 'dogru': 363, 'dogruluk': 0.726, 'sans_duzeyi': 0.25, 'puanlar_sha256': '7fe707d518bd91dec14309221b7a085b9cbf818cde9a36a475d6351f813a88dc'}
+sozluk_bosluk_tr {'madde': 500, 'dogru': 275, 'dogruluk': 0.55, 'sans_duzeyi': 0.25, 'puanlar_sha256': '8dae552247d63a8b96f3d094ff5b0cedc6fd53db5aabdea8ab6f7746582f9048'}
+ud_morfoloji_tr {'madde': 921, 'dogru': 775, 'dogruluk': 0.8415, 'sans_duzeyi': 0.5, 'puanlar_sha256': '47dff94f5c9c6e1354c41f6217067e483332d82918169b0fcfc3da92582cdf23'}

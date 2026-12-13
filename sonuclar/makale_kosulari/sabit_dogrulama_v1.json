@@ -1,0 +1,22 @@
+{
+  "pencere_tohumu": 20261025,
+  "pencere_sayisi": 8192,
+  "ctx": 256,
+  "token": 2097152,
+  "veri_tipi": "uint16",
+  "pencereler_sha256": "1e40fdeb0ab8bd2d8f697f5f311909ea669bff4e95a5eb9441843e5462d816ae",
+  "val_bin_sha256": "c2145c0cea8c45f16663ec464aea7bd825838d074e663bac1343c78da09d7f31",
+  "config_sha256": "e88a8e24829aef6635c0b966ce6a8e6113e667d73a05723b74017499e3443015",
+  "is_parcacigi": 2,
+  "numpy": "2.5.3",
+  "torch": "2.14.1+cpu",
+  "kosular": {
+    "1234": {
+      "yol": "kosu_v1/cikti",
+      "agirlik_sha256": "824cbea836d9424ffc246c00021bb6a1cfd5f3ddfe47c80efce854c1709a59d6",
+      "rapor_ile_ayni": true,
+      "eski_dogrulama": 3.404330515861511,
+      "sabit_kume": 3.3837748668156564
+    }
+  }
+}

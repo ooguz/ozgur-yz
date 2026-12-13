@@ -1,0 +1,15 @@
+{
+  "girdiler": {
+    "trwiki.txt": "8b1c0fab4776a1f0068737142290fe508fb61408aeb29eb3f3a3acdf2c504524"
+  },
+  "ciktilar": {
+    "train.bin": "a6cf457f984250d24002a8bb211ebd251dd3c61b91e045a3f26a96dcb4125872",
+    "val.bin": "71ac6bb80865b67d4f2f70b66cef24878b9a72ccebbd93549e39b5df5f1bace3"
+  },
+  "boyut": {
+    "train.bin": 1430724096,
+    "val.bin": 15399298
+  },
+  "normalizasyon": "NFC, satır başı/sonu boşluk kırpma, boş satır atma",
+  "bolme": "crc32(satır) < 0.01 * 2^32 ise doğrulama"
+}

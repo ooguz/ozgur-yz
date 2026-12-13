@@ -1,0 +1,94 @@
+{
+  "rapor": {
+    "agirlik_sha256": "cda1524de7ace70d5657c6e30108cafc4b07f7ffc0cef1248d8c27ce0171dd7f",
+    "baslangic_agirlik_sha256": "fc5b02ab0bc778787f4606148d4bfcf55f545cbd2a1ae1160243415ab16613d6",
+    "son_adim": 2486,
+    "son_kayip": 0.00037235952832034315,
+    "son_dogrulama_kaybi": 0.0015341780728417255,
+    "kod_sha256": {
+      "egit_sft_kod.py": "171d3be7e289af1b7a9dce51d19691e1ee0ddd57cfb6f0b120a051f10761d842",
+      "kod_model.py": "1f55ab4971858be2a2f7526c93f110f6c0bac25155b37f7c1e2831afd6a085d4"
+    },
+    "veri_manifest_sha256": "d2599c468897f06119e09433eb3846d4665b22306adc718ca232d72a93912e8d"
+  },
+  "agirlik_dosyasi_sha256": "d4a771f064d6401989bab1d47b9f9eee2176f1344006543c6aacd3a2e023d5b1",
+  "testler": {
+    "t20_a": "33cb151508e27f86131bc03024d19350e52ca0dc8e86608b335e0a2ac9505f60",
+    "t20_b": "33cb151508e27f86131bc03024d19350e52ca0dc8e86608b335e0a2ac9505f60",
+    "agirlik_ayni": true,
+    "log_ayni": true,
+    "baslangic": "fc5b02ab0bc778787f4606148d4bfcf55f545cbd2a1ae1160243415ab16613d6"
+  },
+  "olcum": {
+    "sunum": {
+      "n": 300,
+      "derlenme": 0.9733333333333334,
+      "frame_ayni": 1.0,
+      "madde_korunma": 0.9909319899244332
+    },
+    "temel20": {
+      "n": 20,
+      "derlenme": 0.05,
+      "frame_ayni": 0.0,
+      "madde_korunma": 0.0
+    },
+    "sunum_debian_baslikli": {
+      "n": 58,
+      "derlenme": 0.9310344827586207,
+      "frame_ayni": 1.0,
+      "madde_korunma": 0.9772727272727273
+    },
+    "sunum_debian_basliksiz": {
+      "n": 42,
+      "derlenme": 0.9523809523809523,
+      "frame_ayni": 1.0,
+      "madde_korunma": 0.9823321554770318
+    },
+    "sunum_v2_basliksiz": {
+      "n": 20,
+      "derlenme": 0.95,
+      "frame_ayni": 1.0,
+      "madde_korunma": 0.9863013698630136
+    },
+    "sunum_v2_karma_sutun": {
+      "n": 40,
+      "derlenme": 1.0,
+      "frame_ayni": 1.0,
+      "madde_korunma": 1.0
+    },
+    "sunum_v2_tablo": {
+      "n": 40,
+      "derlenme": 0.975,
+      "frame_ayni": 1.0,
+      "madde_korunma": 1.0
+    },
+    "sunum_viki": {
+      "n": 100,
+      "derlenme": 1.0,
+      "frame_ayni": 1.0,
+      "madde_korunma": 1.0
+    },
+    "sunum_v1_200": {
+      "n": 200,
+      "derlenme": 0.97,
+      "frame_ayni": 1.0,
+      "madde_korunma": 0.9877167630057804
+    },
+    "sahne_olcutu": true
+  },
+  "ornek_iki_uretim_ayni": true,
+  "gguf": {
+    "cikti": "/content/drive/MyDrive/ozgur_yz_sunum_v2/ozgur_sunum_f16.gguf",
+    "bayt": 479419520,
+    "sha256": "5aa54ead697f27f91d6006ba64f766712742ed4d0e43ffb5dd0e715debcb254b",
+    "tensor": 178
+  },
+  "ortam": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "torch_cuda": "13.0",
+    "numpy": "2.5.3",
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39"
+  }
+}

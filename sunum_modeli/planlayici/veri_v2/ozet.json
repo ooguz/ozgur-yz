@@ -1,0 +1,26 @@
+{
+ "surum": 2,
+ "kaynaklar": {
+  "trwiki": {
+   "makale": 65758,
+   "secilen": 65758,
+   "ornek": 31114,
+   "ozellik": {
+    "slayt": 21691,
+    "tanim": 6243,
+    "bolumsuz": 3257,
+    "not": 3974,
+    "madde": 10471,
+    "tamamlama": 3246,
+    "baslik": 4096,
+    "numarali": 5012
+   }
+  }
+ },
+ "egitim": 30434,
+ "dogrulama": 245,
+ "test": 435,
+ "egitim.jsonl_sha256": "d672baa6d60bf27c7a08fa93aff9fc53d712ae94d8c9174f76e5b3508835be6d",
+ "dogrulama.jsonl_sha256": "f32f586383f2ba4e45a53b94e23285f795a720616c541666bf5ea0a59475fbf3",
+ "test.jsonl_sha256": "11f1ab402a92f004e7b489c46e6cc8309512c8925206b36dcfe2615ec2eb4f87"
+}

@@ -1,0 +1,23 @@
+# Z240 deposundaki dosyalarla birebir (her biri BEKLENEN.md'deki sha256 ile doğrulandı).
+# bpe16k_v1/merges.txt 26 Ekim'de eklendi (Z240'tan xz+base64 ile alındı, sha256 doğrulandı).
+# Klasörde olmayan tek dosya: sonuclar/makale_kosulari/pencereler_v0.npy (git a35d478, 77c440ca…2cab);
+# sabit_dogrulama.py onu v0 val.bin'den yeniden üretir.
+# Doğrulama: grep -v '^#' SHA256SUMS | sha256sum -c
+ac49f5863107e1ba2658e96c1c5ea29231693caf040540fe803b34f761df53bf  veri_seti/kaynaklar_v1.json
+0e13e7f724ca11b064352ec9cb3de0901c5d0c0d9f3be0e32f845169fd702bd2  sonuclar/v1_kaynak_manifest.json
+6d57f20911ddfe8d98dd6c502e8769f56ba7e29b375c418df79a8aa6cc1b82de  veri_seti/indir.py
+4d62ef18e5638c1c3a9c3cfe17f0aa47d73c7eeb0e540b6c477ced55bf217d93  veri_seti/cirrus_metin.py
+50b92893db37bfe7401fa083e0e58f6a5d26f5ee3b4b7b1b97ba878b2c0ddb2b  veri_seti/tekillestir.py
+4f837db4d258c06af465cadd9703d4d3a2cfbed4e43ef2ccc0e285955f1cc14a  veri_seti/hazirla_v1.py
+6e689356170e8ee797d052345e4cce045fc02f2687f4144b3c2cd8a36d86bde6  tokenizer/bpe.py
+7e411498835d52f8a70e86bf6b0c916091e4101bf9952af9c8ee7b1e9de4095c  tokenizer/README.md
+862162cc808a71d5a851e8c442629979f03c4c0c1794c48ec967eef8527f5dab  bpe16k_v1/bpe.json
+f265358457c9d9a96b4b33a6e025442d97bfbb09a5f0365d3c640c174e792a9c  sonuclar/m1/v1_veri/hat_m1.sh
+cd709a3c2e12ffa45f805e71bb39375f5ec7f92c05c4db67afca130742eadff1  veri_seti/hat_v1.sh
+5a897272e3e8b352fd593a9fe2325db3c42a6bf74ee7bb067abb6cdd6179b87f  veri_seti/hat_bpe16k.sh
+c02dd555a9cf9224965fb37f3ceb9947d4231e456f23388b706c2213178d793d  egit.py
+e88a8e24829aef6635c0b966ce6a8e6113e667d73a05723b74017499e3443015  config_v1.json
+781aa63001ed990231504a7e65f0eab2b451de453390d3359739874447764bfa  requirements.txt
+65023e3313f4f8532c97427e48076cea99ffb2b26a3f1b289f302f57a554ef06  requirements.lock
+dd703da45f9cfbc79999aba24bc30246724666f4e38d953d99311eaec8e4133d  sonuclar/makale_kosulari/sabit_dogrulama.py
+8df5175f0c4c4bf8dd52060e2a23e4e71e894732140f2d60d22f0043958dffbf  bpe16k_v1/merges.txt

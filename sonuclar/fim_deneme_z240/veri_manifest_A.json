@@ -1,0 +1,32 @@
+{
+ "deneme": "coder FIM A",
+ "tohum": 20261110,
+ "oran": {
+  "kod": 0.027,
+  "tr": 0.034,
+  "en": 0.0048
+ },
+ "fim_orani": 0,
+ "fim_belge": 0,
+ "belge": {
+  "tr": 69826,
+  "en": 80043,
+  "kod": 18048
+ },
+ "token": 146047211,
+ "kategori_token": {
+  "tr": 19930267,
+  "en": 68581939,
+  "kod": 57535005
+ },
+ "kategori_payi": {
+  "tr": 0.1365,
+  "en": 0.4696,
+  "kod": 0.3939
+ },
+ "train_sha256": "6007981f74667e829d7d94ebbf21f1f7edf6eb3e539e7643d26135d5113dd51f",
+ "bpe_merges_sha256": "e9ddd10d56bd83c828095b93a636a2d12dfbdd6bd2aea64cfe26970e1cefdc55",
+ "v3_manifest_sha256": "55f97edb0d2b746bd4e4fd8a670e60df31de15c9e316af2fa843b9f01e35152f",
+ "val": "v3 x6 val dosyalarına sembolik bağ",
+ "fim_bicimi": "PSM: 0x00 önek 0x01 sonek 0x02 orta"
+}

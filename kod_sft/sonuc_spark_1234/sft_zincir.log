@@ -1,0 +1,8 @@
+2026-12-11T19:39:53Z ZINCIR basladi pid=69716
+2026-12-11T19:39:53Z SFT deneme 1
+2026-12-11T19:44:48Z SFT hata ile bitti rc=1; son satırlar: 2026-12-11 19:39:53 UTC veri|2026-12-11 19:44:41 UTC VERI_AYNI 3c511ca1109ce58d2995a832476573030b46d2290b9b3d6fcbc2881a514cc7a8|
+2026-12-11T19:45:20Z ZINCIR elle durduruldu: sistem python3 (torch 2.7.0a0 nv25.02) GB10'da flash SDPA çekirdeği bulamadı; venv (torch 2.14.1) ile yeniden başlatılacak
+2026-12-11T19:46:00Z ZINCIR basladi pid=70342
+2026-12-11T19:46:00Z SFT deneme 1
+2026-12-12T07:43:42Z SFT_BITTI görüldü (rc=0); kod-v2 başlatılıyor
+2026-12-12T07:43:47Z ZINCIR_TAMAM kod-v2 ve bekçi beklemesi açıldı

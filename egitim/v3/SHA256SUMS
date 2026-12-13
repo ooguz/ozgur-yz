@@ -1,0 +1,10 @@
+# egitim/v3: kod ve config özetleri (üçüncü başlangıç, QK-norm, LR 2e-4, 2026-11-13)
+ec96fe173e92e79f7b233ade55da3189851381ca18b3900aee42679b9ba129ba  egit_gpu_v3.py
+d4f2f0c5a6ebfd5f8162c5d8f8964d86817d481c366be4a2bec387a85870d9e7  egitim/v3/config_v3_218m.json
+99d0398a3af9ba8d2f65943a22f73618c604e3713c98540653590f225828b447  egitim/v3/sabit_v3.py
+607a05b10e7adba87d8d6bb4372e43192c2e6fc8866d7048ea12bef99c4fff97  egitim/v3/dogrula_veri.py
+6cae6bd526c2ce63d70fc6591fc1dc1eabc8d0fd3b13a151f4c021d853a95ecc  egitim/v3/kos_v3.sh
+d587d6d3ab6c310aaa132bd309039fc3c93b03618558df6e7912c3e8022bef8e  egitim/v3/bekci.py
+4b3b028bea54c9c7cc4337ad10e89f3fcadc596427e08078843459f08620fd57  egitim/v3/qk_izle.py
+# veri: veri-v3-tr6 manifest.json 55f97edb0d2b746bd4e4fd8a670e60df31de15c9e316af2fa843b9f01e35152f
+# deneme1 (LR 4e-4): egit_gpu_v3.py 5227f012…, config 291eb7b3…; deneme2 (LR 2e-4): egit_gpu_v3.py 2dac865e…, config a2732ff3…

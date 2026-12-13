@@ -1,0 +1,14 @@
+.venv/
+veri/
+ham/
+*.bin
+*.gz
+*.pt
+/kosu*/
+/tohum_*/
+__pycache__/
+veri_bpe/
+demo/veri/
+demo/.venv/
+demo/run1/
+demo/run2/

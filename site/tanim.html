@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Özgür Yapay Zeka Tanımı (Taslak 0.2) · Özgür Yapay Zeka</title>
+<link rel="stylesheet" href="stil.css">
+<link rel="alternate" hreflang="en" href="en/tanim.html">
+</head>
+<body>
+<header><div class="ic"><a class="marka" href="index.html">Özgür Yapay Zeka</a><nav><a href="index.html">Ana sayfa</a> <a href="tanim.html" aria-current="page">Tanım</a> <a href="modeller.html">Modeller</a> <a href="veri.html">Veri ve hak sahipleri</a> <a href="dogrula.html">Kendin doğrula</a> <a class="dil" href="en/tanim.html" hreflang="en">English</a></nav></div></header>
+<main class="ic">
+<h1>Özgür Yapay Zeka Tanımı (Taslak 0.2)</h1>
+<blockquote>
+<p><strong>Bu bir taslaktır ve yoruma açıktır.</strong> Görüş ve itirazlarınızı depoda bir konu (issue) açarak iletebilirsiniz. 1.0 sürümü, gelen geri bildirimler işlendikten sonra yayımlanacak.</p>
+</blockquote>
+<p><em>Sürüm 0.2 (29 Kasım 2026):</em> platformlar arası ölçüt ±2σ yerine %95 kestirim aralığı oldu ve birincil ölçüt ilan ediliyor. İstatistiksel uyumun kaynak doğrulaması olmadığı ve özel mülk matematik kütüphanesi notu eklendi. <em>Sürüm 0.1:</em> 8 Ekim 2026.</p>
+<p>Bir yapay zeka sistemi, kullanıcılarına onu çalıştırma, inceleme, değiştirme ve paylaşma özgürlüklerini <strong>ve bu özgürlükleri anlamlı kılan her şeyi</strong> (eğitim verisi dahil) veriyorsa özgürdür. Bu taslak, FSF'nin özgür yazılım tanımını temel alır. OSI'nin Açık Kaynak Yapay Zeka Tanımı'nı (OSAID 1.0) yalnız karşılaştırma için kullanır.</p>
+<h2>Amaç ve kapsam</h2>
+<p>Özgür yazılımda kullanıcıyı özgür kılan şey ikili dosya değil, kaynak koddur. Yapay zekada model ağırlıkları ikili dosyaya benzer: çalıştırılabilir, ama tek başına incelenemez ve kökten değiştirilemez. Bu yüzden ağırlıkları serbest bir lisansla yayınlamak, sistemi özgür yapmaya yetmez.</p>
+<p>Bu tanım şunlara uygulanır:</p>
+<ul>
+<li>Dil modelleri ve diğer makine öğrenmesi modelleri (görüntü, ses, çok kipli)</li>
+<li>Bu modelleri içeren uygulamalar ve servisler</li>
+<li>İnce ayar (fine-tuning) ile türetilmiş modeller</li>
+</ul>
+<p>Tanımın ikinci bir işlevi de var: aynı projede yürüyen tekrarlanabilir dil modeli eğitimi, kendini bu tanımın ölçütleriyle sınıyor.</p>
+<h2>Dört özgürlük, yapay zeka için</h2>
+<p>FSF'nin dört özgürlüğü aynen korunur. Değişen, her birinin ön koşuludur.</p>
+<div class="tablo"><table>
+<thead>
+<tr>
+<th>Özgürlük</th>
+<th>Özgür yazılımda</th>
+<th>Özgür yapay zekada</th>
+<th>Ön koşul</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0. Çalıştırma</td>
+<td>Programı her amaçla çalıştırmak</td>
+<td>Modeli her amaçla, kullanım kısıtlaması olmadan çalıştırmak</td>
+<td>Ağırlıklar, çıkarım (inference) kodu, tokenizer</td>
+</tr>
+<tr>
+<td>1. İnceleme ve değiştirme</td>
+<td>Kaynak kodu inceleyip istediğin gibi değiştirmek</td>
+<td>Modelin nasıl oluştuğunu incelemek, yeniden eğitmek, verisini ve mimarisini değiştirmek</td>
+<td>Eğitim verisi, veri işleme kodu, eğitim kodu, yapılandırma</td>
+</tr>
+<tr>
+<td>2. Paylaşma</td>
+<td>Kopyaları dağıtmak</td>
+<td>Modeli ve tüm bileşenlerini yeniden dağıtmak</td>
+<td>Tüm bileşenlerin dağıtımına izin veren lisanslar</td>
+</tr>
+<tr>
+<td>3. Değiştirilmiş sürümü paylaşma</td>
+<td>Değiştirilmiş sürümü dağıtmak</td>
+<td>İnce ayarlı ya da yeniden eğitilmiş modeli dağıtmak</td>
+<td>1 ve 2'deki her şey</td>
+</tr>
+</tbody>
+</table></div>
+<p>Üç yorum kuralı bu tabloyu tamamlar:</p>
+<ol>
+<li><strong>Kullanım kısıtlaması yoktur.</strong> "Ahlaki kullanım" maddeleri içeren lisanslar (RAIL ailesi, Llama lisansları gibi) özgürlük 0'ı ihlal eder. Zararı önlemenin yolu lisans değil, yasa ve kamu denetimidir. Bu, FSF'nin yazılımdaki tutumunun aynısıdır.</li>
+<li><strong>İncelemek, ağırlıklara bakmak değildir.</strong> Özgür yazılımda kaynak kod "değişiklik yapmak için tercih edilen biçim"dir. Bir modelde bu biçim, modeli sıfırdan üretmeye yetecek her şeydir: veri, kod ve tarif. Yalnız ağırlıkları veren bir model, yalnız ikili dosya veren bir programa denktir.</li>
+<li><strong>İnce ayar, tam değiştirme değildir.</strong> Ağırlıklar üzerinde ince ayar yapmak mümkündür. Ama öğrenilmiş bir davranışı ya da veri kaynaklı bir önyargıyı kökünden kaldırmak verisiz yapılamaz. Bu yüzden özgürlük 1, eğitim verisine erişimi gerektirir.</li>
+</ol>
+<h2>Bir yapay zeka sisteminin kaynağı</h2>
+<p>Bir sistemin özgür sayılması için aşağıdaki bileşenlerin tamamı özgür lisansla ve gerçekten erişilebilir biçimde yayınlanmalıdır. "Zorunlu" sütunundaki tek bir eksik, sistemi özgür olmaktan çıkarır.</p>
+<div class="tablo"><table>
+<thead>
+<tr>
+<th>Bileşen</th>
+<th>İçerik</th>
+<th>Zorunlu mu</th>
+<th>Hangi özgürlük için</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Eğitim verisi</td>
+<td>Ön eğitim, ince ayar ve tercih (RLHF/DPO) verisinin kendisi; yalnız tarifi değil</td>
+<td>Evet</td>
+<td>1, 3</td>
+</tr>
+<tr>
+<td>Veri işleme kodu</td>
+<td>Toplama, filtreleme, tekilleştirme, karışım oranları</td>
+<td>Evet</td>
+<td>1, 3</td>
+</tr>
+<tr>
+<td>Tokenizer</td>
+<td>Sözlük, birleştirme kuralları ve onu üreten kod</td>
+<td>Evet</td>
+<td>0, 1</td>
+</tr>
+<tr>
+<td>Eğitim kodu</td>
+<td>Mimari, optimizasyon, dağıtık eğitim betikleri</td>
+<td>Evet</td>
+<td>1, 3</td>
+</tr>
+<tr>
+<td>Eğitim yapılandırması</td>
+<td>Hiperparametreler, tohum (seed) değerleri, veri sırası, ortam tanımı</td>
+<td>Evet</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Ağırlıklar</td>
+<td>Son model ve ara kontrol noktaları (checkpoint)</td>
+<td>Son model evet, ara noktalar önerilir</td>
+<td>0, 2</td>
+</tr>
+<tr>
+<td>Çıkarım kodu</td>
+<td>Modeli çalıştırmaya yeten kod</td>
+<td>Evet</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Değerlendirme</td>
+<td>Testler, ölçütler ve bunları çalıştıran kod</td>
+<td>Evet</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Belgeler</td>
+<td>Model kartı, veri kartı, bilinen sınırlamalar</td>
+<td>Evet</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Eğitim kayıtları</td>
+<td>Kayıp eğrileri, donanım, süre, enerji</td>
+<td>Önerilir</td>
+<td>1</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Veri neden zorunlu?</strong> Veriyi vermeyip yalnız betimlemek, bir programın kaynak kodu yerine "kodun ne yaptığını anlatan bir belge" vermeye benzer. Bu taslak bunu yeterli saymaz.</p>
+<p><strong>Verinin kendisi dağıtılamıyorsa</strong> (örneğin kişisel ya da tıbbi veri) sistem özgür sayılmaz. Bu, kötü niyet varsayımı değildir: özgür yazılımda da dağıtılamayan bir kaynak dosyası programı özgür yapmaz. Ara bir derece yoktur. Bir sistem ya özgürdür ya değildir; ağırlıkları açık olsa bile "kısmen özgür" denmez.</p>
+<h2>Tekrarlanabilirlik</h2>
+<p>Özgür bir model, yayınlanan bileşenlerden başka bir kişi tarafından yeniden üretilebilmelidir; aksi halde "kaynak" gerçekten kaynak değildir. Taslak, ilan edilen bir referans platformda bit düzeyinde aynı sonucu şart koşar: aynı girdi her seferinde aynı ağırlıkları ve aynı çıktıyı üretmelidir.</p>
+<ol>
+<li><strong>Süreç tekrarlanabilirliği:</strong> Yayınlanan veri, kod ve yapılandırma ile eğitim baştan sona eksiksiz çalıştırılabilir. Gizli bir adım, elle yapılmış bir düzeltme ya da kayıp bir dosya yoktur.</li>
+<li><strong>Referans platformda bit düzeyinde eşitlik (zorunlu):</strong> Model kartı bir referans platform ilan eder. Bu beyan işlemci mimarisini, yazılım ortamını ve sürümlerini, iş parçacığı sayısını, bit aynılığı için gereken ortam ayarlarını ve ısıtma adımlarını içerir. İş parçacığı sayısı değişince toplama sırası ve dolayısıyla ağırlıklar değişir. Kütüphanelerin tembel başlatması da ilk çağrıda farklı kod yolu seçebilir. Bu platformda aynı komut, her çalıştırmada aynı SHA-256 özetli ağırlıkları üretir.</li>
+<li><strong>Başka platformlarda istatistiksel uyum:</strong> Farklı bir mimaride (örneğin x86 yerine ARM) kayan nokta işlemleri son basamaklarda ayrışır. Bu yüzden orada bit eşitliği değil istatistiksel uyum aranır.
+   - Bütün ölçütler, modelle birlikte yayımlanan ve özet değeriyle (hash) tanımlanan sabit doğrulama alt kümelerinde hesaplanır.
+   - Model kartı birincil ölçütü ilan eder: bu alt kümelerde doğrulama kaybı. Diğer ölçütler yalnız bilgi içindir.
+   - Özgün model referans platformda en az 5 farklı tohumla eğitilir. Bu koşuların ortalaması x̄, örneklem standart sapması s'dir.
+   - Başka platformdaki koşu iki koşulla geçer. Birincisi, birincil ölçüt %95 kestirim aralığı x̄ ± t(n−1; 0,975) · s · √(1 + 1/n) içinde kalmalıdır; 5 tohumda bu aralık yaklaşık x̄ ± 3,04 s'dir. İkincisi, aynı tohumlu referans koşusundan en çok %1 ayrılmalıdır. %1 sınırı istatistiksel bir test değil, bir mühendislik toleransıdır.
+   - Yayımlanan modeli 5 kez eğitmek pratikte mümkün değilse, tohumlar ve platformlar arası kontrol model kartında beyan edilen bir vekil modelde yapılabilir. Vekil aynı kod, veri ve ayarlarla eğitilir; yayımlanan modelden yalnız boyut ve eğitim uzunluğunda ayrılır.
+   - Mümkün olduğunda yayımlanan model de ikinci bir platformda aynı tohumla bir kez yeniden eğitilir ve %1 içinde kalmalıdır.</li>
+</ol>
+<p><strong>Neden ±2σ değil?</strong> Önceki taslak x̄ ± 2s kullanıyordu. 5 tohumla hem ortalama hem sapma tahmin edildiği için bu aralık dar kalır. Referans platformun kendi sağlam koşularının yaklaşık %14'ünü reddeder, oysa hedeflenen oran %5'tir. Kestirim aralığı bu belirsizliği hesaba katar. Daha önce 3 tohum isteniyordu. v0'da 3 tohumun sapmayı küçük tahmin ettiği görüldü; tohuma bağlı doğrulama alt kümesi ise sapmayı yaklaşık 4 kat büyütüyordu.</p>
+<p><strong>İstatistiksel uyum, kaynak doğrulaması değildir.</strong> Bu kontrol, tarifin başka donanıma taşındığını gösterir. Yayımlanan bileşenlerin modelin gerçek kaynağı olduğunu göstermez. v0 deneylerinde üç değişiklik bu kontrolü geçti: belgelerin %1'ini çıkarmak, öğrenme hızını %10 artırmak ve veriye 1.000 yabancı satır eklemek. Üçünü de yalnız ağırlık özeti yakaladı. Kaynağın doğrulanması yalnız referans platformdaki bit düzeyinde eşitliğe dayanır.</p>
+<p>Bit düzeyinde eşitlik şöyle sağlanır:</p>
+<ul>
+<li>Tüm rastgelelik tek bir tohumdan türetilir. Veri karıştırma ve eğitim/doğrulama bölmesi de bu tohuma ya da içeriğin özetine bağlıdır.</li>
+<li>Deterministik algoritmalar zorunlu kılınır (PyTorch'ta <code>torch.use_deterministic_algorithms(True)</code>). Birleştirilmiş (fused) ve atomik toplama kullanan çekirdekler kapatılır.</li>
+<li>İş parçacığı sayısı, toplu iş (batch) boyutu ve hassasiyet (örneğin float32) sabittir. Bunlar değişince toplama sırası, dolayısıyla sonuç değişir.</li>
+<li>Yazılım ortamı sürümleriyle sabitlenir (konteyner, Nix ya da Guix).</li>
+<li>Her veri dosyasının ve her kontrol noktasının SHA-256 özeti yayınlanır.</li>
+<li>Eğitimi iki kez çalıştırıp özetleri karşılaştıran tek bir doğrulama betiği bulunur.</li>
+</ul>
+<p><strong>Çıkarımda aynı girdi, aynı çıktı:</strong> Model, referans platformda aynı istem için her seferinde aynı metni üretmelidir. Bunun için kod çözümü (decoding) ya açgözlü (greedy) yapılır ya da örnekleme sabit bir tohumla yapılır. Toplu iş boyutu da sabit tutulur, çünkü aynı istem farklı boyutta bir toplu işte farklı sonuç verebilir.</p>
+<h2>Lisans ve araç zinciri</h2>
+<p>Her bileşen, türüne uygun ve dört özgürlüğü tanıyan bir lisansla yayınlanır. "Ticari olmayan" (NC), "türetilemez" (ND) ya da kullanım kısıtlamalı lisanslar kabul edilmez.</p>
+<div class="tablo"><table>
+<thead>
+<tr>
+<th>Bileşen</th>
+<th>Kabul edilen örnekler</th>
+<th>Kabul edilmeyen örnekler</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kod</td>
+<td>GPLv3, AGPLv3, LGPL, Apache-2.0, MIT</td>
+<td>SSPL, BSL, "source available" lisanslar</td>
+</tr>
+<tr>
+<td>Veri</td>
+<td>CC0, CC BY, CC BY-SA, ODbL, kamu malı</td>
+<td>CC BY-NC, CC BY-ND, kullanım şartnamesiyle sınırlı veri</td>
+</tr>
+<tr>
+<td>Ağırlıklar</td>
+<td>GPLv3, Apache-2.0, CC BY-SA, CC0</td>
+<td>OpenRAIL, Llama lisansı, Gemma şartları</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Kişisel veri:</strong> KVKK, GDPR ve uygulanacak diğer mevzuat neye izin veriyorsa o geçerlidir. Mevzuat verinin yeniden dağıtılmasına izin vermiyorsa o veri eğitimde kullanılmaz, çünkü dağıtılamayan veri sistemi özgür olmaktan çıkarır.</p>
+<p><strong>Sentetik veri:</strong> Başka bir modelin ürettiği veri, ancak o modelin çıktı koşulları bu veriyi yukarıdaki özgür lisanslardan biriyle yayınlamaya izin veriyorsa kabul edilir. Çıktıların başka modelleri eğitmekte kullanılmasını yasaklayan ya da kısıtlayan koşullar kabul edilmez.</p>
+<p><strong>Copyleft önerilir, zorunlu değildir.</strong> Özgür yazılımda olduğu gibi hem izin verici hem copyleft lisanslar özgürdür. Ancak modellerin ince ayarlı türevleri kolayca kapalı hale getirilebildiği için bir proje kendi modeli için copyleft bir lisansı tercih edebilir.</p>
+<p><strong>Araç zinciri:</strong> Eğitim ve çıkarım, en az bir tamamen özgür yazılım yolu ile yapılabilmelidir (örneğin CPU üzerinde ya da AMD ROCm ile). CUDA veya Apple Metal gibi özel araçlar hızlandırma için kullanılabilir, ama sistemin tek yolu olamaz. Bu, GPL'deki "sistem kütüphanesi" istisnasının karşılığıdır. Özel mülk bir matematik kütüphanesine (örneğin Intel oneMKL) bağlı bir CPU derlemesi tamamen özgür bir yığın sayılmaz.</p>
+<p><strong>Uzaktan servis:</strong> Model yalnız bir API arkasından sunuluyorsa kullanıcı hiçbir özgürlüğe sahip değildir. AGPL'nin mantığıyla, servis olarak sunulan özgür bir modelin kullanıcıları bileşenlere erişebilmelidir.</p>
+<h2>OSI Açık Kaynak Yapay Zeka Tanımı ile farkı</h2>
+<p>Temel ayrılık eğitim verisindedir. <a href="https://opensource.org/ai/open-source-ai-definition">OSAID 1.0</a> (28 Ekim 2024) verinin kendisini değil, yalnız "veri bilgisini" ister; bu taslak verinin kendisini ister. Diğer konularda iki tanım büyük ölçüde örtüşür.</p>
+<div class="tablo"><table>
+<thead>
+<tr>
+<th>Konu</th>
+<th>OSAID 1.0</th>
+<th>Bu taslak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dört özgürlük</td>
+<td>Kullanma, inceleme, değiştirme, paylaşma</td>
+<td>Aynı (FSF numaralandırmasıyla)</td>
+</tr>
+<tr>
+<td>Eğitim verisi</td>
+<td>Ayrıntılı betimleme yeterli; kamuya açık ve ücretli üçüncü taraf verisinin listesi istenir</td>
+<td>Verinin kendisi özgür lisansla yayınlanmalı</td>
+</tr>
+<tr>
+<td>Paylaşılamayan veri</td>
+<td>Betimlenmesi koşuluyla kabul edilir</td>
+<td>Sistemi özgür olmaktan çıkarır</td>
+</tr>
+<tr>
+<td>Ücretli veri</td>
+<td>Nereden alınacağı ve ücreti belirtilirse kabul edilir</td>
+<td>Yeniden dağıtılamıyorsa kabul edilmez</td>
+</tr>
+<tr>
+<td>Kod</td>
+<td>Eğitim ve çalıştırma için eksiksiz kaynak kod</td>
+<td>Aynı, ek olarak tamamen özgür bir araç zinciri yolu</td>
+</tr>
+<tr>
+<td>Parametreler</td>
+<td>Ağırlıklar; ara kontrol noktaları ve optimizer durumu örnek olarak anılır</td>
+<td>Son ağırlıklar zorunlu, ara noktalar önerilir</td>
+</tr>
+<tr>
+<td>Tekrarlanabilirlik</td>
+<td>"Esasen eşdeğer bir sistem" kurulabilmesi</td>
+<td>Referans platformda bit düzeyinde eşitlik zorunlu; diğer platformlarda %95 kestirim aralığı ve %1</td>
+</tr>
+<tr>
+<td>Copyleft</td>
+<td>Lisans izin verebilir, şart değil</td>
+<td>Aynı; proje modeli için tercih edilebilir</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Ne alıyoruz:</strong> OSAID'in bileşen listesi (veri bilgisi, kod, parametreler) ve "bileşenlere tek tek de uygulanır" ilkesi bu taslakta korunur. OSAID'in veri betimleme gereksinimleri de veri kartı için iyi bir şablondur.</p>
+<p><strong>Neden ayrılıyoruz:</strong> Veri betimlemesiyle "esasen eşdeğer" bir sistem kurmak, pratikte aynı veriyi yeniden toplamak demektir. Bu da çoğu kullanıcı için imkansızdır. Böylece özgür yazılımın reddettiği "çalıştırabilirsin ama yeniden üretemezsin" ilişkisi geri gelir.</p>
+<h2>Bir model için kontrol listesi</h2>
+<p>Bu tanıma göre özgür sayılmak isteyen bir model, yayınlanmadan önce aşağıdaki maddelerin tamamını karşılamalıdır.</p>
+<ul>
+<li><span class="kutu-isaret" aria-hidden="true">☐</span> Tüm eğitim verisi CC0, CC BY, CC BY-SA, ODbL ya da kamu malı; her kaynağın lisansı veri kartında yazılı. Sentetik veri varsa onu üreten model ve çıktı koşulları da yazılı.</li>
+<li><span class="kutu-isaret" aria-hidden="true">☐</span> Veri, kalıcı bir adreste ve dosya özetleriyle yayınlandı.</li>
+<li><span class="kutu-isaret" aria-hidden="true">☐</span> Veri işleme, tokenizer, eğitim, çıkarım ve değerlendirme kodu özgür lisansla depoda.</li>
+<li><span class="kutu-isaret" aria-hidden="true">☐</span> Yazılım ortamı sabitlendi (konteyner, Nix ya da Guix).</li>
+<li><span class="kutu-isaret" aria-hidden="true">☐</span> Tohum değerleri, hiperparametreler ve veri sırası yapılandırmada kayıtlı.</li>
+<li><span class="kutu-isaret" aria-hidden="true">☐</span> Eğitim en az bir kez tamamen özgür bir yığında (CPU ya da ROCm) çalıştırıldı.</li>
+<li><span class="kutu-isaret" aria-hidden="true">☐</span> Bağımsız bir yeniden eğitim, referans platformda aynı ağırlık özetini verdi.</li>
+<li><span class="kutu-isaret" aria-hidden="true">☐</span> Ağırlıklar ve ara kontrol noktaları özgür lisansla yayınlandı.</li>
+<li><span class="kutu-isaret" aria-hidden="true">☐</span> Model kartı ve veri kartı yazıldı (sınırlamalar, donanım, süre, enerji dahil).</li>
+</ul>
+<h2>Açık sorular</h2>
+<ul>
+<li><strong>Uyum:</strong> FSF'nin bu konudaki güncel tutumu ve Debian'ın makine öğrenmesi modelleri üzerine tartışmaları henüz ayrıntılı karşılaştırılmadı; bir sonraki taslakta ele alınacak.</li>
+</ul>
+<h2>Kaynaklar</h2>
+<ul>
+<li><a href="https://www.gnu.org/philosophy/free-sw.html">The Free Software Definition</a>, Free Software Foundation</li>
+<li><a href="https://opensource.org/ai/open-source-ai-definition">The Open Source AI Definition 1.0</a>, Open Source Initiative</li>
+</ul>
+<p class="kaynak-not">Bu sayfa depodaki <a href="https://github.com/ooguz/ozgur-yz/blob/main/TANIM.md">TANIM.md</a> dosyasından üretilir (CC BY-SA 4.0). Projenin bu tanıma göre öz değerlendirmesi: <a href="https://github.com/ooguz/ozgur-yz/blob/main/fosdem/osaid.md">fosdem/osaid.md</a>, kanıt dosyaları: <a href="https://github.com/ooguz/ozgur-yz/blob/main/fosdem/evidence.md">fosdem/evidence.md</a>.</p>
+</main>
+<footer><div class="ic">Kod <a href="https://github.com/ooguz/ozgur-yz/blob/main/LICENSE">GPL-3.0-or-later</a>, ağırlıklar <a href="https://github.com/ooguz/ozgur-yz/blob/main/LICENSE-AGIRLIKLAR">CC BY-SA 4.0</a>, veri kendi lisanslarıyla. <a href="https://github.com/ooguz/ozgur-yz">Kaynak kod</a> · <a href="mailto:ozcan@oyd.org.tr">ozcan@oyd.org.tr</a></div></footer>
+</body>
+</html>

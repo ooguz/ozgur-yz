@@ -1,0 +1,56 @@
+{
+  "gpu": "NVIDIA L4",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "baslangic_agirlik_sha256": "df0ebf468f4b65be6d05cfa0936220e109df3c21f672202929825f7b338094cf",
+  "agirlik_sha256": "c5b4b181500b32f2ed950d666c0cd588b58837c6d711d8c57abf8e53381d22f5",
+  "agirlik_dosyasi_sha256": "05ee4bf49d13f9ba6aa79cf5a6f0ec91c7389308175257729c6b17c14e3ab89f",
+  "sure": {
+    "sn": 3855.7,
+    "kesintisiz": true
+  },
+  "token_sn_yaklasik": 12548,
+  "adim": 4272,
+  "dogrulama_kaybi": {
+    "0": 0.9581043764280455,
+    "534": 0.058688715606495384,
+    "1068": 0.04871654899245359,
+    "1602": 0.042208854709862485,
+    "2136": 0.0391805898250722,
+    "2670": 0.03873164721136166,
+    "3204": 0.03598500895051293,
+    "3738": 0.033852683200862134,
+    "4272": 0.033085472946682466
+  },
+  "kisa_kosu": "bit aynı",
+  "veri_manifest_sha256": "80921376b6157ae117d0f0a662ba6c0962bceedc8dcc9bff57fda3f4374c2749",
+  "kod_sha256": {
+    "egit_sft.py": "fce8df49881d70ee0436a7f2142ffbdcb64849c1e49f0b9c192b3a0fa1d20a67",
+    "egit_gpu_v3.py": "ec96fe173e92e79f7b233ade55da3189851381ca18b3900aee42679b9ba129ba"
+  },
+  "test": {
+    "ornek": 398,
+    "ayrisir": 100.0,
+    "birebir": 45.98,
+    "kaynakta": 98.6,
+    "numarali": 100.0,
+    "baslik": 99.25,
+    "madde_f1": 91.23,
+    "slayt": 98.03,
+    "madde": 100.0,
+    "bolumsuz": 100.0,
+    "tanim": 100.0,
+    "bitti": 99.5
+  },
+  "kapi": {
+    "ayrisir": 98,
+    "kaynakta": 95,
+    "slayt": 90
+  },
+  "kapi_gecti": true,
+  "uretim_ilk20_x2_ayni": true,
+  "uretim_sure": {
+    "sn": 1917.3
+  },
+  "tahmin_sha256": "c98037ddfed93f911cbcf718de06ff9062060d03186118216a5db526cfaee271"
+}

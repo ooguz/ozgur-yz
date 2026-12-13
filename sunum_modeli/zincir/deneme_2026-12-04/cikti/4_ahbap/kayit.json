@@ -1,0 +1,22 @@
+{
+ "istek_sha256": "b807c6935bd787cbc4f38cc3abb4150b522e274756dd2abda3234e1c03437440",
+ "planlayici": "yerel",
+ "sunum_modeli": "ozgur-sunum-v4",
+ "arac": false,
+ "metin_sha256": "4040ac9e3eae8ca393babc005c4729341f0724473a381896196e1c64324008e4",
+ "asama1": {
+  "model": "yerel:planlayici_agirlik.pt",
+  "agirlik_sha256": "05ee4bf49d13f9ba6aa79cf5a6f0ec91c7389308175257729c6b17c14e3ab89f",
+  "sure_sn": 25.4,
+  "uretilen_token": 343,
+  "bitti": true
+ },
+ "bolum_onarimi": 0,
+ "plan_sha256": "160e66c884c9dec90c8d8c8d88eea4852c5610277a83d67539767ef93508d536",
+ "anahat_sha256": "15dfa25d5b9d6d542b1201955056fdcb88fe008c6483a695304eee5a48a9eadc",
+ "asama2": {
+  "sure_sn": 17.9
+ },
+ "tex_model_sha256": "135128ce92f572ea16a807f12f6d0ef359b61cc63ae7f64651d3c012f71b920e",
+ "tex_sha256": "316311fd72970ec13d4797e7d2b5b4945944d9c7c370d7195194d6995146a082"
+}

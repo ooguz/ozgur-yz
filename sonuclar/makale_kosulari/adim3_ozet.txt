@@ -1,0 +1,12 @@
+Adım 3: v0 ek tohumlar (Z240, egit v1.2, config.json threads=4, 20.000 adım)
+  1004: doğrulama kaybı 1.0501101642847062, ağırlık özeti ed29d9273842a305c4f90c5709b07746cf721ecacc2ae39218347d901c7ac68e (bitiş 2026-10-22 05:51)
+  1005: doğrulama kaybı 1.0264123260974884, ağırlık özeti c28854882afd09562f5ff3a922aa8417dce6b60465e67915ff08e5e8a74f3f67 (bitiş 2026-10-22 12:47)
+Önceki tohumlar: 1001 1.0115390688, 1002 1.0320298016, 1003 1.0129128188 (σ bunlardan), 1234 1.0345205814 (ana koşu)
+
+| Küme | ortalama | σ (n-1) | ±2σ aralığı |
+| 3 tohum (1001-1003), önceki ölçüt | 1.01883 | 0.01145 | [0.99592, 1.04174] |
+| 5 tohum (1001-1005) | 1.02660 | 0.01578 | [0.99503, 1.05817] |
+| 6 tohum (1234, 1001-1005) | 1.02792 | 0.01448 | [0.99896, 1.05689] |
+
+Not: 1004 (1.05011) önceki 3 tohumlu aralığın dışında; 3 örnekli σ'nın küçük tahmin edildiğini gösteriyor.
+M1'in 1234 koşusu (1.03779) ve M1 3 tohum (1.01063, 1.03153, 1.01319) yeni 5 ve 6 tohumlu aralıkların da içinde.

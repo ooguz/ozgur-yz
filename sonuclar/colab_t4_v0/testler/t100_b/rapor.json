@@ -1,0 +1,50 @@
+{
+  "agirlik_sha256": "04b941bec81104e528773129dfee98d327a4f6370103dea84e092356feebcc32",
+  "son_dogrulama_kaybi": 2.863036835193634,
+  "parametre": 10844160,
+  "config": {
+    "seed": 1234,
+    "threads": 4,
+    "model": {
+      "vocab_size": 256,
+      "ctx": 256,
+      "n_layer": 6,
+      "n_head": 6,
+      "d_model": 384,
+      "dropout": 0.0
+    },
+    "train": {
+      "batch_size": 16,
+      "steps": 100,
+      "lr": 0.0006,
+      "min_lr": 6e-05,
+      "warmup": 500,
+      "weight_decay": 0.1,
+      "grad_clip": 1.0,
+      "eval_every": 500,
+      "eval_batches": 20,
+      "ckpt_every": 1000
+    }
+  },
+  "kod_sha256": "f68ee2746a4991a0812e10e358754170d23fa7a4eb7a675bbf52dd2568654480",
+  "veri_manifest_sha256": "973fb09171e94b7c39dc7262cc37c6a56f612858ee6c06e529bf1030d5b98225",
+  "toplam_egitim_suresi_sn": 12.0,
+  "devam_sayisi": 0,
+  "ortam": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.5.3",
+    "makine": "x86_64",
+    "islemci": "x86_64",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "cuda": "13.0",
+    "cudnn": 92400,
+    "gpu": "Tesla T4",
+    "yetenek": [
+      7,
+      5
+    ],
+    "nvidia_smi": "Tesla T4, 580.82.07, 15360 MiB",
+    "cpu_sayisi": 2
+  }
+}

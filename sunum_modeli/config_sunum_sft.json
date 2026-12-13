@@ -1,0 +1,26 @@
+{
+ "seed": 1234,
+ "threads": 4,
+ "model": {
+  "vocab_size": 32768,
+  "ctx": 2048,
+  "n_layer": 16,
+  "n_head": 16,
+  "d_model": 1024,
+  "ffn": 2816,
+  "rope_theta": 10000.0
+ },
+ "train": {
+  "adim_ornek": 32,
+  "mikro_token": 8192,
+  "epochs": 2,
+  "lr": 5e-05,
+  "min_lr": 5e-06,
+  "warmup": 50,
+  "weight_decay": 0.01,
+  "grad_clip": 1.0,
+  "eval_every": 487,
+  "ckpt_every": 100,
+  "baslangic_agirlik_sha256": "fc5b02ab0bc778787f4606148d4bfcf55f545cbd2a1ae1160243415ab16613d6"
+ }
+}

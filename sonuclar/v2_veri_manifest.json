@@ -1,0 +1,395 @@
+{
+  "ayar": {
+    "surum": "v2",
+    "aciklama": "v2 veri hazırlama, BPE ve sabit doğrulama pencereleri ayarları (v1 yöntemi; model config'i ayrı).",
+    "tr_tekrar": 5,
+    "dogrulama_orani": 0.01,
+    "bpe": {
+      "sozluk": 16384,
+      "orneklem": 400
+    },
+    "dogrulama_pencereleri": {
+      "tohum": 20261025,
+      "ctx": 256,
+      "listeler": {
+        "egitim_ici": {
+          "dosya": "val.bin",
+          "n": 512
+        },
+        "son_tr": {
+          "dosya": "val_tr.bin",
+          "n": 8192
+        },
+        "son_en": {
+          "dosya": "val_en.bin",
+          "n": 8192
+        }
+      }
+    }
+  },
+  "ayar_sha256": "e98c13f47f3c2f553821c4633bf7e01841b5436b1068756bd34f8683fa0455d2",
+  "birlesik_manifest_sha256": "c242b0e79c3a02e64e375b597cd4ad0544f2ca108a18a72f34a569b68edf8274",
+  "girdiler": {
+    "trwiki": "7cc8ba4945e04a0865586ac90f1ca9e26bff0752f76218824f32a3bd728a3c08",
+    "trwikisource": "441e1a2020f08f102d087764b7e5ce16e31b3fbfec14e71096572ab96f002b2c",
+    "trwiktionary": "b269a3558930a1005dd4ab6cd6907c335084df75de8b69d2589d03a79dac394d",
+    "trwikibooks": "706eae9ef1f32a64ba1bfb67c81a25844d773afa45de287bac512fcb456f284b",
+    "trwikiquote": "6400cc0510fe8d0e511b4d79a2bdf0dd8917c82c421522e6a9061ac70b0cb15f",
+    "trwikinews": "b3b79ae4e3e315c0f3f6612ef13c01035d03f63f91877378f90707457a3bebcc",
+    "trwikivoyage": "af4955715b2fdc58cef26d4c665ea98f6bb23ef5a91a208bde293f8793dd16de",
+    "enwiki": "da8189b3acac91f7bbc9070e3d38e392abc68f4fdd08ca2c1d6f8bdbae26fbb0",
+    "enwikisource": "bbcc49e09d025856d2c3f96671e8fa4a056a81a9fae5e845618681ed8c787ad3",
+    "enwiktionary": "33233b92ff2cfe6b8571ab8015eb110304b03a8fa5ea8984586d2c54956aff6c",
+    "enwikibooks": "b61bfd41a09df78001506f7f2efc37aa68517e1a23cb9531662b81c53b413b47",
+    "enwikiquote": "9ee42dbf5b2153d38197eaf219dbfb31e051ca86a4a9f2329965c0b84c0bc71a",
+    "enwikinews": "8a37742a2df030bd620fad033873a3f5e699d30a1b2003a485b2c4db5bde5e83",
+    "enwikivoyage": "f54d7837403236c6206bb478687519913595427f49a6c86fcdca6226ac859d99",
+    "python-docs-tr": "79ec47dc7715bd2d80c5d7c0dab11bc3f8a6be42c47538177629ffc421daffcb",
+    "cpython": "7efb03c29f05e3d770329bfe42430a6561126817fef2763d8edda56d471126ca",
+    "postgres": "cc0f5faaddde4fd54eb2efc26f277fc066ee034376a33e3fd4444e1e50c8f3bc",
+    "rust-book": "80982ca1f6d62fa13478928a0bdf8558efc6fc96b45f0c0e16d4be50cfbfb844",
+    "golang-website": "628355647e5c572e0ebdcbc067fd8a0c2c7254d6d36afda3cc082f4afc25b535",
+    "mdn-content": "ea252d7c706dbcc4fc538569bd4c4e341edabe5f5fef4bb81f738f68d873b17d",
+    "php-doc-en": "0992876cd82a6f2e8755f67c07e82260d59a4dd9d7274e2673d86305b8f74280",
+    "osbooks-statistics": "829f27dc84965bb1d9600e9beeed2915663665e169fe480e9ce2438fe119f264",
+    "osbooks-introduccion-estadistica-bundle": "7a71e0474d347db9509a429203a8188557020b026a2084a72a42cd3f29b4a4cf",
+    "osbooks-precalculo": "19cf38bcf8ded42dab51e49572b0241d4f602a3956e00d782b636c4e53637006",
+    "osbooks-fisica-universitaria-bundle": "d1ddf438582f83864b02f12a58745fa8c0858b7d545c418fb5bda624ff1c0f6a",
+    "osbooks-fizyka-bundle": "a21628a6079284e70f08e3c2a61ff6c1a1ee87cd5bbabddda795db5cae2c5288",
+    "libretexts-bio": "d4038e6f0f0dde1f4cb34f477e1426c1e571a726679034c3c1da2fd91953b87d",
+    "libretexts-biz": "3757620a7fec13aa2e078434af93000c1020ebb32e4c19213b44f00fbf9377e6",
+    "libretexts-chem": "0a2887fa4e0d3f520dbcf2417ed95038a96dd97efb14bc5c2655a458a4a4bc43",
+    "libretexts-eng": "039b44e9d196f0680006a380078f11219cedfd34ad31fc5abd5887c8693ab9d9",
+    "libretexts-espanol": "a75739180fe2586618a0b7493bd523666498de7c116f0197a0443a7c6ee7eb91",
+    "libretexts-geo": "d3a4b76e83a276060b9200db6e9441c43f8deebb62896c582926b86b9cd00795",
+    "libretexts-human": "f68a5bfb860bf4d2ffe2e63a8545ae44f92452352e1e5585730d58874c55f493",
+    "libretexts-k12": "4df83917693a31bce3383722b6d6bef90880717282faff4146696bbf5a3b970f",
+    "libretexts-math": "eddc7a7088e21be5cad88396f821d94973f7e3911aa14b45227b1154eec98155",
+    "libretexts-med": "3e35ff95c74108e30286ea538a7bb45a2a5659cbfb26f583f6a75a065a8271d3",
+    "libretexts-phys": "269e1b4dd3ae9562f128e792e46a687e8c42a5436c12833eb28d55dd0254c72c",
+    "libretexts-socialsci": "17559f42a4ebc61a10bcdd2b55d6ded0a2881a7260abd51f8ede40297b9b0518",
+    "libretexts-stats": "2333bca11bf5534d0607c7ab0c95db66ff9c58c7561b7ebb3e1fbf1078d9b04f",
+    "libretexts-workforce": "34480a9ce574187696df7aff2887b93d8fb2cc535d5f09da451b02dff4798f08",
+    "parlamint-tr": "4805b3276430cf33f3bc1d6bb14b68cb8d14a7456a7f03406155337d72a5855b"
+  },
+  "ciktilar": {
+    "train.bin": "229ecb343846aeae823a74833293f603b8ba64d8c192b33e580015c9c87da224",
+    "val.bin": "445af1bfa95c65cb588089e55ba791df609b071ffeaca3e62784e8e14d81869a",
+    "val_en.bin": "9eb009e07909ed0de9b77ff64c927d94d67e2f8a6814784bb1f4c29bd773866c",
+    "val_es.bin": "5f69a46e7a23fbc690e63f5fcfabc5b35c4cf75099ca742b680601e0efcf2797",
+    "val_pl.bin": "40d22d87efac6c68ceb12902d13d0400b7561a463123227ec185df96c99d04a8",
+    "val_tr.bin": "c265d7403c94c84cd54a6beedb317c53bbe57001ea0ec820d583287d27ab9a0a"
+  },
+  "boyut": {
+    "train.bin": 42967843303,
+    "val.bin": 372556822,
+    "val_en.bin": 354179698,
+    "val_es.bin": 2749274,
+    "val_pl.bin": 30455,
+    "val_tr.bin": 15597395
+  },
+  "kaynak": {
+    "trwiki": {
+      "egitim_bayt": 4791666545,
+      "dogrulama_bayt": 9865085,
+      "dil_egitim_bayt": {
+        "tr": 4791666545
+      }
+    },
+    "trwikisource": {
+      "egitim_bayt": 380216515,
+      "dogrulama_bayt": 581023,
+      "dil_egitim_bayt": {
+        "tr": 380216515
+      }
+    },
+    "trwiktionary": {
+      "egitim_bayt": 598715105,
+      "dogrulama_bayt": 1193915,
+      "dil_egitim_bayt": {
+        "tr": 598715105
+      }
+    },
+    "trwikibooks": {
+      "egitim_bayt": 27465580,
+      "dogrulama_bayt": 20575,
+      "dil_egitim_bayt": {
+        "tr": 27465580
+      }
+    },
+    "trwikiquote": {
+      "egitim_bayt": 77654980,
+      "dogrulama_bayt": 106242,
+      "dil_egitim_bayt": {
+        "tr": 77654980
+      }
+    },
+    "trwikinews": {
+      "egitim_bayt": 11137875,
+      "dogrulama_bayt": 38846,
+      "dil_egitim_bayt": {
+        "tr": 11137875
+      }
+    },
+    "trwikivoyage": {
+      "egitim_bayt": 4372885,
+      "dogrulama_bayt": 7055,
+      "dil_egitim_bayt": {
+        "tr": 4372885
+      }
+    },
+    "enwiki": {
+      "egitim_bayt": 23639194439,
+      "dogrulama_bayt": 240985219,
+      "dil_egitim_bayt": {
+        "en": 23639194439
+      }
+    },
+    "enwikisource": {
+      "egitim_bayt": 6430658956,
+      "dogrulama_bayt": 65818606,
+      "dil_egitim_bayt": {
+        "en": 6430658956
+      }
+    },
+    "enwiktionary": {
+      "egitim_bayt": 2420114600,
+      "dogrulama_bayt": 24555847,
+      "dil_egitim_bayt": {
+        "en": 2420114600
+      }
+    },
+    "enwikibooks": {
+      "egitim_bayt": 664118370,
+      "dogrulama_bayt": 5689361,
+      "dil_egitim_bayt": {
+        "en": 664118370
+      }
+    },
+    "enwikiquote": {
+      "egitim_bayt": 502453205,
+      "dogrulama_bayt": 6329617,
+      "dil_egitim_bayt": {
+        "en": 502453205
+      }
+    },
+    "enwikinews": {
+      "egitim_bayt": 63778623,
+      "dogrulama_bayt": 583305,
+      "dil_egitim_bayt": {
+        "en": 63778623
+      }
+    },
+    "enwikivoyage": {
+      "egitim_bayt": 284266639,
+      "dogrulama_bayt": 2540036,
+      "dil_egitim_bayt": {
+        "en": 284266639
+      }
+    },
+    "python-docs-tr": {
+      "egitim_bayt": 3082720,
+      "dogrulama_bayt": 0,
+      "dil_egitim_bayt": {
+        "tr": 3082720
+      }
+    },
+    "cpython": {
+      "egitim_bayt": 13255067,
+      "dogrulama_bayt": 24680,
+      "dil_egitim_bayt": {
+        "en": 13255067
+      }
+    },
+    "postgres": {
+      "egitim_bayt": 6754030,
+      "dogrulama_bayt": 73677,
+      "dil_egitim_bayt": {
+        "en": 6754030
+      }
+    },
+    "rust-book": {
+      "egitim_bayt": 1437879,
+      "dogrulama_bayt": 7169,
+      "dil_egitim_bayt": {
+        "en": 1437879
+      }
+    },
+    "golang-website": {
+      "egitim_bayt": 5848882,
+      "dogrulama_bayt": 33433,
+      "dil_egitim_bayt": {
+        "en": 5848882
+      }
+    },
+    "mdn-content": {
+      "egitim_bayt": 53578855,
+      "dogrulama_bayt": 447957,
+      "dil_egitim_bayt": {
+        "en": 53578855
+      }
+    },
+    "php-doc-en": {
+      "egitim_bayt": 10614582,
+      "dogrulama_bayt": 133678,
+      "dil_egitim_bayt": {
+        "en": 10614582
+      }
+    },
+    "osbooks-statistics": {
+      "egitim_bayt": 1665237,
+      "dogrulama_bayt": 7756,
+      "dil_egitim_bayt": {
+        "en": 1665237
+      }
+    },
+    "osbooks-introduccion-estadistica-bundle": {
+      "egitim_bayt": 3047476,
+      "dogrulama_bayt": 7693,
+      "dil_egitim_bayt": {
+        "es": 3047476
+      }
+    },
+    "osbooks-precalculo": {
+      "egitim_bayt": 2611552,
+      "dogrulama_bayt": 0,
+      "dil_egitim_bayt": {
+        "es": 2611552
+      }
+    },
+    "osbooks-fisica-universitaria-bundle": {
+      "egitim_bayt": 5716834,
+      "dogrulama_bayt": 76293,
+      "dil_egitim_bayt": {
+        "es": 5716834
+      }
+    },
+    "osbooks-fizyka-bundle": {
+      "egitim_bayt": 6064168,
+      "dogrulama_bayt": 30455,
+      "dil_egitim_bayt": {
+        "pl": 6064168
+      }
+    },
+    "libretexts-bio": {
+      "egitim_bayt": 72653261,
+      "dogrulama_bayt": 688722,
+      "dil_egitim_bayt": {
+        "en": 72653261
+      }
+    },
+    "libretexts-biz": {
+      "egitim_bayt": 58914405,
+      "dogrulama_bayt": 420538,
+      "dil_egitim_bayt": {
+        "en": 58914405
+      }
+    },
+    "libretexts-chem": {
+      "egitim_bayt": 50122968,
+      "dogrulama_bayt": 656186,
+      "dil_egitim_bayt": {
+        "en": 50122968
+      }
+    },
+    "libretexts-eng": {
+      "egitim_bayt": 40966870,
+      "dogrulama_bayt": 272956,
+      "dil_egitim_bayt": {
+        "en": 40966870
+      }
+    },
+    "libretexts-espanol": {
+      "egitim_bayt": 308383524,
+      "dogrulama_bayt": 2665288,
+      "dil_egitim_bayt": {
+        "es": 308383524
+      }
+    },
+    "libretexts-geo": {
+      "egitim_bayt": 13760420,
+      "dogrulama_bayt": 118494,
+      "dil_egitim_bayt": {
+        "en": 13760420
+      }
+    },
+    "libretexts-human": {
+      "egitim_bayt": 159165542,
+      "dogrulama_bayt": 1149083,
+      "dil_egitim_bayt": {
+        "en": 159165542
+      }
+    },
+    "libretexts-k12": {
+      "egitim_bayt": 995748,
+      "dogrulama_bayt": 0,
+      "dil_egitim_bayt": {
+        "en": 995748
+      }
+    },
+    "libretexts-math": {
+      "egitim_bayt": 70384555,
+      "dogrulama_bayt": 867360,
+      "dil_egitim_bayt": {
+        "en": 70384555
+      }
+    },
+    "libretexts-med": {
+      "egitim_bayt": 75574893,
+      "dogrulama_bayt": 651846,
+      "dil_egitim_bayt": {
+        "en": 75574893
+      }
+    },
+    "libretexts-phys": {
+      "egitim_bayt": 39516061,
+      "dogrulama_bayt": 382111,
+      "dil_egitim_bayt": {
+        "en": 39516061
+      }
+    },
+    "libretexts-socialsci": {
+      "egitim_bayt": 151224500,
+      "dogrulama_bayt": 1315041,
+      "dil_egitim_bayt": {
+        "en": 151224500
+      }
+    },
+    "libretexts-stats": {
+      "egitim_bayt": 23311486,
+      "dogrulama_bayt": 233941,
+      "dil_egitim_bayt": {
+        "en": 23311486
+      }
+    },
+    "libretexts-workforce": {
+      "egitim_bayt": 24819541,
+      "dogrulama_bayt": 193079,
+      "dil_egitim_bayt": {
+        "en": 24819541
+      }
+    },
+    "parlamint-tr": {
+      "egitim_bayt": 1868557930,
+      "dogrulama_bayt": 3784654,
+      "dil_egitim_bayt": {
+        "tr": 1868557930
+      }
+    }
+  },
+  "dil_egitim_bayt": {
+    "en": 34879149614,
+    "es": 319759386,
+    "pl": 6064168,
+    "tr": 7762870135
+  },
+  "dil_payi_egitim": {
+    "en": 0.8118,
+    "es": 0.0074,
+    "pl": 0.0001,
+    "tr": 0.1807
+  },
+  "normalizasyon": "NFC, satır başı/sonu boşluk kırpma, boş satır atma; U+2028 -> \\n (bölmeden sonra)",
+  "bolme": "crc32(belge satırı, U+2028'li) < 0.01 * 2^32 ise doğrulama (tek kopya)",
+  "tekrar": "Türkçe belgeler x5 (ayrı geçişler), diğerleri x1"
+}

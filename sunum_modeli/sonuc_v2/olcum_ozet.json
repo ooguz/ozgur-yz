@@ -1,0 +1,57 @@
+{
+  "sunum": {
+    "n": 300,
+    "derlenme": 0.9733333333333334,
+    "frame_ayni": 1.0,
+    "madde_korunma": 0.9909319899244332
+  },
+  "temel20": {
+    "n": 20,
+    "derlenme": 0.05,
+    "frame_ayni": 0.0,
+    "madde_korunma": 0.0
+  },
+  "sunum_debian_baslikli": {
+    "n": 58,
+    "derlenme": 0.9310344827586207,
+    "frame_ayni": 1.0,
+    "madde_korunma": 0.9772727272727273
+  },
+  "sunum_debian_basliksiz": {
+    "n": 42,
+    "derlenme": 0.9523809523809523,
+    "frame_ayni": 1.0,
+    "madde_korunma": 0.9823321554770318
+  },
+  "sunum_v2_basliksiz": {
+    "n": 20,
+    "derlenme": 0.95,
+    "frame_ayni": 1.0,
+    "madde_korunma": 0.9863013698630136
+  },
+  "sunum_v2_karma_sutun": {
+    "n": 40,
+    "derlenme": 1.0,
+    "frame_ayni": 1.0,
+    "madde_korunma": 1.0
+  },
+  "sunum_v2_tablo": {
+    "n": 40,
+    "derlenme": 0.975,
+    "frame_ayni": 1.0,
+    "madde_korunma": 1.0
+  },
+  "sunum_viki": {
+    "n": 100,
+    "derlenme": 1.0,
+    "frame_ayni": 1.0,
+    "madde_korunma": 1.0
+  },
+  "sunum_v1_200": {
+    "n": 200,
+    "derlenme": 0.97,
+    "frame_ayni": 1.0,
+    "madde_korunma": 0.9877167630057804
+  },
+  "sahne_olcutu": true
+}

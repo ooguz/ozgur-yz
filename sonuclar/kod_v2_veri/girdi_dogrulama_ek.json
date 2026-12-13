@@ -1,0 +1,17 @@
+{
+ "paket/crates.ana.jsonl.zst": "72f22c925ae8b8253da2396dc802357f692a14f102f61e7e2579b85ab8e6451d",
+ "paket/crates.ana.koken.tsv": "78848f36459a9af38b29a37e9d170197fb3702b24aaa90d83320844f111b069e",
+ "paket/crates_kurtarma.ana.jsonl.zst": "8f34de694652afdf77bb93d4e6c5f57bdc8f23a613fd0b646bbd1b0668e730e8",
+ "paket/crates_kurtarma.ana.koken.tsv": "1059dfe6d1ea4f02835163fccc9336f95fd15c48534d14e1d6b9ff8edcb1ce8b",
+ "paket/pypi.ana.jsonl.zst": "0287705732ef31fc0c6269b9a79a647501499867e47901ea6c05aad2caa67a79",
+ "paket/pypi.ana.koken.tsv": "39f3e7143deb6e1c12ebf430b0619b08dc28c02c6ae6d19132a31fd9ea068f5b",
+ "paket/tsgit.ana.jsonl.zst": "d4c77dcf29e9303452bcb1359b1c779436967b786096c852b60132abe23f04b4",
+ "paket/tsgit.ana.koken.tsv": "07ac16d1831c893cb65fd23c22711c3d87a2762f2b22ffeca04822f4537201c5",
+ "paket/php.ana.jsonl.zst": "1921d82062d820e136eb0eab58191f96f15480fef91cdc596d4467917eaa4986",
+ "paket/php.ana.koken.tsv": "dda273681636cf19479c7ef7b8c8c7db2f2bdf1f0b4fafd4888b10d191647ddd",
+ "ek/debian_ek.jsonl.gz": "b399b4ac92a9f24d31f1afd733a2717ebf9c4a76b6ec21a5652a133a452dbb1c",
+ "ek/debian_ek.koken.tsv": "2434ce214dc2fec96b773079d84b7a3c709e8d08a293101ae9f1f88a8d83daed",
+ "ayrim/v3-debian.tsv.zst": "10210a80ce4bf446df68fdb9ed3afc91b009e754adc5f451d4a68aa526b7f7e6",
+ "ayrim/v3-debian_ek.tsv.zst": "8fa3cbc8a3eb524eeb7b8df980bad54c81fcda4a7762881c73d7efd9d9fbfa82",
+ "lgpl_listesi": "1aaf547f90f8e3e8c0815db4d36b023bea7e5f4542251ce6e3cdee1164da1cc9"
+}

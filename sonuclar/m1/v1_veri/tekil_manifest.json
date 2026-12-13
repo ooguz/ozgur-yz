@@ -1,0 +1,114 @@
+{
+  "trwiki": {
+    "girdi_belge": 657479,
+    "tutulan": 657385,
+    "atilan": 94,
+    "bayt": 1446099839,
+    "txt_sha256": "e99f2468d9af5c71c6bc6597ea2c393d82a61d69297fa7c8e406e69cc44f130a",
+    "koken_sha256": "903cb1e7d0f655186bdc2cd0c0d7452c86d26aade0e427f4b1005e0b254a155c"
+  },
+  "trwikisource": {
+    "girdi_belge": 9569,
+    "tutulan": 9569,
+    "atilan": 0,
+    "bayt": 76624326,
+    "txt_sha256": "441e1a2020f08f102d087764b7e5ce16e31b3fbfec14e71096572ab96f002b2c",
+    "koken_sha256": "27dc0e777fd864466b08decec263a4048db8cefd50d0f627679ad1b7b62f0b4f"
+  },
+  "trwiktionary": {
+    "girdi_belge": 785878,
+    "tutulan": 785316,
+    "atilan": 562,
+    "bayt": 120936936,
+    "txt_sha256": "b269a3558930a1005dd4ab6cd6907c335084df75de8b69d2589d03a79dac394d",
+    "koken_sha256": "5c48c28f4189439cd0b3bdf42e1da75c6d83be1121fd2d64e08fc2a81003f2aa"
+  },
+  "trwikibooks": {
+    "girdi_belge": 1846,
+    "tutulan": 1828,
+    "atilan": 18,
+    "bayt": 5513691,
+    "txt_sha256": "706eae9ef1f32a64ba1bfb67c81a25844d773afa45de287bac512fcb456f284b",
+    "koken_sha256": "ee98eff09011cf3c6892225cd0a2d82e7d144f6d283ac6ecc697c9d6d20f9ab1"
+  },
+  "trwikiquote": {
+    "girdi_belge": 6364,
+    "tutulan": 6274,
+    "atilan": 90,
+    "bayt": 15637238,
+    "txt_sha256": "6400cc0510fe8d0e511b4d79a2bdf0dd8917c82c421522e6a9061ac70b0cb15f",
+    "koken_sha256": "2528d6cc23051afe4210bddca114059d55c11c23e04f1a50aa0f64be30c5ab57"
+  },
+  "trwikinews": {
+    "girdi_belge": 1204,
+    "tutulan": 1204,
+    "atilan": 0,
+    "bayt": 2266421,
+    "txt_sha256": "b3b79ae4e3e315c0f3f6612ef13c01035d03f63f91877378f90707457a3bebcc",
+    "koken_sha256": "a87fdfe8311710e0b7a8cad1c7c58cc15b68cc651e6bfed54671387a8901973f"
+  },
+  "trwikivoyage": {
+    "girdi_belge": 513,
+    "tutulan": 513,
+    "atilan": 0,
+    "bayt": 881632,
+    "txt_sha256": "af4955715b2fdc58cef26d4c665ea98f6bb23ef5a91a208bde293f8793dd16de",
+    "koken_sha256": "ea12dbe651d310f9239b00049025ba0c285517f5c4c6ea1762ce167cd84ff9c2"
+  },
+  "enwiki": {
+    "girdi_belge": 7110635,
+    "tutulan": 7109056,
+    "atilan": 1579,
+    "bayt": 31827744251,
+    "txt_sha256": "aa7c7bda761a85d092468ecd6b8fe5a4e1cf30fd9258235695eda8eaacf62f81",
+    "koken_sha256": "6be223067dd4a207d08171391836ae5d8e66f0a79a4ddd589a6e64a23385eb84"
+  },
+  "enwikisource": {
+    "girdi_belge": 667216,
+    "tutulan": 667212,
+    "atilan": 4,
+    "bayt": 6496477782,
+    "txt_sha256": "bbcc49e09d025856d2c3f96671e8fa4a056a81a9fae5e845618681ed8c787ad3",
+    "koken_sha256": "c312fa17bce3c32a0bb2e39c038e975666efb26907b286e588f8ca063b1277ea"
+  },
+  "enwiktionary": {
+    "girdi_belge": 8558306,
+    "tutulan": 8557726,
+    "atilan": 580,
+    "bayt": 2444670461,
+    "txt_sha256": "33233b92ff2cfe6b8571ab8015eb110304b03a8fa5ea8984586d2c54956aff6c",
+    "koken_sha256": "10555c2a40af5acabc8c0a0def2fd36bff1d49cbf498cd36fd58baaad13f52fc"
+  },
+  "enwikibooks": {
+    "girdi_belge": 98830,
+    "tutulan": 96757,
+    "atilan": 2073,
+    "bayt": 669807987,
+    "txt_sha256": "b61bfd41a09df78001506f7f2efc37aa68517e1a23cb9531662b81c53b413b47",
+    "koken_sha256": "e17413f862b36b2cfe3dd199736ec458be00d7897d2494b841fc34b754d1f32e"
+  },
+  "enwikiquote": {
+    "girdi_belge": 64327,
+    "tutulan": 64324,
+    "atilan": 3,
+    "bayt": 508783572,
+    "txt_sha256": "9ee42dbf5b2153d38197eaf219dbfb31e051ca86a4a9f2329965c0b84c0bc71a",
+    "koken_sha256": "69a46973b784b65484c89d6c6b58ea8ff5e8b57e1db76138d37939225b1a7c48"
+  },
+  "enwikinews": {
+    "girdi_belge": 31667,
+    "tutulan": 31600,
+    "atilan": 67,
+    "bayt": 64361928,
+    "txt_sha256": "8a37742a2df030bd620fad033873a3f5e699d30a1b2003a485b2c4db5bde5e83",
+    "koken_sha256": "e22dadff70702dcc1a261bf3a7cddbc316f1bbb54e2a564f2f9adc57a2b45930"
+  },
+  "enwikivoyage": {
+    "girdi_belge": 33843,
+    "tutulan": 33843,
+    "atilan": 0,
+    "bayt": 286806679,
+    "txt_sha256": "f54d7837403236c6206bb478687519913595427f49a6c86fcdca6226ac859d99",
+    "koken_sha256": "64c0353253ddbe81d0e7fa0a748a46d9a3f7374a2ed27698c9f08696fe4bf651"
+  }
+}

@@ -1,0 +1,91 @@
+2026-10-18T17:16:32Z indir trwiki
+trwiki: 2,115,587,199 bayt
+  tamam, sha256 1a109a5c7c0a6d94107c3e39795c2d57e7857ec2237dd3ee0fc29c16f32b9dae
+2026-10-18T17:23:27Z cikar trwiki
+trwiki {"kaynak_sha256": "1a109a5c7c0a6d94107c3e39795c2d57e7857ec2237dd3ee0fc29c16f32b9dae", "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "tr", "ad_alanlari": null, "belge": 657479, "bayt": 1446123394, "txt_sha256": "8b1c0fab4776a1f0068737142290fe508fb61408aeb29eb3f3a3acdf2c504524", "koken_sha256": "f61197cf121b72c320baa79787497bec02287bae83cb385955afb91f0c4863b3"}
+2026-10-18T17:24:27Z indir trwikisource
+trwikisource: 55,891,344 bayt
+  tamam, sha256 1d07ee8d29a34d1c82dcc0ffea92104101921070f64bc2796f01acf0a281ebeb
+2026-10-18T17:24:40Z cikar trwikisource
+trwikisource {"kaynak_sha256": "1d07ee8d29a34d1c82dcc0ffea92104101921070f64bc2796f01acf0a281ebeb", "lisans": "Çoğu kamu malı; sayfa bazında değişir (CC BY-SA 4.0 çerçevesi)", "katman": "A/C", "dil": "tr", "ad_alanlari": [0], "belge": 9569, "bayt": 76624326, "txt_sha256": "441e1a2020f08f102d087764b7e5ce16e31b3fbfec14e71096572ab96f002b2c", "koken_sha256": "27dc0e777fd864466b08decec263a4048db8cefd50d0f627679ad1b7b62f0b4f"}
+2026-10-18T17:24:41Z indir trwiktionary
+trwiktionary: 110,547,360 bayt
+  tamam, sha256 749fd8d4834eaf275a16bf023e663ffc35798592d30cb8d9ed583c9262b349ba
+2026-10-18T17:25:05Z cikar trwiktionary
+trwiktionary {"kaynak_sha256": "749fd8d4834eaf275a16bf023e663ffc35798592d30cb8d9ed583c9262b349ba", "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "tr", "ad_alanlari": null, "belge": 785878, "bayt": 121191094, "txt_sha256": "c24af4bb21969aeabbb911125e69c3ffcca65020d42bdecba9e989f805efb447", "koken_sha256": "121a1bf909b411234c9a7696e1ae0d21415c295345269a50098f2f0ed9e39671"}
+2026-10-18T17:25:20Z indir trwikibooks
+trwikibooks: 3,732,027 bayt
+  tamam, sha256 eecc2eccc7a8f3359efa8395662036e50c46162f106bb8cd60d15b7fff192976
+2026-10-18T17:25:22Z cikar trwikibooks
+trwikibooks {"kaynak_sha256": "eecc2eccc7a8f3359efa8395662036e50c46162f106bb8cd60d15b7fff192976", "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "tr", "ad_alanlari": null, "belge": 1846, "bayt": 5518608, "txt_sha256": "75899d855066ee71608c3cdc72c18d2e43e09ef2248c2b398a2b6adf65c51541", "koken_sha256": "e8e7a8fa86df2102ddb2b8c6829e783e454e82c44ae7671eab269634a68e3c8f"}
+2026-10-18T17:25:22Z indir trwikiquote
+trwikiquote: 11,491,113 bayt
+  tamam, sha256 567f480d45164277f2b32641b22430f67c0d66e7d1c435a559134a38e9905bbc
+2026-10-18T17:25:26Z cikar trwikiquote
+trwikiquote {"kaynak_sha256": "567f480d45164277f2b32641b22430f67c0d66e7d1c435a559134a38e9905bbc", "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "tr", "ad_alanlari": null, "belge": 6364, "bayt": 15706881, "txt_sha256": "f001626031296aa1b1e4f912f57896f940d77fa2b22452e7bc24c80d6ccb9213", "koken_sha256": "85b8f12629111fd455cfb5c86778dccbcdf9a4f80d0a9418fddc94c41ee59da9"}
+2026-10-18T17:25:26Z indir trwikinews
+trwikinews: 1,624,299 bayt
+  tamam, sha256 5683c9e0badda17b59f42b63b03ae60fc01b9638f68299005961d96e7c8e2178
+2026-10-18T17:25:28Z cikar trwikinews
+trwikinews {"kaynak_sha256": "5683c9e0badda17b59f42b63b03ae60fc01b9638f68299005961d96e7c8e2178", "lisans": "CC BY 2.5 / 4.0", "katman": "B", "dil": "tr", "ad_alanlari": null, "belge": 1204, "bayt": 2266421, "txt_sha256": "b3b79ae4e3e315c0f3f6612ef13c01035d03f63f91877378f90707457a3bebcc", "koken_sha256": "a87fdfe8311710e0b7a8cad1c7c58cc15b68cc651e6bfed54671387a8901973f"}
+2026-10-18T17:25:29Z indir trwikivoyage
+trwikivoyage: 739,660 bayt
+  tamam, sha256 003dd75feb84f89c6bc7862f57ea3249c3fb47d2d2a1923e2c8a97b535b1a70f
+2026-10-18T17:25:30Z cikar trwikivoyage
+trwikivoyage {"kaynak_sha256": "003dd75feb84f89c6bc7862f57ea3249c3fb47d2d2a1923e2c8a97b535b1a70f", "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "tr", "ad_alanlari": null, "belge": 513, "bayt": 881632, "txt_sha256": "af4955715b2fdc58cef26d4c665ea98f6bb23ef5a91a208bde293f8793dd16de", "koken_sha256": "ea12dbe651d310f9239b00049025ba0c285517f5c4c6ea1762ce167cd84ff9c2"}
+2026-10-18T17:25:30Z indir enwiki
+enwiki: 43,430,968,247 bayt
+  tamam, sha256 d6cf51a48c8b5a02e767a527e831ec8b02504c080394f57a1ee32f1eade8ccb9
+2026-10-18T19:55:47Z cikar enwiki
+enwiki {"kaynak_sha256": "d6cf51a48c8b5a02e767a527e831ec8b02504c080394f57a1ee32f1eade8ccb9", "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "en", "ad_alanlari": null, "belge": 7110635, "bayt": 31828415637, "txt_sha256": "61d4512e1c43f31efd2c390779aee66db97b3547c56ed59500aae645ee625eb1", "koken_sha256": "8a1ca1c996e4589f7a3d007317b032e92ea62bd3917c6ccbbd25f2a2d478a040"}
+2026-10-18T20:09:05Z indir enwikisource
+enwikisource: 6,982,166,751 bayt
+  tamam, sha256 445418069875082f68a015ca8fda083d20ee4d330d1d94e24a2b3a7059872397
+2026-10-18T20:32:03Z cikar enwikisource
+enwikisource {"kaynak_sha256": "445418069875082f68a015ca8fda083d20ee4d330d1d94e24a2b3a7059872397", "lisans": "Çoğu kamu malı; sayfa bazında değişir (CC BY-SA 4.0 çerçevesi)", "katman": "A/C", "dil": "en", "ad_alanlari": [0], "belge": 667216, "bayt": 6496484032, "txt_sha256": "2f85837175b2df99ca4804c81bbb00e02bc99c3a5211ba8b3ebd9fbcba4fbf06", "koken_sha256": "c10d57732497e011e52a0ea745deb8c921b7a1a61a41c9b552d392cf8292cfc7"}
+2026-10-18T20:34:21Z indir enwiktionary
+enwiktionary: 4,404,947,786 bayt
+  tamam, sha256 b1488192d759eb1461567856d97a02bbcf9ca5a9c4366a3aa417f95903184036
+2026-10-18T20:50:05Z cikar enwiktionary
+enwiktionary {"kaynak_sha256": "b1488192d759eb1461567856d97a02bbcf9ca5a9c4366a3aa417f95903184036", "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "en", "ad_alanlari": null, "belge": 8558306, "bayt": 2444780427, "txt_sha256": "e952ecc6e9a2dc9140f8bd3073905ba86a3bb0efd35809c8f43cf303554bd4b1", "koken_sha256": "d5e4001b7c96e478a8255d113e0d1c54099b60b79fd263efa256d1bca5621b35"}
+2026-10-18T20:53:43Z indir enwikibooks
+enwikibooks: 406,098,017 bayt
+  tamam, sha256 76dc28fda2736b624c87bd9d642bc9b922dd07bc62931e2052bb691440e6e985
+2026-10-18T20:55:13Z cikar enwikibooks
+enwikibooks {"kaynak_sha256": "76dc28fda2736b624c87bd9d642bc9b922dd07bc62931e2052bb691440e6e985", "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "en", "ad_alanlari": null, "belge": 98830, "bayt": 673088390, "txt_sha256": "627a9ace83ab022d27fb32f02dd195af835cef1f6f094a9411f98bec23eac3b1", "koken_sha256": "827dfc9e291005bc7cc06ebf39eaf5949d0eb79725a49363bfeeddebe28b60d2"}
+2026-10-18T20:55:20Z indir enwikiquote
+enwikiquote: 373,805,043 bayt
+  tamam, sha256 2d02333e955efdd0f85797bc463cbbcbc1b8d833168170fa369cb211582a9e67
+2026-10-18T20:56:36Z cikar enwikiquote
+enwikiquote {"kaynak_sha256": "2d02333e955efdd0f85797bc463cbbcbc1b8d833168170fa369cb211582a9e67", "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "en", "ad_alanlari": null, "belge": 64327, "bayt": 508784188, "txt_sha256": "5092836f6bbcca05f05c668c1a76a8edbed29542e0409954057c8f01a96402fa", "koken_sha256": "8dc3320bafdbd4687fa0e7f51fb19922ae8f6476b20168be88ac1754e43e1ac1"}
+2026-10-18T20:56:42Z indir enwikinews
+enwikinews: 55,308,306 bayt
+  tamam, sha256 2eaafa77dcf775495fad5e1211cabefd911a953c16644af34c27445a057d3d76
+2026-10-18T20:56:54Z cikar enwikinews
+enwikinews {"kaynak_sha256": "2eaafa77dcf775495fad5e1211cabefd911a953c16644af34c27445a057d3d76", "lisans": "CC BY 2.5 / 4.0", "katman": "B", "dil": "en", "ad_alanlari": null, "belge": 31667, "bayt": 64372071, "txt_sha256": "83b530340548b462c928b6c5e5bdc0a32c8baaaba523974085aa91439f02b51c", "koken_sha256": "4d93c41b351f05e0888825297a423791fa0bf884f412f59bc425c6e53a7b475f"}
+2026-10-18T20:56:56Z indir enwikivoyage
+enwikivoyage: 234,324,021 bayt
+  tamam, sha256 6c854abe7226ab1efb748ac672db91fb26f45d94b17e1e53f6a7e932fc6fb10a
+2026-10-18T20:57:44Z cikar enwikivoyage
+enwikivoyage {"kaynak_sha256": "6c854abe7226ab1efb748ac672db91fb26f45d94b17e1e53f6a7e932fc6fb10a", "lisans": "CC BY-SA 4.0", "katman": "C", "dil": "en", "ad_alanlari": null, "belge": 33843, "bayt": 286806679, "txt_sha256": "f54d7837403236c6206bb478687519913595427f49a6c86fcdca6226ac859d99", "koken_sha256": "64c0353253ddbe81d0e7fa0a748a46d9a3f7374a2ed27698c9f08696fe4bf651"}
+2026-10-18T20:57:48Z CIKARMA_BITTI
+trwiki {"girdi_belge": 657479, "tutulan": 657385, "atilan": 94, "bayt": 1446099839, "txt_sha256": "e99f2468d9af5c71c6bc6597ea2c393d82a61d69297fa7c8e406e69cc44f130a", "koken_sha256": "903cb1e7d0f655186bdc2cd0c0d7452c86d26aade0e427f4b1005e0b254a155c"}
+trwikisource {"girdi_belge": 9569, "tutulan": 9569, "atilan": 0, "bayt": 76624326, "txt_sha256": "441e1a2020f08f102d087764b7e5ce16e31b3fbfec14e71096572ab96f002b2c", "koken_sha256": "27dc0e777fd864466b08decec263a4048db8cefd50d0f627679ad1b7b62f0b4f"}
+trwiktionary {"girdi_belge": 785878, "tutulan": 785316, "atilan": 562, "bayt": 120936936, "txt_sha256": "b269a3558930a1005dd4ab6cd6907c335084df75de8b69d2589d03a79dac394d", "koken_sha256": "5c48c28f4189439cd0b3bdf42e1da75c6d83be1121fd2d64e08fc2a81003f2aa"}
+trwikibooks {"girdi_belge": 1846, "tutulan": 1828, "atilan": 18, "bayt": 5513691, "txt_sha256": "706eae9ef1f32a64ba1bfb67c81a25844d773afa45de287bac512fcb456f284b", "koken_sha256": "ee98eff09011cf3c6892225cd0a2d82e7d144f6d283ac6ecc697c9d6d20f9ab1"}
+trwikiquote {"girdi_belge": 6364, "tutulan": 6274, "atilan": 90, "bayt": 15637238, "txt_sha256": "6400cc0510fe8d0e511b4d79a2bdf0dd8917c82c421522e6a9061ac70b0cb15f", "koken_sha256": "2528d6cc23051afe4210bddca114059d55c11c23e04f1a50aa0f64be30c5ab57"}
+trwikinews {"girdi_belge": 1204, "tutulan": 1204, "atilan": 0, "bayt": 2266421, "txt_sha256": "b3b79ae4e3e315c0f3f6612ef13c01035d03f63f91877378f90707457a3bebcc", "koken_sha256": "a87fdfe8311710e0b7a8cad1c7c58cc15b68cc651e6bfed54671387a8901973f"}
+trwikivoyage {"girdi_belge": 513, "tutulan": 513, "atilan": 0, "bayt": 881632, "txt_sha256": "af4955715b2fdc58cef26d4c665ea98f6bb23ef5a91a208bde293f8793dd16de", "koken_sha256": "ea12dbe651d310f9239b00049025ba0c285517f5c4c6ea1762ce167cd84ff9c2"}
+enwiki {"girdi_belge": 7110635, "tutulan": 7109056, "atilan": 1579, "bayt": 31827744251, "txt_sha256": "aa7c7bda761a85d092468ecd6b8fe5a4e1cf30fd9258235695eda8eaacf62f81", "koken_sha256": "6be223067dd4a207d08171391836ae5d8e66f0a79a4ddd589a6e64a23385eb84"}
+enwikisource {"girdi_belge": 667216, "tutulan": 667212, "atilan": 4, "bayt": 6496477782, "txt_sha256": "bbcc49e09d025856d2c3f96671e8fa4a056a81a9fae5e845618681ed8c787ad3", "koken_sha256": "c312fa17bce3c32a0bb2e39c038e975666efb26907b286e588f8ca063b1277ea"}
+enwiktionary {"girdi_belge": 8558306, "tutulan": 8557726, "atilan": 580, "bayt": 2444670461, "txt_sha256": "33233b92ff2cfe6b8571ab8015eb110304b03a8fa5ea8984586d2c54956aff6c", "koken_sha256": "10555c2a40af5acabc8c0a0def2fd36bff1d49cbf498cd36fd58baaad13f52fc"}
+enwikibooks {"girdi_belge": 98830, "tutulan": 96757, "atilan": 2073, "bayt": 669807987, "txt_sha256": "b61bfd41a09df78001506f7f2efc37aa68517e1a23cb9531662b81c53b413b47", "koken_sha256": "e17413f862b36b2cfe3dd199736ec458be00d7897d2494b841fc34b754d1f32e"}
+enwikiquote {"girdi_belge": 64327, "tutulan": 64324, "atilan": 3, "bayt": 508783572, "txt_sha256": "9ee42dbf5b2153d38197eaf219dbfb31e051ca86a4a9f2329965c0b84c0bc71a", "koken_sha256": "69a46973b784b65484c89d6c6b58ea8ff5e8b57e1db76138d37939225b1a7c48"}
+enwikinews {"girdi_belge": 31667, "tutulan": 31600, "atilan": 67, "bayt": 64361928, "txt_sha256": "8a37742a2df030bd620fad033873a3f5e699d30a1b2003a485b2c4db5bde5e83", "koken_sha256": "e22dadff70702dcc1a261bf3a7cddbc316f1bbb54e2a564f2f9adc57a2b45930"}
+enwikivoyage {"girdi_belge": 33843, "tutulan": 33843, "atilan": 0, "bayt": 286806679, "txt_sha256": "f54d7837403236c6206bb478687519913595427f49a6c86fcdca6226ac859d99", "koken_sha256": "64c0353253ddbe81d0e7fa0a748a46d9a3f7374a2ed27698c9f08696fe4bf651"}
+2026-10-18T20:59:39Z TEKIL_BITTI
+2026-10-18T21:03:59Z HAZIRLA_BITTI
+2026-10-18T21:05:46Z BPE_BITTI
+2026-10-18T21:05:47Z MERGES_AYNI
+2026-10-18T22:23:25Z KODLAMA_BITTI
+HAT_BITTI

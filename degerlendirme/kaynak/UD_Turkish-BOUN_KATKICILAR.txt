@@ -1,0 +1,3 @@
+Kaynak: https://github.com/UniversalDependencies/UD_Turkish-BOUN/blob/r2.18/README.md (79. satır, birebir)
+License: CC BY-SA 4.0
+Contributors: Marşan, Büşra; Akkurt, Furkan; Türk, Utku; Atmaca, Furkan; Özateş, Şaziye Betül; Berk, Gözde; Bedir, Seyyit Talha; Köksal, Abdullatif; Öztürk Başaran, Balkız; Güngör, Tunga; Özgür, Arzucan

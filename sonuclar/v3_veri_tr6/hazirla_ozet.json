@@ -1,0 +1,396 @@
+{
+ "kaynak": {
+  "v2:trwiki": {
+   "egitim_bayt": 5750408238,
+   "kategori_bayt": {
+    "tr": 5750408238
+   },
+   "val_bayt": 9797021
+  },
+  "v2:trwikisource": {
+   "egitim_bayt": 456461994,
+   "kategori_bayt": {
+    "tr": 456461994
+   },
+   "val_bayt": 547327
+  },
+  "v2:trwiktionary": {
+   "egitim_bayt": 718448862,
+   "kategori_bayt": {
+    "tr": 718448862
+   },
+   "val_bayt": 1195459
+  },
+  "v2:trwikibooks": {
+   "egitim_bayt": 32774808,
+   "kategori_bayt": {
+    "tr": 32774808
+   },
+   "val_bayt": 51223
+  },
+  "v2:trwikiquote": {
+   "egitim_bayt": 92269230,
+   "kategori_bayt": {
+    "tr": 92269230
+   },
+   "val_bayt": 259033
+  },
+  "v2:trwikinews": {
+   "egitim_bayt": 13416852,
+   "kategori_bayt": {
+    "tr": 13416852
+   },
+   "val_bayt": 30279
+  },
+  "v2:trwikivoyage": {
+   "egitim_bayt": 5229648,
+   "kategori_bayt": {
+    "tr": 5229648
+   },
+   "val_bayt": 10024
+  },
+  "v2:enwiki": {
+   "egitim_bayt": 23641188007,
+   "kategori_bayt": {
+    "en": 23641188007
+   },
+   "val_bayt": 238991651
+  },
+  "v2:enwikisource": {
+   "egitim_bayt": 6432697895,
+   "kategori_bayt": {
+    "en": 6432697895
+   },
+   "val_bayt": 63779667
+  },
+  "v2:enwiktionary": {
+   "egitim_bayt": 2419994638,
+   "kategori_bayt": {
+    "en": 2419994638
+   },
+   "val_bayt": 24675809
+  },
+  "v2:enwikibooks": {
+   "egitim_bayt": 663334315,
+   "kategori_bayt": {
+    "en": 663334315
+   },
+   "val_bayt": 6473416
+  },
+  "v2:enwikiquote": {
+   "egitim_bayt": 503921021,
+   "kategori_bayt": {
+    "en": 503921021
+   },
+   "val_bayt": 4861801
+  },
+  "v2:enwikinews": {
+   "egitim_bayt": 63741501,
+   "kategori_bayt": {
+    "en": 63741501
+   },
+   "val_bayt": 620427
+  },
+  "v2:enwikivoyage": {
+   "egitim_bayt": 283982758,
+   "kategori_bayt": {
+    "en": 283982758
+   },
+   "val_bayt": 2823917
+  },
+  "v2:python-docs-tr": {
+   "egitim_bayt": 3699264,
+   "kategori_bayt": {
+    "tr": 3699264
+   }
+  },
+  "v2:cpython": {
+   "egitim_bayt": 13225048,
+   "kategori_bayt": {
+    "en": 13225048
+   },
+   "val_bayt": 54699
+  },
+  "v2:postgres": {
+   "egitim_bayt": 6810548,
+   "kategori_bayt": {
+    "en": 6810548
+   },
+   "val_bayt": 17159
+  },
+  "v2:rust-book": {
+   "egitim_bayt": 1432250,
+   "kategori_bayt": {
+    "en": 1432250
+   },
+   "val_bayt": 12798
+  },
+  "v2:golang-website": {
+   "egitim_bayt": 5847202,
+   "kategori_bayt": {
+    "en": 5847202
+   },
+   "val_bayt": 35113
+  },
+  "v2:mdn-content": {
+   "egitim_bayt": 53389608,
+   "kategori_bayt": {
+    "en": 53389608
+   },
+   "val_bayt": 637204
+  },
+  "v2:php-doc-en": {
+   "egitim_bayt": 10636046,
+   "kategori_bayt": {
+    "en": 10636046
+   },
+   "val_bayt": 112214
+  },
+  "v2:osbooks-statistics": {
+   "egitim_bayt": 1672993,
+   "kategori_bayt": {
+    "en": 1672993
+   }
+  },
+  "v2:osbooks-introduccion-estadistica-bundle": {
+   "egitim_bayt": 3008180,
+   "kategori_bayt": {
+    "diger": 3008180
+   },
+   "val_bayt": 46989
+  },
+  "v2:osbooks-precalculo": {
+   "egitim_bayt": 2575244,
+   "kategori_bayt": {
+    "diger": 2575244
+   },
+   "val_bayt": 36308
+  },
+  "v2:osbooks-fisica-universitaria-bundle": {
+   "egitim_bayt": 5732362,
+   "kategori_bayt": {
+    "diger": 5732362
+   },
+   "val_bayt": 60765
+  },
+  "v2:osbooks-fizyka-bundle": {
+   "egitim_bayt": 6074486,
+   "kategori_bayt": {
+    "diger": 6074486
+   },
+   "val_bayt": 20137
+  },
+  "v2:libretexts-bio": {
+   "egitim_bayt": 72363002,
+   "kategori_bayt": {
+    "en": 72363002
+   },
+   "val_bayt": 978981
+  },
+  "v2:libretexts-biz": {
+   "egitim_bayt": 58821033,
+   "kategori_bayt": {
+    "en": 58821033
+   },
+   "val_bayt": 513910
+  },
+  "v2:libretexts-chem": {
+   "egitim_bayt": 50223697,
+   "kategori_bayt": {
+    "en": 50223697
+   },
+   "val_bayt": 555457
+  },
+  "v2:libretexts-eng": {
+   "egitim_bayt": 40723324,
+   "kategori_bayt": {
+    "en": 40723324
+   },
+   "val_bayt": 516502
+  },
+  "v2:libretexts-espanol": {
+   "egitim_bayt": 308107570,
+   "kategori_bayt": {
+    "diger": 308107570
+   },
+   "val_bayt": 2941242
+  },
+  "v2:libretexts-geo": {
+   "egitim_bayt": 13738800,
+   "kategori_bayt": {
+    "en": 13738800
+   },
+   "val_bayt": 140114
+  },
+  "v2:libretexts-human": {
+   "egitim_bayt": 158967724,
+   "kategori_bayt": {
+    "en": 158967724
+   },
+   "val_bayt": 1346901
+  },
+  "v2:libretexts-k12": {
+   "egitim_bayt": 949599,
+   "kategori_bayt": {
+    "en": 949599
+   },
+   "val_bayt": 46149
+  },
+  "v2:libretexts-math": {
+   "egitim_bayt": 70496024,
+   "kategori_bayt": {
+    "en": 70496024
+   },
+   "val_bayt": 755891
+  },
+  "v2:libretexts-med": {
+   "egitim_bayt": 75594366,
+   "kategori_bayt": {
+    "en": 75594366
+   },
+   "val_bayt": 632373
+  },
+  "v2:libretexts-phys": {
+   "egitim_bayt": 39535370,
+   "kategori_bayt": {
+    "en": 39535370
+   },
+   "val_bayt": 362802
+  },
+  "v2:libretexts-socialsci": {
+   "egitim_bayt": 150762150,
+   "kategori_bayt": {
+    "en": 150762150
+   },
+   "val_bayt": 1777391
+  },
+  "v2:libretexts-stats": {
+   "egitim_bayt": 23382336,
+   "kategori_bayt": {
+    "en": 23382336
+   },
+   "val_bayt": 163091
+  },
+  "v2:libretexts-workforce": {
+   "egitim_bayt": 24779901,
+   "kategori_bayt": {
+    "en": 24779901
+   },
+   "val_bayt": 232719
+  },
+  "v2:parlamint-tr": {
+   "egitim_bayt": 2241951198,
+   "kategori_bayt": {
+    "tr": 2241951198
+   },
+   "val_bayt": 3837707
+  },
+  "v3:mevzuat": {
+   "egitim_bayt": 2005678914,
+   "kategori_bayt": {
+    "tr": 2005678914
+   },
+   "val_bayt": 3424517
+  },
+  "v3:rg": {
+   "egitim_bayt": 2229575394,
+   "kategori_bayt": {
+    "tr": 2229575394
+   },
+   "val_bayt": 3740681
+  },
+  "v3:standardebooks": {
+   "egitim_bayt": 624930530,
+   "kategori_bayt": {
+    "en": 624930530
+   },
+   "val_bayt": 5798715
+  },
+  "v3:gutenberg": {
+   "egitim_bayt": 18643158119,
+   "kategori_bayt": {
+    "en": 14559233295,
+    "diger": 4083924824
+   },
+   "val_bayt": 186276231
+  },
+  "v3:opus": {
+   "egitim_bayt": 120469739,
+   "kategori_bayt": {
+    "paralel": 120469739
+   },
+   "val_bayt": 1309814
+  },
+  "v3:metamath": {
+   "egitim_bayt": 51170300,
+   "kategori_bayt": {
+    "kod": 51170300
+   },
+   "val_bayt": 402019
+  },
+  "v3:mathlib4": {
+   "egitim_bayt": 98950353,
+   "kategori_bayt": {
+    "kod": 98950353
+   },
+   "val_bayt": 880577
+  },
+  "v3:afp": {
+   "egitim_bayt": 295635152,
+   "kategori_bayt": {
+    "kod": 295635152
+   },
+   "val_bayt": 2977495
+  },
+  "v3:common-voice": {
+   "egitim_bayt": 9297084,
+   "kategori_bayt": {
+    "tr": 9297084
+   },
+   "val_bayt": 7695
+  },
+  "v3:laravel-docs": {
+   "egitim_bayt": 3484103,
+   "kategori_bayt": {
+    "en": 3484103
+   },
+   "val_bayt": 49534
+  },
+  "debian": {
+   "egitim_bayt": 5191355172,
+   "kategori_bayt": {
+    "kod": 5191355172
+   },
+   "val_bayt": 52580046
+  }
+ },
+ "kategori_egitim_bayt": {
+  "tr": 13559211486,
+  "en": 50069859084,
+  "diger": 4409422666,
+  "paralel": 120469739,
+  "kod": 5637110977
+ },
+ "kategori_bayt_payi": {
+  "tr": 0.1837,
+  "en": 0.6785,
+  "diger": 0.0598,
+  "paralel": 0.0016,
+  "kod": 0.0764
+ },
+ "egitim_bayt": 73796073952,
+ "val_dosyalari": {
+  "val_tr.txt": 22900966,
+  "val_en.txt": 501633653,
+  "val_diger.txt": 44714424,
+  "val_paralel.txt": 1309814,
+  "val_kod.txt": 56840137
+ },
+ "bpe_orneklem": {
+  "kural": "eğitim satırlarından crc32(satır) % 400 == 0 (bpe.py kelime_say ile aynı); bpe.py --orneklem 1",
+  "bayt": 184336323,
+  "sha256": "7b8f963f042a508d68c3b45618388a3c8579b3daf83fbe08066cfdf2b39bbef3"
+ },
+ "dogrulama": "blake2b(belge, anahtar=20261109) < 0.01·2^64, belge düzeyinde, tek kopya",
+ "tr_tekrar": 6
+}

@@ -1,0 +1,1 @@
+9a96e28a81cc02adca0284bc209bd7055e18eb1213085fc9b41f558754dceace  (birleşik veri-v3.tar.zst, cat veri-v3.tar.zst.part-* çıktısı)

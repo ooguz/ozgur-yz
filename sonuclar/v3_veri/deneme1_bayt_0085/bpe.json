@@ -1,0 +1,10 @@
+{
+  "sozluk_boyutu": 16384,
+  "birlesim": 16128,
+  "girdi": "bpe_orneklem.txt",
+  "girdi_sha256": "bc8e07949301fd29933ff61d6fa72f942a0205c46205f8f42ba0ddfc0f917325",
+  "orneklem": "crc32(satır) % 1 == 0",
+  "farkli_parca": 1223528,
+  "on_bolme": " ?[^\\W\\d_]+| ?\\d{1,3}| ?[^\\s\\w]+|\\s+|_+",
+  "merges_sha256": "d0827b2654ef0d898164758447d287d90df338b169fa1542ef5b3888f3df9595"
+}

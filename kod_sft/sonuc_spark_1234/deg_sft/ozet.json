@@ -1,0 +1,36 @@
+{
+ "istem": "sft",
+ "agirlik_sha256": "e1f226cfa92ae6cb2a5889e8a873f28657eddbfe94358a3e151fc1173a82cd8b",
+ "en_cok": 384,
+ "bf16": true,
+ "cihaz": "cuda",
+ "kumeler": {
+  "humaneval": {
+   "ornek": 164,
+   "pass@1": 0.018292682926829267,
+   "gecen": 3,
+   "istem_uzun": 0,
+   "cevap_kaybi": 1.2426003142197928,
+   "uretimler_sha256": "f4d820039365dddb79d6f260406b584228b8a7f33f2aa77c5562ccbdefaa7359",
+   "sure_sn": 217.5
+  },
+  "mbpp": {
+   "ornek": 427,
+   "pass@1": 0.00234192037470726,
+   "gecen": 1,
+   "istem_uzun": 0,
+   "cevap_kaybi": 1.583595136342898,
+   "uretimler_sha256": "a5162c5d05731702977bc99f4e564cd4bc2e580e01c0b8bca575dea143584a5c",
+   "sure_sn": 812.4
+  },
+  "exercism_py": {
+   "ornek": 22,
+   "pass@1": 0.0,
+   "gecen": 0,
+   "istem_uzun": 1,
+   "cevap_kaybi": 1.3496972738218702,
+   "uretimler_sha256": "0d6781db817aee5986a3ea5db7b377b86aa3af21a16cd9ec1a17b46b34f5dad0",
+   "sure_sn": 33.5
+  }
+ }
+}

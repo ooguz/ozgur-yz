@@ -1,0 +1,3 @@
+sql.js-httpvfs 0.8.12 (npm, Apache-2.0), https://registry.npmjs.org/sql.js-httpvfs/-/sql.js-httpvfs-0.8.12.tgz
+npm integrity: sha512-lcEBc2q0psFRfdCx8Di22oUIkkv5MUIaVO/fGCj/Jjx6YQDKVylQEcjd7NSSbmINHTRwVkm/vWP8uuevT7Rkkw==
+İçerik: dist/index.js, dist/sqlite.worker.js, dist/sql-wasm.wasm (SQLite 3.35.0, FTS5). Worker aynı kökenden yüklenmek zorunda olduğu için CDN yerine depoya kopyalandı.

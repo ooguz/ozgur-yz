@@ -1,0 +1,14 @@
+# Depoya alınmayan büyük dosyalar (Colab T4 koşusunun çıktıları; Z240 ~/odak/ozgur_yz_t4)
+30e4c2f09efb16e4c6a707e6db4270c540c156506b701417b5478c0f57833018  ./kosular/kosu_20k_1001/ckpt.pt
+d7db9e1104112683ea417e2fa615e1d80c9a66e332e640739877fefd96a15163  ./kosular/kosu_20k_1002/ckpt.pt
+ff11fc97b2a7f8a470c1a28ccf1ee1a629d994386847c4c56fb56adcfed3773c  ./kosular/kosu_20k_1003/ckpt.pt
+8283733017e057bd49d5716cadd13639fe4c549345a65651b89ee01c25443937  ./kosular/kosu_20k_1004/ckpt.pt
+fe74f515ce65f0a076b59d8f7b9cf5e10e594bcfc3a5e207322a8e2c5b8ee117  ./kosular/kosu_20k_1005/ckpt.pt
+8d886dd4b11e8b14c5949fd649ecf5f8978b542ab88f8370376b6e9c5b758d6f  ./kosular/kosu_20k_1234b/ckpt.pt
+0783a629b5b343b36799a52db8af4f564bcdfea4399362a3ae42eaef7caffc39  ./kosular/kosu_20k_1234/ckpt.pt
+ac278aca95fceb44798529a0941fe9913308df9327310a552585bcfe1c5e22a5  ./testler/t100_a/ckpt.pt
+fabdd00c5b79216b25cc3e5d2d48e66fdbab9d39ce435f3bb9362cb8338a038d  ./testler/t100_b/ckpt.pt
+d76cf5ed8facef362196044899d28293d034b0e2702dfaf0ea5a0bd431f27a2d  ./testler/t300_kesik/ckpt.pt
+31684bc6e38ebf3a92158ea300637be1c9e72c9af8f5e2d0635187998b10f3e5  ./testler/t300_kesintisiz/ckpt.pt
+a6cf457f984250d24002a8bb211ebd251dd3c61b91e045a3f26a96dcb4125872  ./veri/train.bin
+71ac6bb80865b67d4f2f70b66cef24878b9a72ccebbd93549e39b5df5f1bace3  ./veri/val.bin

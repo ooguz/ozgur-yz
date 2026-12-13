@@ -1,0 +1,38 @@
+{
+ "torch": "2.14.1+cpu",
+ "numpy": "2.5.3",
+ "C_ortusme": {
+  "sonraki_cumle_tr": {
+   "madde": 494,
+   "belge_bulunan": 493,
+   "v2_egitiminde": 406,
+   "v3_egitiminde": 484,
+   "v2_payi": 0.8219,
+   "v3_payi": 0.9798
+  },
+  "sozluk_bosluk_tr": {
+   "madde": 500,
+   "belge_bulunan": 379,
+   "v2_egitiminde": 0,
+   "v3_egitiminde": 375,
+   "v2_payi": 0.0,
+   "v3_payi": 0.75
+  },
+  "sonraki_cumle_en": {
+   "madde": 497,
+   "belge_bulunan": 497,
+   "v2_egitiminde": 353,
+   "v3_egitiminde": 491,
+   "v2_payi": 0.7103,
+   "v3_payi": 0.9879
+  },
+  "sozluk_bosluk_en": {
+   "madde": 500,
+   "belge_bulunan": 366,
+   "v2_egitiminde": 0,
+   "v3_egitiminde": 363,
+   "v2_payi": 0.0,
+   "v3_payi": 0.726
+  }
+ }
+}

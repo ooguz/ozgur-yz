@@ -1,0 +1,159 @@
+{
+  "liste": "v1",
+  "dosyalar": {
+    "trwiki": {
+      "ad": "trwiki",
+      "dosya": "trwiki-20251229-cirrussearch-content.json.gz",
+      "lisans": "CC BY-SA 4.0",
+      "katman": "C",
+      "dil": "tr",
+      "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/trwiki-20251229-cirrussearch-content.json.gz",
+      "boyut": 2115587199,
+      "sha256": "1a109a5c7c0a6d94107c3e39795c2d57e7857ec2237dd3ee0fc29c16f32b9dae",
+      "indirme_sn": 5
+    },
+    "trwikisource": {
+      "ad": "trwikisource",
+      "dosya": "trwikisource-20251229-cirrussearch-content.json.gz",
+      "lisans": "Çoğu kamu malı; sayfa bazında değişir (CC BY-SA 4.0 çerçevesi)",
+      "katman": "A/C",
+      "dil": "tr",
+      "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/trwikisource-20251229-cirrussearch-content.json.gz",
+      "boyut": 55891344,
+      "sha256": "1d07ee8d29a34d1c82dcc0ffea92104101921070f64bc2796f01acf0a281ebeb",
+      "indirme_sn": 13
+    },
+    "trwiktionary": {
+      "ad": "trwiktionary",
+      "dosya": "trwiktionary-20251229-cirrussearch-content.json.gz",
+      "lisans": "CC BY-SA 4.0",
+      "katman": "C",
+      "dil": "tr",
+      "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/trwiktionary-20251229-cirrussearch-content.json.gz",
+      "boyut": 110547360,
+      "sha256": "749fd8d4834eaf275a16bf023e663ffc35798592d30cb8d9ed583c9262b349ba",
+      "indirme_sn": 23
+    },
+    "trwikibooks": {
+      "ad": "trwikibooks",
+      "dosya": "trwikibooks-20251229-cirrussearch-content.json.gz",
+      "lisans": "CC BY-SA 4.0",
+      "katman": "C",
+      "dil": "tr",
+      "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/trwikibooks-20251229-cirrussearch-content.json.gz",
+      "boyut": 3732027,
+      "sha256": "eecc2eccc7a8f3359efa8395662036e50c46162f106bb8cd60d15b7fff192976",
+      "indirme_sn": 1
+    },
+    "trwikiquote": {
+      "ad": "trwikiquote",
+      "dosya": "trwikiquote-20251229-cirrussearch-content.json.gz",
+      "lisans": "CC BY-SA 4.0",
+      "katman": "C",
+      "dil": "tr",
+      "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/trwikiquote-20251229-cirrussearch-content.json.gz",
+      "boyut": 11491113,
+      "sha256": "567f480d45164277f2b32641b22430f67c0d66e7d1c435a559134a38e9905bbc",
+      "indirme_sn": 3
+    },
+    "trwikinews": {
+      "ad": "trwikinews",
+      "dosya": "trwikinews-20251229-cirrussearch-content.json.gz",
+      "lisans": "CC BY 2.5 / 4.0",
+      "katman": "B",
+      "dil": "tr",
+      "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/trwikinews-20251229-cirrussearch-content.json.gz",
+      "boyut": 1624299,
+      "sha256": "5683c9e0badda17b59f42b63b03ae60fc01b9638f68299005961d96e7c8e2178",
+      "indirme_sn": 1
+    },
+    "trwikivoyage": {
+      "ad": "trwikivoyage",
+      "dosya": "trwikivoyage-20251229-cirrussearch-content.json.gz",
+      "lisans": "CC BY-SA 4.0",
+      "katman": "C",
+      "dil": "tr",
+      "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/trwikivoyage-20251229-cirrussearch-content.json.gz",
+      "boyut": 739660,
+      "sha256": "003dd75feb84f89c6bc7862f57ea3249c3fb47d2d2a1923e2c8a97b535b1a70f",
+      "indirme_sn": 1
+    },
+    "enwiki": {
+      "ad": "enwiki",
+      "dosya": "enwiki-20251229-cirrussearch-content.json.gz",
+      "lisans": "CC BY-SA 4.0",
+      "katman": "C",
+      "dil": "en",
+      "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/enwiki-20251229-cirrussearch-content.json.gz",
+      "boyut": 43430968247,
+      "sha256": "d6cf51a48c8b5a02e767a527e831ec8b02504c080394f57a1ee32f1eade8ccb9",
+      "indirme_sn": 8447
+    },
+    "enwikisource": {
+      "ad": "enwikisource",
+      "dosya": "enwikisource-20251229-cirrussearch-content.json.gz",
+      "lisans": "Çoğu kamu malı; sayfa bazında değişir (CC BY-SA 4.0 çerçevesi)",
+      "katman": "A/C",
+      "dil": "en",
+      "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/enwikisource-20251229-cirrussearch-content.json.gz",
+      "boyut": 6982166751,
+      "sha256": "445418069875082f68a015ca8fda083d20ee4d330d1d94e24a2b3a7059872397",
+      "indirme_sn": 1376
+    },
+    "enwiktionary": {
+      "ad": "enwiktionary",
+      "dosya": "enwiktionary-20251229-cirrussearch-content.json.gz",
+      "lisans": "CC BY-SA 4.0",
+      "katman": "C",
+      "dil": "en",
+      "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/enwiktionary-20251229-cirrussearch-content.json.gz",
+      "boyut": 4404947786,
+      "sha256": "b1488192d759eb1461567856d97a02bbcf9ca5a9c4366a3aa417f95903184036",
+      "indirme_sn": 851
+    },
+    "enwikibooks": {
+      "ad": "enwikibooks",
+      "dosya": "enwikibooks-20251229-cirrussearch-content.json.gz",
+      "lisans": "CC BY-SA 4.0",
+      "katman": "C",
+      "dil": "en",
+      "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/enwikibooks-20251229-cirrussearch-content.json.gz",
+      "boyut": 406098017,
+      "sha256": "76dc28fda2736b624c87bd9d642bc9b922dd07bc62931e2052bb691440e6e985",
+      "indirme_sn": 79
+    },
+    "enwikiquote": {
+      "ad": "enwikiquote",
+      "dosya": "enwikiquote-20251229-cirrussearch-content.json.gz",
+      "lisans": "CC BY-SA 4.0",
+      "katman": "C",
+      "dil": "en",
+      "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/enwikiquote-20251229-cirrussearch-content.json.gz",
+      "boyut": 373805043,
+      "sha256": "2d02333e955efdd0f85797bc463cbbcbc1b8d833168170fa369cb211582a9e67",
+      "indirme_sn": 74
+    },
+    "enwikinews": {
+      "ad": "enwikinews",
+      "dosya": "enwikinews-20251229-cirrussearch-content.json.gz",
+      "lisans": "CC BY 2.5 / 4.0",
+      "katman": "B",
+      "dil": "en",
+      "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/enwikinews-20251229-cirrussearch-content.json.gz",
+      "boyut": 55308306,
+      "sha256": "2eaafa77dcf775495fad5e1211cabefd911a953c16644af34c27445a057d3d76",
+      "indirme_sn": 12
+    },
+    "enwikivoyage": {
+      "ad": "enwikivoyage",
+      "dosya": "enwikivoyage-20251229-cirrussearch-content.json.gz",
+      "lisans": "CC BY-SA 4.0",
+      "katman": "C",
+      "dil": "en",
+      "url": "https://dumps.wikimedia.org/other/cirrussearch/20251229/enwikivoyage-20251229-cirrussearch-content.json.gz",
+      "boyut": 234324021,
+      "sha256": "6c854abe7226ab1efb748ac672db91fb26f45d94b17e1e53f6a7e932fc6fb10a",
+      "indirme_sn": 46
+    }
+  }
+}

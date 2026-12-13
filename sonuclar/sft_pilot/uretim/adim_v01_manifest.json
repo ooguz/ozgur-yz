@@ -1,0 +1,24 @@
+{
+  "surum": "0.1",
+  "yontem": "program",
+  "tohum": 20261126,
+  "ornek": 2500,
+  "tur_dagilimi": {
+    "birim": 220,
+    "birim2": 196,
+    "bol": 500,
+    "carp": 354,
+    "carp2": 265,
+    "cikar": 265,
+    "topla": 265,
+    "yuzde": 435
+  },
+  "atlanan": 413,
+  "dislanan_istem": 72,
+  "lisans": "CC0-1.0",
+  "kod_sha256": {
+    "sft_adim.py": "c0a04be9698f8b3972780a8881e0abe0e0d2e954d5c764c699f105e1a6b7e4d7",
+    "sft_program.py": "daa24b30ff406bc925e5c1f2676359219a2010a77693de7e8f89573789c62214"
+  },
+  "cikti_sha256": "48554f26dfa9b78f6f5c8fc2ebb63ac4545c7bc378db1b53c469ea868af68036"
+}

@@ -1,0 +1,55 @@
+name: "Eserim eğitim verisinde / My work is in the training data"
+description: "Eğitim verisinden çıkarma ya da atıf düzeltme isteği / Request removal from the training data or an attribution fix"
+title: "[hak sahibi] "
+labels: ["hak-sahibi"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Eserinizin eğitim verisinde olduğunu düşünüyorsanız bu formu doldurun. Herkese açık bir issue açmak istemiyorsanız ozcan@oyd.org.tr adresine e-posta gönderebilirsiniz.
+        If you think your work is in the training data, fill in this form. If you would rather not open a public issue, e-mail ozcan@oyd.org.tr.
+  - type: input
+    id: eser_url
+    attributes:
+      label: "Eserin URL'si / URL of the work"
+      description: "Eserin yayımlandığı yer; biliyorsanız depodaki manifest satırı ya da dosya yolu / Where the work is published; if known, the manifest line or file path in this repository"
+      placeholder: "https://…"
+    validations:
+      required: true
+  - type: input
+    id: hak_sahibi
+    attributes:
+      label: "Hak sahibi / Rights holder"
+      description: "Adınız ya da temsil ettiğiniz kurum / Your name or the organisation you represent"
+    validations:
+      required: true
+  - type: dropdown
+    id: islem
+    attributes:
+      label: "İstenen işlem / Requested action"
+      options:
+        - "Eğitim verisinden çıkarma / Remove from the training data"
+        - "Atıf düzeltme / Correct the attribution"
+        - "Lisans bilgisini düzeltme / Correct the licence information"
+        - "Diğer / Other"
+    validations:
+      required: true
+  - type: textarea
+    id: ayrinti
+    attributes:
+      label: "Ayrıntı / Details"
+      description: "Doğru atıf ya da lisans ne olmalı, hangi sürümleri etkiliyor? / What should the correct attribution or licence be, which versions are affected?"
+  - type: textarea
+    id: kanit
+    attributes:
+      label: "Kanıt / Evidence"
+      description: "Hak sahipliğinizi ya da lisansı gösteren bağlantı veya açıklama / A link or explanation showing your rights or the licence"
+    validations:
+      required: true
+  - type: checkboxes
+    id: onay
+    attributes:
+      label: "Onay / Confirmation"
+      options:
+        - label: "Bu bilgilerin herkese açık olacağını biliyorum; özel bilgi için e-posta kullanacağım. / I understand this issue is public; I will use e-mail for private information."
+          required: true

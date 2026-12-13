@@ -1,0 +1,24 @@
+{
+ "seed": 1234,
+ "threads": 2,
+ "model": {
+  "vocab_size": 16384,
+  "ctx": 128,
+  "n_layer": 4,
+  "n_head": 4,
+  "d_model": 256,
+  "dropout": 0.0
+ },
+ "train": {
+  "batch_size": 16,
+  "steps": 1000,
+  "lr": 0.001,
+  "min_lr": 0.0001,
+  "warmup": 100,
+  "weight_decay": 0.1,
+  "grad_clip": 1.0,
+  "eval_every": 250,
+  "eval_batches": 20,
+  "ckpt_every": 500
+ }
+}

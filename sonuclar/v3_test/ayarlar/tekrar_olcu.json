@@ -1,0 +1,506 @@
+{
+ "acgozlu_tur1": {
+  "tekrar_4gram_yuzde": 82.5,
+  "distinct_2": 0.131,
+  "istem": [
+   {
+    "dil": "tr",
+    "sira": 0,
+    "tekrar_4gram": 94.4,
+    "distinct_2": 0.055
+   },
+   {
+    "dil": "tr",
+    "sira": 1,
+    "tekrar_4gram": 61.9,
+    "distinct_2": 0.246
+   },
+   {
+    "dil": "tr",
+    "sira": 2,
+    "tekrar_4gram": 90.4,
+    "distinct_2": 0.075
+   },
+   {
+    "dil": "tr",
+    "sira": 3,
+    "tekrar_4gram": 93.9,
+    "distinct_2": 0.05
+   },
+   {
+    "dil": "tr",
+    "sira": 4,
+    "tekrar_4gram": 96.4,
+    "distinct_2": 0.035
+   },
+   {
+    "dil": "tr",
+    "sira": 5,
+    "tekrar_4gram": 28.4,
+    "distinct_2": 0.482
+   },
+   {
+    "dil": "tr",
+    "sira": 6,
+    "tekrar_4gram": 97.0,
+    "distinct_2": 0.03
+   },
+   {
+    "dil": "tr",
+    "sira": 7,
+    "tekrar_4gram": 90.4,
+    "distinct_2": 0.095
+   },
+   {
+    "dil": "tr",
+    "sira": 8,
+    "tekrar_4gram": 97.5,
+    "distinct_2": 0.025
+   },
+   {
+    "dil": "tr",
+    "sira": 9,
+    "tekrar_4gram": 89.3,
+    "distinct_2": 0.075
+   },
+   {
+    "dil": "en",
+    "sira": 0,
+    "tekrar_4gram": 82.2,
+    "distinct_2": 0.131
+   },
+   {
+    "dil": "en",
+    "sira": 1,
+    "tekrar_4gram": 90.9,
+    "distinct_2": 0.07
+   },
+   {
+    "dil": "en",
+    "sira": 2,
+    "tekrar_4gram": 57.4,
+    "distinct_2": 0.261
+   },
+   {
+    "dil": "en",
+    "sira": 3,
+    "tekrar_4gram": 95.9,
+    "distinct_2": 0.04
+   },
+   {
+    "dil": "en",
+    "sira": 4,
+    "tekrar_4gram": 88.3,
+    "distinct_2": 0.095
+   },
+   {
+    "dil": "en",
+    "sira": 5,
+    "tekrar_4gram": 0.0,
+    "distinct_2": 0.933
+   },
+   {
+    "dil": "en",
+    "sira": 6,
+    "tekrar_4gram": 89.8,
+    "distinct_2": 0.095
+   },
+   {
+    "dil": "en",
+    "sira": 7,
+    "tekrar_4gram": 87.3,
+    "distinct_2": 0.116
+   },
+   {
+    "dil": "en",
+    "sira": 8,
+    "tekrar_4gram": 84.3,
+    "distinct_2": 0.151
+   },
+   {
+    "dil": "en",
+    "sira": 9,
+    "tekrar_4gram": 57.9,
+    "distinct_2": 0.307
+   }
+  ]
+ },
+ "ornek_tur1": {
+  "tekrar_4gram_yuzde": 39.9,
+  "distinct_2": 0.456,
+  "istem": [
+   {
+    "dil": "tr",
+    "sira": 0,
+    "tekrar_4gram": 12.2,
+    "distinct_2": 0.769
+   },
+   {
+    "dil": "tr",
+    "sira": 1,
+    "tekrar_4gram": 68.5,
+    "distinct_2": 0.251
+   },
+   {
+    "dil": "tr",
+    "sira": 2,
+    "tekrar_4gram": 31.0,
+    "distinct_2": 0.482
+   },
+   {
+    "dil": "tr",
+    "sira": 3,
+    "tekrar_4gram": 20.8,
+    "distinct_2": 0.633
+   },
+   {
+    "dil": "tr",
+    "sira": 4,
+    "tekrar_4gram": 18.3,
+    "distinct_2": 0.658
+   },
+   {
+    "dil": "tr",
+    "sira": 5,
+    "tekrar_4gram": 14.2,
+    "distinct_2": 0.719
+   },
+   {
+    "dil": "tr",
+    "sira": 6,
+    "tekrar_4gram": 65.0,
+    "distinct_2": 0.261
+   },
+   {
+    "dil": "tr",
+    "sira": 7,
+    "tekrar_4gram": 86.3,
+    "distinct_2": 0.116
+   },
+   {
+    "dil": "tr",
+    "sira": 8,
+    "tekrar_4gram": 69.0,
+    "distinct_2": 0.226
+   },
+   {
+    "dil": "tr",
+    "sira": 9,
+    "tekrar_4gram": 21.3,
+    "distinct_2": 0.623
+   },
+   {
+    "dil": "en",
+    "sira": 0,
+    "tekrar_4gram": 67.0,
+    "distinct_2": 0.206
+   },
+   {
+    "dil": "en",
+    "sira": 1,
+    "tekrar_4gram": 19.3,
+    "distinct_2": 0.578
+   },
+   {
+    "dil": "en",
+    "sira": 2,
+    "tekrar_4gram": 10.2,
+    "distinct_2": 0.688
+   },
+   {
+    "dil": "en",
+    "sira": 3,
+    "tekrar_4gram": 90.9,
+    "distinct_2": 0.09
+   },
+   {
+    "dil": "en",
+    "sira": 4,
+    "tekrar_4gram": 24.9,
+    "distinct_2": 0.608
+   },
+   {
+    "dil": "en",
+    "sira": 5,
+    "tekrar_4gram": 32.0,
+    "distinct_2": 0.452
+   },
+   {
+    "dil": "en",
+    "sira": 6,
+    "tekrar_4gram": 30.5,
+    "distinct_2": 0.482
+   },
+   {
+    "dil": "en",
+    "sira": 7,
+    "tekrar_4gram": 54.3,
+    "distinct_2": 0.266
+   },
+   {
+    "dil": "en",
+    "sira": 8,
+    "tekrar_4gram": 27.9,
+    "distinct_2": 0.518
+   },
+   {
+    "dil": "en",
+    "sira": 9,
+    "tekrar_4gram": 35.4,
+    "distinct_2": 0.485
+   }
+  ]
+ },
+ "ornek_c11_tur1": {
+  "tekrar_4gram_yuzde": 7.7,
+  "distinct_2": 0.802,
+  "istem": [
+   {
+    "dil": "tr",
+    "sira": 0,
+    "tekrar_4gram": 0.0,
+    "distinct_2": 0.935
+   },
+   {
+    "dil": "tr",
+    "sira": 1,
+    "tekrar_4gram": 6.6,
+    "distinct_2": 0.779
+   },
+   {
+    "dil": "tr",
+    "sira": 2,
+    "tekrar_4gram": 5.1,
+    "distinct_2": 0.834
+   },
+   {
+    "dil": "tr",
+    "sira": 3,
+    "tekrar_4gram": 6.6,
+    "distinct_2": 0.759
+   },
+   {
+    "dil": "tr",
+    "sira": 4,
+    "tekrar_4gram": 2.0,
+    "distinct_2": 0.91
+   },
+   {
+    "dil": "tr",
+    "sira": 5,
+    "tekrar_4gram": 12.7,
+    "distinct_2": 0.719
+   },
+   {
+    "dil": "tr",
+    "sira": 6,
+    "tekrar_4gram": 3.0,
+    "distinct_2": 0.839
+   },
+   {
+    "dil": "tr",
+    "sira": 7,
+    "tekrar_4gram": 5.6,
+    "distinct_2": 0.899
+   },
+   {
+    "dil": "tr",
+    "sira": 8,
+    "tekrar_4gram": 52.3,
+    "distinct_2": 0.322
+   },
+   {
+    "dil": "tr",
+    "sira": 9,
+    "tekrar_4gram": 7.6,
+    "distinct_2": 0.749
+   },
+   {
+    "dil": "en",
+    "sira": 0,
+    "tekrar_4gram": 0.5,
+    "distinct_2": 0.93
+   },
+   {
+    "dil": "en",
+    "sira": 1,
+    "tekrar_4gram": 9.6,
+    "distinct_2": 0.749
+   },
+   {
+    "dil": "en",
+    "sira": 2,
+    "tekrar_4gram": 0.5,
+    "distinct_2": 0.94
+   },
+   {
+    "dil": "en",
+    "sira": 3,
+    "tekrar_4gram": 11.2,
+    "distinct_2": 0.719
+   },
+   {
+    "dil": "en",
+    "sira": 4,
+    "tekrar_4gram": 1.5,
+    "distinct_2": 0.859
+   },
+   {
+    "dil": "en",
+    "sira": 5,
+    "tekrar_4gram": 0.0,
+    "distinct_2": 0.92
+   },
+   {
+    "dil": "en",
+    "sira": 6,
+    "tekrar_4gram": 7.1,
+    "distinct_2": 0.804
+   },
+   {
+    "dil": "en",
+    "sira": 7,
+    "tekrar_4gram": 19.8,
+    "distinct_2": 0.618
+   },
+   {
+    "dil": "en",
+    "sira": 8,
+    "tekrar_4gram": 2.0,
+    "distinct_2": 0.874
+   },
+   {
+    "dil": "en",
+    "sira": 9,
+    "tekrar_4gram": 0.5,
+    "distinct_2": 0.884
+   }
+  ]
+ },
+ "ornek_c12_tur1": {
+  "tekrar_4gram_yuzde": 1.9,
+  "distinct_2": 0.907,
+  "istem": [
+   {
+    "dil": "tr",
+    "sira": 0,
+    "tekrar_4gram": 1.0,
+    "distinct_2": 0.96
+   },
+   {
+    "dil": "tr",
+    "sira": 1,
+    "tekrar_4gram": 1.0,
+    "distinct_2": 0.935
+   },
+   {
+    "dil": "tr",
+    "sira": 2,
+    "tekrar_4gram": 0.0,
+    "distinct_2": 0.965
+   },
+   {
+    "dil": "tr",
+    "sira": 3,
+    "tekrar_4gram": 1.5,
+    "distinct_2": 0.92
+   },
+   {
+    "dil": "tr",
+    "sira": 4,
+    "tekrar_4gram": 7.1,
+    "distinct_2": 0.879
+   },
+   {
+    "dil": "tr",
+    "sira": 5,
+    "tekrar_4gram": 2.5,
+    "distinct_2": 0.879
+   },
+   {
+    "dil": "tr",
+    "sira": 6,
+    "tekrar_4gram": 0.5,
+    "distinct_2": 0.935
+   },
+   {
+    "dil": "tr",
+    "sira": 7,
+    "tekrar_4gram": 0.5,
+    "distinct_2": 0.94
+   },
+   {
+    "dil": "tr",
+    "sira": 8,
+    "tekrar_4gram": 8.2,
+    "distinct_2": 0.727
+   },
+   {
+    "dil": "tr",
+    "sira": 9,
+    "tekrar_4gram": 3.0,
+    "distinct_2": 0.91
+   },
+   {
+    "dil": "en",
+    "sira": 0,
+    "tekrar_4gram": 0.0,
+    "distinct_2": 0.95
+   },
+   {
+    "dil": "en",
+    "sira": 1,
+    "tekrar_4gram": 0.0,
+    "distinct_2": 0.93
+   },
+   {
+    "dil": "en",
+    "sira": 2,
+    "tekrar_4gram": 0.0,
+    "distinct_2": 0.955
+   },
+   {
+    "dil": "en",
+    "sira": 3,
+    "tekrar_4gram": 8.1,
+    "distinct_2": 0.769
+   },
+   {
+    "dil": "en",
+    "sira": 4,
+    "tekrar_4gram": 0.0,
+    "distinct_2": 0.935
+   },
+   {
+    "dil": "en",
+    "sira": 5,
+    "tekrar_4gram": 0.0,
+    "distinct_2": 0.98
+   },
+   {
+    "dil": "en",
+    "sira": 6,
+    "tekrar_4gram": 0.0,
+    "distinct_2": 0.94
+   },
+   {
+    "dil": "en",
+    "sira": 7,
+    "tekrar_4gram": 0.5,
+    "distinct_2": 0.854
+   },
+   {
+    "dil": "en",
+    "sira": 8,
+    "tekrar_4gram": 0.0,
+    "distinct_2": 0.905
+   },
+   {
+    "dil": "en",
+    "sira": 9,
+    "tekrar_4gram": 4.1,
+    "distinct_2": 0.884
+   }
+  ]
+ }
+}

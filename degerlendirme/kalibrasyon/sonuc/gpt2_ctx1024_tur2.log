@@ -1,0 +1,3 @@
+piqa {"bolum": "validation", "n": 1838, "kirpilan": 0, "aday_kirpilan": 0, "sans": 0.5, "acc": 0.6289445048966268, "acc_norm_byte": 0.6262241566920566, "puanlar_sha256": "0eb1737d3a3bc95d719dd468982934ef518ca475be54621dff8111c7b9d63fe7"}
+arc_easy {"bolum": "test", "n": 2376, "kirpilan": 0, "aday_kirpilan": 0, "sans": 0.25016133557800224, "acc": 0.43813131313131315, "acc_norm_byte": 0.39941077441077444, "puanlar_sha256": "aae849892480ef4b41fcf90470cac5f5c16f35ce9ddeaf2d1e6e361e4e9219b1"}
+lambada {"bolum": "test", "n": 5153, "kirpilan": 0, "sans": 0.0, "acc": 0.25965457015330873, "ppl": 93.73016895962984, "puanlar_sha256": "b777ee60a1ee7d187761f5c073ac8aaea43a2eeb9056d5cf5249849a6d4569bf"}

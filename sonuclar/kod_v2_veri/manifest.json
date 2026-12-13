@@ -1,0 +1,581 @@
+{
+ "ad": "kod-v2",
+ "token_tipi": "uint16",
+ "sozluk": 32768,
+ "bpe_merges_sha256": "61406c44f10e1b0d5347c3ba8a7688aea4f75fbd3d07c86ed44381656250154a",
+ "tohum": 20261206,
+ "tohum_val": 20261109,
+ "egitim_token": 9962094022,
+ "kategori_token": {
+  "debian": 1981076933,
+  "v4": 5992385074,
+  "tr": 567034229,
+  "en": 1116475911,
+  "kod": 305121875
+ },
+ "kaynak_token": {
+  "debian": 1940475915,
+  "debian_ek": 40601018,
+  "v4:crates": 1236046390,
+  "v4:crates_kurtarma": 771746969,
+  "v4:pypi": 1615545101,
+  "v4:tsgit": 1610205138,
+  "v4:php": 758841476,
+  "v2:trwiki": 259714822,
+  "v2:trwikisource": 19964757,
+  "v2:trwiktionary": 29097742,
+  "v2:trwikibooks": 1481860,
+  "v2:trwikiquote": 4066697,
+  "v2:trwikinews": 583235,
+  "v2:trwikivoyage": 237708,
+  "v2:enwiki": 533441906,
+  "v2:enwikisource": 134818015,
+  "v2:enwiktionary": 66982270,
+  "v2:enwikibooks": 14622577,
+  "v2:enwikiquote": 10402145,
+  "v2:enwikinews": 1391900,
+  "v2:enwikivoyage": 7010182,
+  "v2:osbooks-statistics": 45635,
+  "v2:libretexts-bio": 1545236,
+  "v2:libretexts-biz": 1326633,
+  "v2:libretexts-chem": 1259928,
+  "v2:libretexts-eng": 826945,
+  "v2:libretexts-geo": 279987,
+  "v2:libretexts-human": 3003373,
+  "v2:libretexts-k12": 24139,
+  "v2:libretexts-math": 1973424,
+  "v2:libretexts-med": 1597370,
+  "v2:libretexts-phys": 834101,
+  "v2:libretexts-socialsci": 2593277,
+  "v2:libretexts-stats": 631596,
+  "v2:libretexts-workforce": 542636,
+  "v2:parlamint-tr": 84737416,
+  "v3:mevzuat": 73104408,
+  "v3:rg": 66429060,
+  "v3:standardebooks": 13110875,
+  "v3:gutenberg": 318211761,
+  "v3:opus": 27161191,
+  "v3:metamath": 48127919,
+  "v3:mathlib4": 66229290,
+  "v3:afp": 190764666,
+  "v3:common-voice": 455333
+ },
+ "val": {
+  "val_debian.bin": {
+   "sha256": "e33f055b288a23f4c241263bb0c039fa6ac7c51a5b57f8cad03fde3c62291eab",
+   "kaynak": "kod-v1 (bayt bayt kopya)"
+  },
+  "val_kod.bin": {
+   "sha256": "687a62d51046979a84e9091b2ca326f7910b539c73b70248080872775e8f9751",
+   "kaynak": "kod-v1 (bayt bayt kopya)"
+  },
+  "val_tr.bin": {
+   "sha256": "1ff7df4f9ef3d1f495f80946eb018153aee67c35c72e9502a4d3fe9c57058ca4",
+   "kaynak": "kod-v1 (bayt bayt kopya)"
+  },
+  "val_en.bin": {
+   "sha256": "84239e3cec5ff555557dbd7ff521ff7bc0d4c9d11ad551d045837277cf00ae5c",
+   "kaynak": "kod-v1 (bayt bayt kopya)"
+  },
+  "val_rust.bin": {
+   "sha256": "3eab7a20d931c5d1ce23d5c50591b832c6e65811d8eeee71a195ab60a683ef66",
+   "token": 5055017,
+   "belge": 1733
+  },
+  "val_python.bin": {
+   "sha256": "1cc0d9934ef7574a1ba20862110ea0593eb8b431db31512e1486611be7609ac1",
+   "token": 4964532,
+   "belge": 1871
+  },
+  "val_ts.bin": {
+   "sha256": "1cef3e19ba5e975386d2179976e78b91ff4494701d1de1c87e29916ea0b3f1d1",
+   "token": 5014971,
+   "belge": 3160
+  },
+  "val_php.bin": {
+   "sha256": "1bbff16c5632fc1337ead696c72f8ce2aab5b7edd1e5271798f93092b1e657b8",
+   "token": 5557321,
+   "belge": 4561
+  }
+ },
+ "dosyalar": {
+  "train.bin": "0a7c4a8c055be5a78bed56c637c55ae5f3b6e5d6ba040988d38037daafdaffd2",
+  "val_debian.bin": "e33f055b288a23f4c241263bb0c039fa6ac7c51a5b57f8cad03fde3c62291eab",
+  "val_en.bin": "84239e3cec5ff555557dbd7ff521ff7bc0d4c9d11ad551d045837277cf00ae5c",
+  "val_kod.bin": "687a62d51046979a84e9091b2ca326f7910b539c73b70248080872775e8f9751",
+  "val_php.bin": "1bbff16c5632fc1337ead696c72f8ce2aab5b7edd1e5271798f93092b1e657b8",
+  "val_python.bin": "1cc0d9934ef7574a1ba20862110ea0593eb8b431db31512e1486611be7609ac1",
+  "val_rust.bin": "3eab7a20d931c5d1ce23d5c50591b832c6e65811d8eeee71a195ab60a683ef66",
+  "val_tr.bin": "1ff7df4f9ef3d1f495f80946eb018153aee67c35c72e9502a4d3fe9c57058ca4",
+  "val_ts.bin": "1cef3e19ba5e975386d2179976e78b91ff4494701d1de1c87e29916ea0b3f1d1"
+ },
+ "girdiler": {
+  "veri_v2_birlesik/metin/trwiki.txt": {
+   "sha256": "7cc8ba4945e04a0865586ac90f1ca9e26bff0752f76218824f32a3bd728a3c08",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/trwikisource.txt": {
+   "sha256": "441e1a2020f08f102d087764b7e5ce16e31b3fbfec14e71096572ab96f002b2c",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/trwiktionary.txt": {
+   "sha256": "b269a3558930a1005dd4ab6cd6907c335084df75de8b69d2589d03a79dac394d",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/trwikibooks.txt": {
+   "sha256": "706eae9ef1f32a64ba1bfb67c81a25844d773afa45de287bac512fcb456f284b",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/trwikiquote.txt": {
+   "sha256": "6400cc0510fe8d0e511b4d79a2bdf0dd8917c82c421522e6a9061ac70b0cb15f",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/trwikinews.txt": {
+   "sha256": "b3b79ae4e3e315c0f3f6612ef13c01035d03f63f91877378f90707457a3bebcc",
+   "lisans": "CC-BY-4.0"
+  },
+  "veri_v2_birlesik/metin/trwikivoyage.txt": {
+   "sha256": "af4955715b2fdc58cef26d4c665ea98f6bb23ef5a91a208bde293f8793dd16de",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/enwiki.txt": {
+   "sha256": "da8189b3acac91f7bbc9070e3d38e392abc68f4fdd08ca2c1d6f8bdbae26fbb0",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/enwikisource.txt": {
+   "sha256": "bbcc49e09d025856d2c3f96671e8fa4a056a81a9fae5e845618681ed8c787ad3",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/enwiktionary.txt": {
+   "sha256": "33233b92ff2cfe6b8571ab8015eb110304b03a8fa5ea8984586d2c54956aff6c",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/enwikibooks.txt": {
+   "sha256": "b61bfd41a09df78001506f7f2efc37aa68517e1a23cb9531662b81c53b413b47",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/enwikiquote.txt": {
+   "sha256": "9ee42dbf5b2153d38197eaf219dbfb31e051ca86a4a9f2329965c0b84c0bc71a",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/enwikinews.txt": {
+   "sha256": "8a37742a2df030bd620fad033873a3f5e699d30a1b2003a485b2c4db5bde5e83",
+   "lisans": "CC-BY-2.5"
+  },
+  "veri_v2_birlesik/metin/enwikivoyage.txt": {
+   "sha256": "f54d7837403236c6206bb478687519913595427f49a6c86fcdca6226ac859d99",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/python-docs-tr.txt": {
+   "sha256": "79ec47dc7715bd2d80c5d7c0dab11bc3f8a6be42c47538177629ffc421daffcb",
+   "lisans": "PSF-2.0"
+  },
+  "veri_v2_birlesik/metin/cpython.txt": {
+   "sha256": "7efb03c29f05e3d770329bfe42430a6561126817fef2763d8edda56d471126ca",
+   "lisans": "PSF-2.0"
+  },
+  "veri_v2_birlesik/metin/postgres.txt": {
+   "sha256": "cc0f5faaddde4fd54eb2efc26f277fc066ee034376a33e3fd4444e1e50c8f3bc",
+   "lisans": "PostgreSQL"
+  },
+  "veri_v2_birlesik/metin/rust-book.txt": {
+   "sha256": "80982ca1f6d62fa13478928a0bdf8558efc6fc96b45f0c0e16d4be50cfbfb844",
+   "lisans": "MIT OR Apache-2.0"
+  },
+  "veri_v2_birlesik/metin/golang-website.txt": {
+   "sha256": "628355647e5c572e0ebdcbc067fd8a0c2c7254d6d36afda3cc082f4afc25b535",
+   "lisans": "CC-BY-4.0 AND BSD-3-Clause"
+  },
+  "veri_v2_birlesik/metin/mdn-content.txt": {
+   "sha256": "ea252d7c706dbcc4fc538569bd4c4e341edabe5f5fef4bb81f738f68d873b17d",
+   "lisans": "CC-BY-SA-2.5"
+  },
+  "veri_v2_birlesik/metin/php-doc-en.txt": {
+   "sha256": "0992876cd82a6f2e8755f67c07e82260d59a4dd9d7274e2673d86305b8f74280",
+   "lisans": "CC-BY-3.0"
+  },
+  "veri_v2_birlesik/metin/osbooks-statistics.txt": {
+   "sha256": "829f27dc84965bb1d9600e9beeed2915663665e169fe480e9ce2438fe119f264",
+   "lisans": "CC-BY-4.0"
+  },
+  "veri_v2_birlesik/metin/osbooks-introduccion-estadistica-bundle.txt": {
+   "sha256": "7a71e0474d347db9509a429203a8188557020b026a2084a72a42cd3f29b4a4cf",
+   "lisans": "CC-BY-4.0"
+  },
+  "veri_v2_birlesik/metin/osbooks-precalculo.txt": {
+   "sha256": "19cf38bcf8ded42dab51e49572b0241d4f602a3956e00d782b636c4e53637006",
+   "lisans": "CC-BY-4.0"
+  },
+  "veri_v2_birlesik/metin/osbooks-fisica-universitaria-bundle.txt": {
+   "sha256": "d1ddf438582f83864b02f12a58745fa8c0858b7d545c418fb5bda624ff1c0f6a",
+   "lisans": "CC-BY-4.0"
+  },
+  "veri_v2_birlesik/metin/osbooks-fizyka-bundle.txt": {
+   "sha256": "a21628a6079284e70f08e3c2a61ff6c1a1ee87cd5bbabddda795db5cae2c5288",
+   "lisans": "CC-BY-4.0"
+  },
+  "veri_v2_birlesik/metin/libretexts-bio.txt": {
+   "sha256": "d4038e6f0f0dde1f4cb34f477e1426c1e571a726679034c3c1da2fd91953b87d",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/libretexts-biz.txt": {
+   "sha256": "3757620a7fec13aa2e078434af93000c1020ebb32e4c19213b44f00fbf9377e6",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/libretexts-chem.txt": {
+   "sha256": "0a2887fa4e0d3f520dbcf2417ed95038a96dd97efb14bc5c2655a458a4a4bc43",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/libretexts-eng.txt": {
+   "sha256": "039b44e9d196f0680006a380078f11219cedfd34ad31fc5abd5887c8693ab9d9",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/libretexts-espanol.txt": {
+   "sha256": "a75739180fe2586618a0b7493bd523666498de7c116f0197a0443a7c6ee7eb91",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/libretexts-geo.txt": {
+   "sha256": "d3a4b76e83a276060b9200db6e9441c43f8deebb62896c582926b86b9cd00795",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/libretexts-human.txt": {
+   "sha256": "f68a5bfb860bf4d2ffe2e63a8545ae44f92452352e1e5585730d58874c55f493",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/libretexts-k12.txt": {
+   "sha256": "4df83917693a31bce3383722b6d6bef90880717282faff4146696bbf5a3b970f",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/libretexts-math.txt": {
+   "sha256": "eddc7a7088e21be5cad88396f821d94973f7e3911aa14b45227b1154eec98155",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/libretexts-med.txt": {
+   "sha256": "3e35ff95c74108e30286ea538a7bb45a2a5659cbfb26f583f6a75a065a8271d3",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/libretexts-phys.txt": {
+   "sha256": "269e1b4dd3ae9562f128e792e46a687e8c42a5436c12833eb28d55dd0254c72c",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/libretexts-socialsci.txt": {
+   "sha256": "17559f42a4ebc61a10bcdd2b55d6ded0a2881a7260abd51f8ede40297b9b0518",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/libretexts-stats.txt": {
+   "sha256": "2333bca11bf5534d0607c7ab0c95db66ff9c58c7561b7ebb3e1fbf1078d9b04f",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/libretexts-workforce.txt": {
+   "sha256": "34480a9ce574187696df7aff2887b93d8fb2cc535d5f09da451b02dff4798f08",
+   "lisans": "CC-BY-SA-4.0"
+  },
+  "veri_v2_birlesik/metin/parlamint-tr.txt": {
+   "sha256": "4805b3276430cf33f3bc1d6bb14b68cb8d14a7456a7f03406155337d72a5855b",
+   "lisans": "CC-BY-4.0"
+  },
+  "veri_v2/v3_havuz/tekil_v3/son/mevzuat.jsonl": {
+   "sha256": "8eb43a49b8cb3898fce2d8ab43a11cae2b47f1a53473d3eebae189bd23d9b92b",
+   "lisans": "md31"
+  },
+  "veri_v2/v3_havuz/tekil_v3/son/rg.jsonl": {
+   "sha256": "35376c94592f04c697d4c54dc0206204c0b920a3865a328d77abb06dcf708a80",
+   "lisans": "md31"
+  },
+  "veri_v2/v3_havuz/tekil_v3/son/standardebooks.jsonl": {
+   "sha256": "f5fc5aa93d313ec8e1234ad7efc62719932e5666c28807a109d30562b6cbb974",
+   "lisans": "CC0-1.0"
+  },
+  "veri_v2/v3_havuz/tekil_v3/son/gutenberg.jsonl": {
+   "sha256": "cf6c7636f5b1bb5ce9f179b0804966772363365b9e190cdcc3493886d3fbcecd",
+   "lisans": "public-domain"
+  },
+  "veri_v2/v3_havuz/tekil_v3/son/opus.jsonl": {
+   "sha256": "6c6e115f1e3f33f2e61fa5a47be4cabc53003257fae04db06e2504a6d7d1b7ba",
+   "lisans": "belge başına (koken / ayrım listesi)"
+  },
+  "veri_v2/v3_havuz/tekil_v3/son/metamath.jsonl": {
+   "sha256": "fe7d2ee49380960368fd6a6f456a1f3f2f7aa7e81b5fc9e0efd2956a1a9ad2bf",
+   "lisans": "CC0-1.0"
+  },
+  "veri_v2/v3_havuz/tekil_v3/son/mathlib4.jsonl": {
+   "sha256": "3f0a1ec51c9aaf723bed36e17fb016c47f6ba7b57d0593cf81deb30524247000",
+   "lisans": "Apache-2.0"
+  },
+  "veri_v2/v3_havuz/tekil_v3/son/afp.jsonl": {
+   "sha256": "d876442ef33febf85ad113c72b907759a7f4d98e7100312eaba9e9b6e363e3de",
+   "lisans": "belge başına (koken / ayrım listesi)"
+  },
+  "veri_v2/v3_havuz/tekil_v3/son/common-voice.jsonl": {
+   "sha256": "5ce2d530ed64d90eaaa397903e6da138ffc83f64bca645e15ff6af8565ab8c81",
+   "lisans": "CC0-1.0"
+  },
+  "veri_v2/v3_havuz/tekil_v3/son/laravel-docs.jsonl": {
+   "sha256": "b96ffdaf7ec1f21475270924cae83ad9c329e1f1fc42355a311d3b4a970e6604",
+   "lisans": "MIT"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0000.jsonl.gz": {
+   "sha256": "ae97fbdbd4f363b63c8cad5bdf4efb3bc7d9d62920ce7fec10873e40a553c90a",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0001.jsonl.gz": {
+   "sha256": "6a02a4c67baf609b7d3039e8dfb8bd5eb6449b0393fc41084b081a48307c23a9",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0002.jsonl.gz": {
+   "sha256": "9e2e4d18ba1d2cd3c22f2ab0078708b6b6d4497ae77242d8f058dd9d21d00177",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0003.jsonl.gz": {
+   "sha256": "23c467f7705db172a95dbfae6cbd65310dcef365d5e555aa4ca1665861240692",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0004.jsonl.gz": {
+   "sha256": "962b91e1bd3641f586bb25c87141720ca43c1a073285da43029d1c3ac816be48",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0005.jsonl.gz": {
+   "sha256": "3ab0b175615cd2136985198b5de1f5070d4fa2d298a956e85527fff08a026434",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0006.jsonl.gz": {
+   "sha256": "fcac16e6e780b960fe0daa7416b2f8e023976451d213fecf65af3c24153c4f17",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0007.jsonl.gz": {
+   "sha256": "b8d2536e8098d1467eb3b37b1e808ce4dce6b90ad99680e106d9e62bccfeee8b",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0008.jsonl.gz": {
+   "sha256": "96bf00ef0ef06639d0fa5f77c0c3c9b2ebe928da131701ec98c43f652eaa9469",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0009.jsonl.gz": {
+   "sha256": "84ebc841e6666078783509c4f60da3fc0ff106347e4d2d085941f66248ea79f9",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0010.jsonl.gz": {
+   "sha256": "0145780dfceacf9080d03bc280d1050d05dda01d07249941b87a15aec6def63a",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0011.jsonl.gz": {
+   "sha256": "ff398aa36e6d5be46091bbe80e290aab2b5c61cebf8f9753196d7167cd2a5814",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0012.jsonl.gz": {
+   "sha256": "469e28b2c50c711f55faaff654289efb049be83551aeb496a6c4ed5bea504603",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0013.jsonl.gz": {
+   "sha256": "e064d68180d9db489d82f59f2dd5c9041c8bf8dbc53c896aa4fbe7ead255adf8",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0014.jsonl.gz": {
+   "sha256": "cb4857c48ba0e3a36dd039fd85006aa40175a32c7e8e95e5a5c1cdc5c9199e63",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0015.jsonl.gz": {
+   "sha256": "859a7a76a27271c0deef60ee6b09142a906ab1ec14d7858c2a524dbdd3d86221",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0016.jsonl.gz": {
+   "sha256": "9a82851c886bb598a0db056136ffd2a95ea0c9942cf1834815ef7286b3d1b3ab",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0017.jsonl.gz": {
+   "sha256": "5a42720910485edcf70a6ee346b0d6b84f6ba609fdfc26c1180459adcf87d233",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0018.jsonl.gz": {
+   "sha256": "454cae3f25e8d493d617e5776f17853ef39cd799bd24fb6f25ae060bc42b4fa8",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0019.jsonl.gz": {
+   "sha256": "02703f1e1e4d14e54582d309523a13f1b1f0666df68fea190dd3179d57acba8a",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0020.jsonl.gz": {
+   "sha256": "aabcdb547dda56cacb69f6b7aa423e04b2c888badba4fd3a912697a545efd48a",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0021.jsonl.gz": {
+   "sha256": "cf267a931bd16f21fce8ac3230faea4986bae65c586842223371b00343df0762",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0022.jsonl.gz": {
+   "sha256": "357f747d3a1d9c9e316a7f753d77cf0f389ff04e7d8dffd5f602996585f30928",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0023.jsonl.gz": {
+   "sha256": "f1dc8f62aa14ed93a1946d0810b7e52a671471eed86bab3edefa481018220346",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0024.jsonl.gz": {
+   "sha256": "9f977cb034b899f1a8d441f55b682f3a79db9ed6ac0a27166bb04413aed3c383",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0025.jsonl.gz": {
+   "sha256": "1a27d185a2484d6d8985d8b89e64ec5c0db72f49efd23543cd73c13f451beb71",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0026.jsonl.gz": {
+   "sha256": "4ab1eae867052fd0f6100b0ba0e3605921c9646bbe9ddeb290d7f77010c873cc",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0027.jsonl.gz": {
+   "sha256": "ae615396e6e298e33b10ffca414889791ab67dda7a235bc72792642c4e187240",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0028.jsonl.gz": {
+   "sha256": "fcbb1632ce1869f9a907e276ac91998d0e290ee38d4cbe39d250388fb0914dab",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0029.jsonl.gz": {
+   "sha256": "5cb095994ae5b4d88ceb5901a78505616cb3dba532043100ddec85982fe574b7",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0030.jsonl.gz": {
+   "sha256": "421289c122b62888a63d403ffb69a359eec5e5944921d6e99d10ed86e54001fe",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0031.jsonl.gz": {
+   "sha256": "430e67053ae83546ea953d2b245d2342fc58dd112734d4c286563aee718c03ac",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0032.jsonl.gz": {
+   "sha256": "82808a6ead2edb581427e533a86abc0164812587a839d5cdf3a8d6ee8280987c",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0033.jsonl.gz": {
+   "sha256": "095f4d85b31533c544de487a99c4ce9f6494d2e6d1c58b22c4559957defbcba4",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0034.jsonl.gz": {
+   "sha256": "6e62da8ca082024185711b537900652044dcf40cb8ef24f227d50a07c5cb4c5c",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0035.jsonl.gz": {
+   "sha256": "dd0e2d01b9f4ad3c41e5fa1a1241e0dc0e349933ee478ca60120da720e10190e",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0036.jsonl.gz": {
+   "sha256": "b1619f5a936470b7959c62ca6cee666621213be323bca03f3cd9918ae3e0cf62",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0037.jsonl.gz": {
+   "sha256": "ac720263478bb598518b567438870b586bfe79877d14c418218a7236bc3e29af",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0038.jsonl.gz": {
+   "sha256": "e8e6bb18f769b67e863acdcb6c232ffc8a134a4a682a8b1fb4096452719b69d2",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/parca-0039.jsonl.gz": {
+   "sha256": "f43193fb4219453721f2563688b44cb127b98e292c82de5befc0267f81a5f242",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "veri_v2/v3_havuz/debian/tekil_son/koken.tsv": {
+   "sha256": "f51bef626ae2705d39fce7b9fce99dd908609e1d38e6e2f71f98fc5cbd3bcbe0",
+   "lisans": "dosya başına DEP-5; yalnız izinli ve ayrımda ana"
+  },
+  "paket/crates.ana.jsonl.zst": {
+   "sha256": "72f22c925ae8b8253da2396dc802357f692a14f102f61e7e2579b85ab8e6451d",
+   "lisans": "dosya başına (koken); yalnız ana küme"
+  },
+  "paket/crates.ana.koken.tsv": {
+   "sha256": "78848f36459a9af38b29a37e9d170197fb3702b24aaa90d83320844f111b069e",
+   "lisans": "dosya başına (koken); yalnız ana küme"
+  },
+  "paket/crates_kurtarma.ana.jsonl.zst": {
+   "sha256": "8f34de694652afdf77bb93d4e6c5f57bdc8f23a613fd0b646bbd1b0668e730e8",
+   "lisans": "dosya başına (koken); yalnız ana küme"
+  },
+  "paket/crates_kurtarma.ana.koken.tsv": {
+   "sha256": "1059dfe6d1ea4f02835163fccc9336f95fd15c48534d14e1d6b9ff8edcb1ce8b",
+   "lisans": "dosya başına (koken); yalnız ana küme"
+  },
+  "paket/pypi.ana.jsonl.zst": {
+   "sha256": "0287705732ef31fc0c6269b9a79a647501499867e47901ea6c05aad2caa67a79",
+   "lisans": "dosya başına (koken); yalnız ana küme"
+  },
+  "paket/pypi.ana.koken.tsv": {
+   "sha256": "39f3e7143deb6e1c12ebf430b0619b08dc28c02c6ae6d19132a31fd9ea068f5b",
+   "lisans": "dosya başına (koken); yalnız ana küme"
+  },
+  "paket/tsgit.ana.jsonl.zst": {
+   "sha256": "d4c77dcf29e9303452bcb1359b1c779436967b786096c852b60132abe23f04b4",
+   "lisans": "dosya başına (koken); yalnız ana küme"
+  },
+  "paket/tsgit.ana.koken.tsv": {
+   "sha256": "07ac16d1831c893cb65fd23c22711c3d87a2762f2b22ffeca04822f4537201c5",
+   "lisans": "dosya başına (koken); yalnız ana küme"
+  },
+  "paket/php.ana.jsonl.zst": {
+   "sha256": "1921d82062d820e136eb0eab58191f96f15480fef91cdc596d4467917eaa4986",
+   "lisans": "dosya başına (koken); yalnız ana küme"
+  },
+  "paket/php.ana.koken.tsv": {
+   "sha256": "dda273681636cf19479c7ef7b8c8c7db2f2bdf1f0b4fafd4888b10d191647ddd",
+   "lisans": "dosya başına (koken); yalnız ana küme"
+  },
+  "ek/debian_ek.jsonl.gz": {
+   "sha256": "b399b4ac92a9f24d31f1afd733a2717ebf9c4a76b6ec21a5652a133a452dbb1c",
+   "lisans": "dosya başına; ayrımda ana"
+  },
+  "ek/debian_ek.koken.tsv": {
+   "sha256": "2434ce214dc2fec96b773079d84b7a3c709e8d08a293101ae9f1f88a8d83daed",
+   "lisans": "dosya başına; ayrımda ana"
+  },
+  "ayrim/v3-debian.tsv.zst": {
+   "sha256": "10210a80ce4bf446df68fdb9ed3afc91b009e754adc5f451d4a68aa526b7f7e6",
+   "lisans": "liste"
+  },
+  "ayrim/v3-debian_ek.tsv.zst": {
+   "sha256": "8fa3cbc8a3eb524eeb7b8df980bad54c81fcda4a7762881c73d7efd9d9fbfa82",
+   "lisans": "liste"
+  },
+  "lgpl_listesi": {
+   "sha256": "1aaf547f90f8e3e8c0815db4d36b023bea7e5f4542251ce6e3cdee1164da1cc9",
+   "lisans": "liste"
+  }
+ },
+ "oran": {
+  "debian": 0.2923,
+  "en": 0.0799,
+  "crates": 0.5444
+ },
+ "val_oran": {
+  "rust": 0.00147,
+  "python": 0.00349,
+  "typescript": 0.00438,
+  "php": 0.0076
+ },
+ "tekrar": {
+  "debian": 1,
+  "debian_ek": 1,
+  "v4": 1,
+  "kod": 2,
+  "tr": 1,
+  "en": 1
+ },
+ "sayac": {
+  "val_mi_dislanan_debian": 9662,
+  "tekrar_debian": 560,
+  "ek_kod_suz": 753,
+  "ek_copyleft": 1086,
+  "tekrar_v4": 13003,
+  "val_mi_dislanan_tr": 20856,
+  "tekrar_tr": 113,
+  "val_mi_dislanan_en": 13507,
+  "tekrar_en": 23,
+  "tekrar_kod": 3,
+  "val_mi_dislanan_kod": 194,
+  "afp_lgpl": 253
+ },
+ "betikler": {
+  "kod_v2.py": "bafc56b218869c88b58960e977939d152af9f36d080979a4f8985c25d934528a",
+  "kod_veri.py": "e670090e76b5844543bf316b80801812c6a0b58a8f45746aa59d91021022843b",
+  "v3_hazirla.py": "c4eff3256eb6034628b5854ad3373d3d180ba34b795683a5afa19c8b04836aba"
+ },
+ "iki_gecis_sha_ayni": true
+}

@@ -1,0 +1,29 @@
+
+This GDB supports auto-downloading debuginfo from the following URLs:
+  <https://debuginfod.ubuntu.com>
+Enable debuginfod for this session? (y or [n]) [answered N; input not from terminal]
+Debuginfod has been disabled.
+To make this setting permanent, add 'set debuginfod enabled off' to .gdbinit.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+[New Thread 0x7fffe39ff6c0 (LWP 4009066)]
+[New Thread 0x7fffe31fe6c0 (LWP 4009067)]
+[New Thread 0x7fffe29fd6c0 (LWP 4009068)]
+[New Thread 0x7fffe21fc6c0 (LWP 4009069)]
+[New Thread 0x7fffe19fb6c0 (LWP 4009070)]
+[New Thread 0x7fffe11fa6c0 (LWP 4009071)]
+[New Thread 0x7fffe09f96c0 (LWP 4009072)]
+[New Thread 0x7fffc3be46c0 (LWP 4009097)]
+[New Thread 0x7fffc33e36c0 (LWP 4009098)]
+[New Thread 0x7fffc2be26c0 (LWP 4009099)]
+[New Thread 0x7fff6bdff6c0 (LWP 4009100)]
+[New Thread 0x7fff6b5fe6c0 (LWP 4009101)]
+[New Thread 0x7fff6adfd6c0 (LWP 4009102)]
+
+Thread 1 "python" received signal SIGILL, Illegal instruction.
+0x00007fffd4bc4c6a in mkl_vml_kernel_sSqrt_Z0HAynn () from /home/m3rcury/odak/.venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so
+=> 0x7fffd4bc4c6a <mkl_vml_kernel_sSqrt_Z0HAynn+154>:	vmovups 0x76243cc(%rip),%zmm5        # 0x7fffdc1e9040 <vssqrt_data_avx512>
+   0x7fffd4bc4c74 <mkl_vml_kernel_sSqrt_Z0HAynn+164>:	vmovups 0x7624402(%rip),%zmm6        # 0x7fffdc1e9080 <vssqrt_data_avx512+64>
+   0x7fffd4bc4c7e <mkl_vml_kernel_sSqrt_Z0HAynn+174>:	vmovups 0x7624438(%rip),%zmm7        # 0x7fffdc1e90c0 <vssqrt_data_avx512+128>
+mkl_vml_kernel_sSqrt_Z0HAynn + 154 in section .text of /home/m3rcury/odak/.venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so
+$1 = 4

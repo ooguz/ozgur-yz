@@ -1,0 +1,63 @@
+{
+ "agirlik_sha256": "779c4c16891a319cd436c45731729a42d39b0e3d08e6898f41cac6020e9c28d1",
+ "madde": 500,
+ "tohum": 20261110,
+ "maddeler_sha256": "d2300aeec34f9bd47646a3bbc8b1bca022972bea1f1973bc6519e62ab87d4ec1",
+ "gorevler": {
+  "soldan_saga": {
+   "tam_eslesme": 0.04,
+   "benzerlik": 0.4262,
+   "ornek": [
+    {
+     "hedef": "    batch_count: *batch_count_range",
+     "uretilen": "    - syrk_strided_batched"
+    },
+    {
+     "hedef": "<histogram name=\"Net.DNS.DnsConfig.Resolv.Compatible\" enum=\"BooleanValid\"",
+     "uretilen": "<histogram name=\"Net.DNS.DNS.DNS.DNS.DNS.DNS.DNS.DNS."
+    },
+    {
+     "hedef": "    return CallBuiltin(Builtin::kCreateDataProperty, context, receiver, key,",
+     "uretilen": "    return CallBuiltin(fun, context, context, context, context, context, context);"
+    },
+    {
+     "hedef": "import java.sql.PreparedStatement;",
+     "uretilen": "import java.util.List;"
+    },
+    {
+     "hedef": "    private void constructTestCasesSection( LocalizedProperties bundle, Sink sink )",
+     "uretilen": "    /**"
+    }
+   ]
+  },
+  "fim": {
+   "tam_eslesme": 0.0,
+   "benzerlik": 0.1332,
+   "ornek": [
+    {
+     "hedef": "    batch_count: *batch_count_range",
+     "uretilen": ""
+    },
+    {
+     "hedef": "<histogram name=\"Net.DNS.DnsConfig.Resolv.Compatible\" enum=\"BooleanValid\"",
+     "uretilen": ".conf."
+    },
+    {
+     "hedef": "    return CallBuiltin(Builtin::kCreateDataProperty, context, receiver, key,",
+     "uretilen": "> object,"
+    },
+    {
+     "hedef": "import java.sql.PreparedStatement;",
+     "uretilen": ".util.Test;"
+    },
+    {
+     "hedef": "    private void constructTestCasesSection( LocalizedProperties bundle, Sink sink )",
+     "uretilen": "inkCell( sink, Integer.toString( suite.getNumberOfTests() ) );"
+    }
+   ]
+  }
+ },
+ "son_kod": 2.3391331161838025,
+ "son_tr": 3.953137728269212,
+ "son_en": 4.217067354358733
+}

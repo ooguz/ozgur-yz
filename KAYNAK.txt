@@ -4,7 +4,7 @@ Biçim: açık yol ← özel yol, sha256
 .github/ISSUE_TEMPLATE/config.yml ← yayin_taslak/.github/ISSUE_TEMPLATE/config.yml, 020ddbbbe940b8acda4d9afafa7616644a436c62f0c04c33832ac08791978109
 .github/ISSUE_TEMPLATE/hak_sahibi.yml ← yayin_taslak/.github/ISSUE_TEMPLATE/hak_sahibi.yml, a1e12c7b7355829c4b35ec00df26a58363b60c02d3b75a4d7b495eb24c22722b
 .gitignore ← .gitignore, 6d06651304d4e4783b304ec24aaa0a75e90a885fd343bfcffec88d9f69b8d8e8
-.gitleaksignore ← yayin_taslak/.gitleaksignore, c3b44b6990d1973144b5a8bc92a456539cb46de7e649cb979ec14caa88084813 (KAYNAK.txt satır numaraları güncellendi)
+.gitleaksignore ← yayin_taslak/.gitleaksignore, c13955de8a6e8f375071b5e08e7f006d6cca6f0888f8b28bd492fe6d3bc8c334 (KAYNAK.txt satır numaraları güncellendi)
 CITATION.cff ← yayin_taslak/CITATION.cff, 061e61f92501e5c3d5455082c0751e9cee04a3213aeffad35c9ea2fc5fd4c593
 LICENSE ← LICENSE, 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
 LICENSE-AGIRLIKLAR ← LICENSE-AGIRLIKLAR, 28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5
@@ -290,24 +290,25 @@ kod_sft/veri/veri_tldr.py ← kod_sft/veri/veri_tldr.py, b479afe1cb724d742398be1
 requirements-macos-arm64.lock ← requirements-macos-arm64.lock, 6cd89c58245e5b808b61ba51cd43c67657a936eb0ab7c28cd7662d8242b450f7
 requirements.lock ← requirements.lock, 65023e3313f4f8532c97427e48076cea99ffb2b26a3f1b289f302f57a554ef06
 requirements.txt ← requirements.txt, 781aa63001ed990231504a7e65f0eab2b451de453390d3359739874447764bfa
-site/dogrula.html ← yayin_taslak/site/dogrula.html, 8afbbdfd55b77d6e110492b28823ebbf59182b0a12847400ee24fe92d569d124
-site/en/dogrula.html ← yayin_taslak/site/en/dogrula.html, 60297fc24445f733934f1dad84f8174ceb0ec5fa1d06382b21bee460425644c0
-site/en/index.html ← yayin_taslak/site/en/index.html, a67a5c43f3a479f30d4dbe778807ebb784e843854e6301c5e8a68ec81da1a157
-site/en/modeller.html ← yayin_taslak/site/en/modeller.html, ac4330609df46c883e7f9fddba0f36c9f3791b0421c469a7df3b577d1cce0116
-site/en/tanim.html ← yayin_taslak/site/en/tanim.html, 2832e080131e7e90429c032671b21e6223e2f76b47da838f4925a8952a9f272a
-site/en/veri.html ← yayin_taslak/site/en/veri.html, 1b1363a8a4f8fdb57aed7e1b8ef4df9aad9fda0393a63bd9c382750a9a8e883d
-site/hak-sahipleri/index.html ← yayin_taslak/site/hak-sahipleri/index.html, 7c8564c9e1a8feea100bb6735f0fc9273fa347b997f10c169cb06c35335042c7
+site/dogrula.html ← yayin_taslak/site/dogrula.html, f60d81b1d2d0ed31671aba836f0daa91819f4768b121959eb5ff523db9cc7aa2
+site/en/dogrula.html ← yayin_taslak/site/en/dogrula.html, 3a1b8d18b1164b0fbda8519bf4850571d63400fe2005041cf9a4faa89eeeb726
+site/en/index.html ← yayin_taslak/site/en/index.html, eb3523208bb01d321b7026821cc8341935d2c83ec6b75309bd04bca343bdd001
+site/en/modeller.html ← yayin_taslak/site/en/modeller.html, 5e9ec3126b1d1de96d9ca786d3ab245b5dc7a22977b7211a4b762e62002abfbf
+site/en/tanim.html ← yayin_taslak/site/en/tanim.html, 5440dbb7e31b02527ddcb8561370bbf36b1a05dbf782f925d710aa6ffd76355c
+site/en/veri.html ← yayin_taslak/site/en/veri.html, e40134b86e29daf0bb2c4c83a3a5a470e0d6c39d46497af3f9fe6b06c80eeb06
+site/hak-sahipleri/index.html ← yayin_taslak/site/hak-sahipleri/index.html, 214438b00caf02c61c7b1de9e5ab351e926d60e031d2ddccebaa27e697b63c7f
 site/hak-sahipleri/vendor/KAYNAK.txt ← yayin_taslak/site/hak-sahipleri/vendor/KAYNAK.txt, a50ca579925f9fea820cd06c2ca800a29c61e020af9d5f9decf5b612cd3d62e4
 site/hak-sahipleri/vendor/LICENSE-sql.js-httpvfs ← yayin_taslak/site/hak-sahipleri/vendor/LICENSE-sql.js-httpvfs, cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
 site/hak-sahipleri/vendor/SHA256SUMS ← yayin_taslak/site/hak-sahipleri/vendor/SHA256SUMS, 8f6fbd59e32f83d9682909551d3b876f5725616ee7e564291c05499fcb3ebc1c
 site/hak-sahipleri/vendor/index.js ← yayin_taslak/site/hak-sahipleri/vendor/index.js, 02747547b5354312e6db8446c3258f672ec7916817b97292ef4deb6cd0c221e9
 site/hak-sahipleri/vendor/sql-wasm.wasm ← yayin_taslak/site/hak-sahipleri/vendor/sql-wasm.wasm, f71cee54ad1d4cccb781aad1fa79aa245a47fd3bd5172bb9f0d0897d47c7df15
 site/hak-sahipleri/vendor/sqlite.worker.js ← yayin_taslak/site/hak-sahipleri/vendor/sqlite.worker.js, e48eea05c22fb0a9eee181c249488ac498899d58ccde20c17d223218416ef49d
-site/index.html ← yayin_taslak/site/index.html, d4bfc12402671578b604e15e01944a20aa39c344f697b08232b5503d8ade71eb
-site/modeller.html ← yayin_taslak/site/modeller.html, e420b6ccf517a40dce98db3d903b86c333e99b78384ae2289a4dd76de10abf09
-site/stil.css ← yayin_taslak/site/stil.css, 44551bbe1d4a171da1f7225cbb0f0350c4d1aa1dceacef0aa9fbdef8ec89eda1
-site/tanim.html ← yayin_taslak/site/tanim.html, 475407e7d12892e84500535ac6c7e005b92b5c8a092d9b7b9a04b3222319f12c
-site/veri.html ← yayin_taslak/site/veri.html, c1a99984096770fe68ec3955eb2a9a13f1b435bf62cc2b9eff3f54196d49dc8c
+site/index.html ← yayin_taslak/site/index.html, a5ef442b8c7c18e5aac07da96e09b318e24e9f02488c2fcdc19a0ef1305d2136
+site/modeller.html ← yayin_taslak/site/modeller.html, d54f2f0501a1d2949236a43e57e0337fd86c82451a4471764196277a1b5e2871
+site/simge.svg ← yayin_taslak/site/simge.svg, 82a32e3efaf9bbc456dbf4daec3f065e2f628e645aa946734454b2f96b02bdb4
+site/stil.css ← yayin_taslak/site/stil.css, c3c2268f62c7748d6813f31556a5bd10b605ac349a703b34915c574bc407b9e3
+site/tanim.html ← yayin_taslak/site/tanim.html, 231d441db0aaccc54e93f5b6ada70e4d7af679809fecb1bfeff6aeb67a810736
+site/veri.html ← yayin_taslak/site/veri.html, ace2e04105ea614e479fc6cfed2b1411ac20869e8d681baf18bd49670c193dfb
 sohbet.py ← sohbet.py, ff97ae36b4e7d0c6c42df0261ca8299896a55d257b57b8002af22cc961813c1a
 sonuclar/coklu_tohum.json ← sonuclar/coklu_tohum.json, 523179ef76c76962717d957d8cca2f6f0752c7a02c3076e7d5620d22191dc586
 sonuclar/colab_a100_v2/DEFTER_BENIOKU.md ← sonuclar/colab_a100_v2/DEFTER_BENIOKU.md (depo adı ooguz/ozgur-yapay-zeka → ooguz/ozgur-yz), 14ff148430e19a4895ee652c4c84bd67f5a97c31f8f2e5114013a686b8dd76bd

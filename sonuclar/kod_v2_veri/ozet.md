@@ -29,7 +29,7 @@ Hat: `kod_ana/veri/hat_kod_v2.sh` → `kod_ana/veri/kod_v2.py` (dogrula, kodla, 
 | v4 pypi (tamamı) | 1.615.545.101 | %16,22 | ×1 |
 | v4 tsgit (tamamı) | 1.610.205.138 | %16,16 | ×1 |
 | v4 php (tamamı) | 758.841.476 | %7,62 | ×1 |
-| Debian izinli havuz (örnek) | 1.940.475.915 | %19,48 | ×1 |
+| Debian copyleft olmayan havuz (örnek) | 1.940.475.915 | %19,48 | ×1 |
 | Debian düzeltme eki (ana) | 40.601.018 | %0,41 | ×1 |
 | AFP (LGPL'siz) | 190.764.666 | %1,91 | ×2 |
 | mathlib4 | 66.229.290 | %0,66 | ×2 |
@@ -59,7 +59,7 @@ Hat: `kod_ana/veri/hat_kod_v2.sh` → `kod_ana/veri/kod_v2.py` (dogrula, kodla, 
 
 ## Dışlananlar ve kararlar
 - **Copyleft:**
-  - Ayrım listesinde (`v3-debian`) copyleft olan Debian satırı: 0 (izinli lisans süzgecinden geçenler arasında yok).
+  - Ayrım listesinde (`v3-debian`) copyleft olan Debian satırı: 0 (copyleft olmayan lisans süzgecinden geçenler arasında yok).
   - Debian ekinin birleşik lisanslı 1.086 dosyası dışarıda; ekin 753 dosyası kod-v1 kod süzgecine takıldı.
   - AFP'nin 253 LGPL-2.1 belgesi `afp_copyleft_egitimde.tsv` sha256'larıyla dışarıda.
   - v4'ten yalnız ana küme alındı.

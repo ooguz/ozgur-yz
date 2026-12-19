@@ -41,7 +41,7 @@ Kod bloğu ```` ```python ```` … ```` ``` ```` biçiminde.
 | `sunum_uret.py` | Açgözlü üretim (KV önbellekli); uzun ana hatları bölüm bölüm üretir |
 | `derle_denetle.py` | pdflatex ile derler; derlenme, frame sayısı, madde korunma oranı |
 | `beamer_oku.py`, `tara_beamer.py`, `cikar_parca.py`, `birlestir.py` | Debian havuzundaki gerçek Beamer dosyalarından test ana hatları |
-| `test_v1.jsonl` | 200 ayrılmış ana hat (100 Debian sunumu: MIT/BSD/Artistic/CC BY-SA; 100 Vikigezgin/Vikihaber) |
+| `test_v1.jsonl` | 200 ayrılmış ana hat (100 Debian sunumu: Expat (MIT)/BSD/Artistic/CC BY-SA; 100 Vikigezgin/Vikihaber) |
 | `test_v2.jsonl` | 300: test_v1 + 40 tablolu, 40 karma sütunlu, 20 başlıksız bölüm; `alt_kume` alanıyla |
 | `config_sunum_sft.json` | 2 devir, adım başına 32 örnek, LR 5e-5 → 5e-6 |
 | `defter_uret.py` → `sunum_sft_colab_v2.ipynb` | Colab defteri (L4/A100); v1 defteri a3a6218'de |

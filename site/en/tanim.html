@@ -19,7 +19,7 @@
 <p><em>Version 0.2 (29 November 2026):</em> the cross-platform criterion changed from ±2σ to a 95% prediction interval, and the primary metric is now declared. Notes were added that statistical agreement is not source verification, and on proprietary maths libraries. <em>Version 0.1:</em> 8 October 2026.</p>
 <p>An AI system is free if it gives its users the freedoms to run, study, change and share it, <strong>and everything that makes those freedoms meaningful</strong> (including the training data). This draft builds on the FSF's Free Software Definition. It uses the OSI's Open Source AI Definition (OSAID 1.0) only for comparison.</p>
 <h2>Purpose and scope</h2>
-<p>In free software, what makes the user free is the source code, not the binary. In AI, model weights resemble a binary: they can be run, but on their own they cannot be studied or fundamentally changed. Publishing weights under a permissive licence is therefore not enough to make a system free.</p>
+<p>In free software, what makes the user free is the source code, not the binary. In AI, model weights resemble a binary: they can be run, but on their own they cannot be studied or fundamentally changed. Publishing weights under a free licence is therefore not enough to make a system free.</p>
 <p>This definition applies to:</p>
 <ul>
 <li>Language models and other machine learning models (image, audio, multimodal)</li>
@@ -185,7 +185,7 @@
 <tbody>
 <tr>
 <td>Code</td>
-<td>GPLv3, AGPLv3, LGPL, Apache-2.0, MIT</td>
+<td>GPLv3, AGPLv3, LGPL, Apache-2.0, Expat (MIT)</td>
 <td>SSPL, BSL, "source available" licences</td>
 </tr>
 <tr>
@@ -202,7 +202,7 @@
 </table></div>
 <p><strong>Personal data:</strong> Whatever KVKK, the GDPR and other applicable law allow applies. If the law does not allow the data to be redistributed, that data is not used for training, because data that cannot be distributed makes the system non-free.</p>
 <p><strong>Synthetic data:</strong> Data produced by another model is accepted only if that model's output terms allow publishing it under one of the free licences above. Terms that forbid or restrict using outputs to train other models are not accepted.</p>
-<p><strong>Copyleft is recommended, not required.</strong> As in free software, both permissive and copyleft licences are free. But because fine-tuned derivatives of models are easily made proprietary, a project may prefer a copyleft licence for its own model.</p>
+<p><strong>Copyleft is recommended, not required.</strong> As in free software, both non-copyleft and copyleft licences are free. But because fine-tuned derivatives of models are easily made proprietary, a project may prefer a copyleft licence for its own model.</p>
 <p><strong>Toolchain:</strong> Training and inference must be possible over at least one fully free software path (for example on CPU or with AMD ROCm). Proprietary tools such as CUDA or Apple Metal may be used for acceleration, but cannot be the system's only path. This is the counterpart of the "system library" exception in the GPL. A CPU build linked against a proprietary maths library (for example Intel oneMKL) does not count as a fully free stack.</p>
 <p><strong>Remote services:</strong> If a model is offered only behind an API, the user has none of the freedoms. Following the logic of the AGPL, users of a free model offered as a service must be able to access its components.</p>
 <h2>Difference from the OSI Open Source AI Definition</h2>

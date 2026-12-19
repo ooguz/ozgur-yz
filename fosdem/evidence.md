@@ -45,8 +45,8 @@ Evidence: `sonuclar/makale_kosulari/sabit_dogrulama.json`; method in `arastirma/
 | | |
 |---|---|
 | Wikimedia dumps | 14 dated cirrussearch dumps (2025-12-29), per-file SHA-256, per-document provenance (`*.koken.tsv`) |
-| Debian (v3) | 7,880,669 files with DEP-5 per-file licences; 3,600,324 kept (MIT/Expat, BSD-2/3-Clause, Apache-2.0, ISC, CC0); 4,280,345 excluded across 1,149 licence expressions (GPL-2+ 821k, GPL-3+ 472k, MPL-2.0 401k, …) |
-| Turkish `.po` files in Debian | 1,185 found; 39 permissively licensed; 1,146 excluded |
+| Debian (v3) | 7,880,669 files with DEP-5 per-file licences; 3,600,324 kept (Expat (MIT), BSD-2/3-Clause, Apache-2.0, ISC, CC0); 4,280,345 excluded across 1,149 licence expressions (GPL-2+ 821k, GPL-3+ 472k, MPL-2.0 401k, …) |
+| Turkish `.po` files in Debian | 1,185 found; 39 under non-copyleft licences; 1,146 excluded |
 | Dedup | exact (SHA-256) and MinHash (128 perms, 32×4 LSH, 0.8) against all earlier data |
 | Evidence | `veri_seti/`, `sonuclar/v1_*_manifest.json`, `sonuclar/v3_veri/debian_ozet.json`, `sonuclar/v3_veri_tr6/` |
 

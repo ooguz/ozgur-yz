@@ -3,7 +3,7 @@
 Bu kalibrasyonun amacı, `degerlendirme/standart/standart.py`'nin (değiştirilmeden) yayımlanmış lm-evaluation-harness sayılarını
 üretip üretmediğini görmektir. GPT-2 124M yalnız ölçüm için kullanıldı, eğitimde kullanılmaz.
 
-- **Model:** `openai-community/gpt2`, Hugging Face commit `607a30d783dfa663caf39e06633721c8d4cfcd7e`, MIT lisansı (model kartı). Erişim jetonsuz ve kapısız.
+- **Model:** `openai-community/gpt2`, Hugging Face commit `607a30d783dfa663caf39e06633721c8d4cfcd7e`, Expat lisansı (MIT) (model kartı). Erişim jetonsuz ve kapısız.
 - **Manifest:** Dosyaların URL ve sha256'ları `gpt2_manifest.json`'da. Ağırlıklar depoya konmadı (`odak/gpt2_124m/`).
 - **Paket gerekmedi:**
   - `gpt2/donustur.py`: safetensors dosyasını elle okur ve `ckpt.pt` yazar.

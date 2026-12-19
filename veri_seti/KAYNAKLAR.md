@@ -7,7 +7,7 @@ Durum: **taslak liste** (10 Ekim 2026). Hiçbir kaynak henüz indirilmedi. Lisan
 1. **Belge düzeyinde köken:** her belge için kaynak URL'si, döküm tarihi, lisans ve sha256 manifest'e yazılır (v0'daki `kaynak.json` / `manifest.json` yaklaşımının genişletilmişi).
 2. **Lisans katmanları:** her belge bir katmana atanır; model sürümleri hangi katmanlarla eğitildiğini açıkça belirtir.
    - **A: kamu malı / CC0:** hiçbir koşul yok.
-   - **B: izin verici, atıf gerektiren:** CC BY, MIT, Apache-2.0, BSD, ISC. Atıf listesi (NOTICE) üretilmeli.
+   - **B: copyleft olmayan, atıf gerektiren:** CC BY, Expat (MIT), Apache-2.0, BSD, ISC. Atıf listesi (NOTICE) üretilmeli.
    - **C: aynı lisansla paylaşım (share-alike):** CC BY-SA, GFDL, ODbL. Ağırlıkların ve çıktıların bu koşulla ilişkisi hukuken net değil; ayrı işaretlenmeli.
    - **Dışarıda:** NC (ticari olmayan), ND (türev yasak), lisansı belirsiz ya da yalnızca "erişilebilir" içerik (ör. genel web taraması).
 3. **Tekrarlanabilir indirme:** yalnızca tarihli, sabit dökümler; her dökümün sha256'sı kayda geçer. Canlı API'lerden "o anki" veri çekilmez.
@@ -57,7 +57,7 @@ Durum: **taslak liste** (10 Ekim 2026). Hiçbir kaynak henüz indirilmedi. Lisan
 | Kaynak | Not |
 |---|---|
 | Debian kaynak paketleri | `debian/copyright` (DEP-5) dosyaları dosya bazında makinece okunabilir lisans veriyor. Lisans filtrelemenin en temiz yolu bu olabilir |
-| Software Heritage / The Stack v2 (izin verici alt küme) | Lisans tespiti otomatik ve hatalı olabilir; yalnızca SPDX ile doğrulanmış MIT, Apache-2.0, BSD-2/3, ISC, Unlicense, CC0 depolar. Opt-out listesine uyulmalı |
+| Software Heritage / The Stack v2 (copyleft olmayan alt küme) | Lisans tespiti otomatik ve hatalı olabilir; yalnızca SPDX ile doğrulanmış Expat (MIT), Apache-2.0, BSD-2/3, ISC, Unlicense, CC0 depolar. Opt-out listesine uyulmalı |
 | GPL/LGPL/MPL kodu | Copyleft koşulların eğitimle ilişkisi tartışmalı; ayrı katman olarak işaretlenmeli, varsayılan olarak dışarıda |
 
 Kod için ek kurallar: LICENSE/NOTICE dosyaları korunur, depo ve commit kimliği manifest'e yazılır, otomatik üretilmiş ve vendored dosyalar tekilleştirilir.

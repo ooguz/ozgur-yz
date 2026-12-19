@@ -40,12 +40,12 @@ Copyleft kümesinde rust 0,32 milyar, python 0,20 milyar, php 0,12 milyar, belge
 ## Debian düzeltme eki
 - 13.617 dosyanın kümesi ayrım listesinden (`v3-debian_ek`) satır numarasıyla alındı. sha256 uyuşmazlığı 0.
 - **Ana küme:** CC0-1.0 8.773, CC0 2.942, X11 493, CC0-1.0-Universal 177, "BSD-3-clause and CC0" 68, bzip2 20 dosya.
-- **Copyleft küme (1.086 dosya):** Bunlar lisansında bir izinli parça olduğu için alınmış, ama başka bir parçası copyleft olan dosyalar. Lisansları:
+- **Copyleft küme (1.086 dosya):** Bunlar lisansında copyleft olmayan bir parça olduğu için alınmış, ama başka bir parçası copyleft olan dosyalar. Lisansları:
   - "LGPL-2+ and LGPL-2.1+ and FSFULLR and CC0-1.0": 769
   - "LGPL-2+ and LGPL-2.1+ and CC0-1.0": 221
   - "X11 and GPL-2+": 95
   - "GPL-2.0+ AND bzip2-1.0.6": 1
-  - Ayrım kuralına göre AND'in en kısıtlayıcı parçası geçerli olduğundan bu dosyalar izin verici modelin eğitimine girmemeli.
+  - Ayrım kuralına göre AND'in en kısıtlayıcı parçası geçerli olduğundan bu dosyalar copyleft olmayan modelin eğitimine girmemeli.
 - Debian ekinde bayt/token 2,02. Bu dosyalar büyük ölçüde appdata XML ve benzeri olduğu için çok düşük.
 
 ## kod-v1 karışımında copyleft Debian denetimi

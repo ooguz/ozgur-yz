@@ -13,7 +13,7 @@
 | v4 pypi (tamamı) | 1.615.545.101 | %16,22 | ×1 |
 | v4 tsgit (tamamı) | 1.610.205.138 | %16,16 | ×1 |
 | v4 php (tamamı) | 758.841.476 | %7,62 | ×1 |
-| Debian izinli havuz (örnek) | 1.940.475.915 | %19,48 | ×1 |
+| Debian copyleft olmayan havuz (örnek) | 1.940.475.915 | %19,48 | ×1 |
 | Debian düzeltme eki (ana) | 40.601.018 | %0,41 | ×1 |
 | AFP (LGPL'siz) | 190.764.666 | %1,91 | ×2 |
 | mathlib4 | 66.229.290 | %0,66 | ×2 |

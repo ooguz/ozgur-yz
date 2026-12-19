@@ -13,7 +13,7 @@ Bir yapay zeka sistemi, kullanıcılarına onu çalıştırma, inceleme, değiş
 
 ## Amaç ve kapsam
 
-Özgür yazılımda kullanıcıyı özgür kılan şey ikili dosya değil, kaynak koddur. Yapay zekada model ağırlıkları ikili dosyaya benzer: çalıştırılabilir, ama tek başına incelenemez ve kökten değiştirilemez. Bu yüzden ağırlıkları serbest bir lisansla yayınlamak, sistemi özgür yapmaya yetmez.
+Özgür yazılımda kullanıcıyı özgür kılan şey ikili dosya değil, kaynak koddur. Yapay zekada model ağırlıkları ikili dosyaya benzer: çalıştırılabilir, ama tek başına incelenemez ve kökten değiştirilemez. Bu yüzden ağırlıkları özgür bir lisansla yayınlamak, sistemi özgür yapmaya yetmez.
 
 Bu tanım şunlara uygulanır:
 
@@ -96,7 +96,7 @@ Her bileşen, türüne uygun ve dört özgürlüğü tanıyan bir lisansla yayı
 
 | Bileşen | Kabul edilen örnekler | Kabul edilmeyen örnekler |
 |---|---|---|
-| Kod | GPLv3, AGPLv3, LGPL, Apache-2.0, MIT | SSPL, BSL, "source available" lisanslar |
+| Kod | GPLv3, AGPLv3, LGPL, Apache-2.0, Expat (MIT) | SSPL, BSL, "source available" lisanslar |
 | Veri | CC0, CC BY, CC BY-SA, ODbL, kamu malı | CC BY-NC, CC BY-ND, kullanım şartnamesiyle sınırlı veri |
 | Ağırlıklar | GPLv3, Apache-2.0, CC BY-SA, CC0 | OpenRAIL, Llama lisansı, Gemma şartları |
 
@@ -104,7 +104,7 @@ Her bileşen, türüne uygun ve dört özgürlüğü tanıyan bir lisansla yayı
 
 **Sentetik veri:** Başka bir modelin ürettiği veri, ancak o modelin çıktı koşulları bu veriyi yukarıdaki özgür lisanslardan biriyle yayınlamaya izin veriyorsa kabul edilir. Çıktıların başka modelleri eğitmekte kullanılmasını yasaklayan ya da kısıtlayan koşullar kabul edilmez.
 
-**Copyleft önerilir, zorunlu değildir.** Özgür yazılımda olduğu gibi hem izin verici hem copyleft lisanslar özgürdür. Ancak modellerin ince ayarlı türevleri kolayca kapalı hale getirilebildiği için bir proje kendi modeli için copyleft bir lisansı tercih edebilir.
+**Copyleft önerilir, zorunlu değildir.** Özgür yazılımda olduğu gibi hem copyleft olmayan hem copyleft lisanslar özgürdür. Ancak modellerin ince ayarlı türevleri kolayca kapalı hale getirilebildiği için bir proje kendi modeli için copyleft bir lisansı tercih edebilir.
 
 **Araç zinciri:** Eğitim ve çıkarım, en az bir tamamen özgür yazılım yolu ile yapılabilmelidir (örneğin CPU üzerinde ya da AMD ROCm ile). CUDA veya Apple Metal gibi özel araçlar hızlandırma için kullanılabilir, ama sistemin tek yolu olamaz. Bu, GPL'deki "sistem kütüphanesi" istisnasının karşılığıdır. Özel mülk bir matematik kütüphanesine (örneğin Intel oneMKL) bağlı bir CPU derlemesi tamamen özgür bir yığın sayılmaz.
 

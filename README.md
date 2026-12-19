@@ -16,8 +16,8 @@
 | v0 | 10,8M, bayt düzeyi | Türkçe Vikipedi | HP Z240 (x86_64 CPU) | Z240'ta bit-aynı; Apple M1 4/4 aralıkta; [Colab T4](sonuclar/colab_t4_v0/sonuclar_t4.md) bit-aynı + 6 tohum aralıkta | açık |
 | v1 | 24,1M, 16k BPE | 14 Wikimedia projesi, Türkçe ×4 | HP Z240 | M1'de veri hattı bayt bayt aynı, kayıp farkı +%0,07 | açık |
 | v2 | 98M (+24M vekil) | + belge depoları, LibreTexts, ParlaMint-TR, Türkçe ×5 | NVIDIA DGX Spark | Spark'ta bit-aynı; M1 80k ara nokta %0,07 içinde; 24M vekil Z240'ta ±2σ içinde; Colab A100'de %1 içinde (son_en ±2σ'nın hemen altında, tek tohum; [kanıt](sonuclar/colab_a100_v2/README.md)) | açık |
-| v3 | 218M, QK-norm | + kamu malı kitaplar, mevzuat, Debian (yalnız izin verici lisanslar), Türkçe ×6; 10 milyar token | NVIDIA DGX Spark | Spark'ta iki koşu bit-aynı (76.294 adımın tamamı, üç kesintiden sürdürülerek), sabit pencereler aynı | önizleme |
-| Kod modeli | 235M, FIM, llama.cpp `qwen3` | kod-v1: Debian (yalnız izin verici lisanslar) %51, İngilizce, Türkçe, AFP/mathlib4/Metamath; 5,0 milyar token | Colab A100 (yayımlanan), NVIDIA DGX Spark | Spark'ta bağımsız koşu: doğrulama kayıpları %0,08 içinde; Spark'ta sürdürme bit-aynı | önizleme |
+| v3 | 218M, QK-norm | + kamu malı kitaplar, mevzuat, Debian (yalnız copyleft olmayan lisanslar), Türkçe ×6; 10 milyar token | NVIDIA DGX Spark | Spark'ta iki koşu bit-aynı (76.294 adımın tamamı, üç kesintiden sürdürülerek), sabit pencereler aynı | önizleme |
+| Kod modeli | 235M, FIM, llama.cpp `qwen3` | kod-v1: Debian (yalnız copyleft olmayan lisanslar) %51, İngilizce, Türkçe, AFP/mathlib4/Metamath; 5,0 milyar token | Colab A100 (yayımlanan), NVIDIA DGX Spark | Spark'ta bağımsız koşu: doğrulama kayıpları %0,08 içinde; Spark'ta sürdürme bit-aynı | önizleme |
 | Kod modeli SFT | 235M, talimat ince ayarı | kod modeli (Spark) + insan yazımı SFT verisi: tldr-pages, Exercism, Debian docstring'leri | NVIDIA DGX Spark | iki tam SFT koşusu bit-aynı; HumanEval 3/164 (temel 1) | önizleme |
 
 Ağırlıklar ve kodlanmış veri GitHub sürümlerinin (Releases) eklerindedir; Hugging Face'te aynaları vardır <!-- bağlantı -->. Her dosyanın SHA-256 özeti sürüm notunda ve manifestlerde.

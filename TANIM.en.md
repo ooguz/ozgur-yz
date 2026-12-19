@@ -13,7 +13,7 @@ An AI system is free if it gives its users the freedoms to run, study, change an
 
 ## Purpose and scope
 
-In free software, what makes the user free is the source code, not the binary. In AI, model weights resemble a binary: they can be run, but on their own they cannot be studied or fundamentally changed. Publishing weights under a permissive licence is therefore not enough to make a system free.
+In free software, what makes the user free is the source code, not the binary. In AI, model weights resemble a binary: they can be run, but on their own they cannot be studied or fundamentally changed. Publishing weights under a free licence is therefore not enough to make a system free.
 
 This definition applies to:
 
@@ -96,7 +96,7 @@ Each component is published under a licence suited to its type that respects the
 
 | Component | Accepted examples | Rejected examples |
 |---|---|---|
-| Code | GPLv3, AGPLv3, LGPL, Apache-2.0, MIT | SSPL, BSL, "source available" licences |
+| Code | GPLv3, AGPLv3, LGPL, Apache-2.0, Expat (MIT) | SSPL, BSL, "source available" licences |
 | Data | CC0, CC BY, CC BY-SA, ODbL, public domain | CC BY-NC, CC BY-ND, data restricted by terms of use |
 | Weights | GPLv3, Apache-2.0, CC BY-SA, CC0 | OpenRAIL, Llama licence, Gemma terms |
 
@@ -104,7 +104,7 @@ Each component is published under a licence suited to its type that respects the
 
 **Synthetic data:** Data produced by another model is accepted only if that model's output terms allow publishing it under one of the free licences above. Terms that forbid or restrict using outputs to train other models are not accepted.
 
-**Copyleft is recommended, not required.** As in free software, both permissive and copyleft licences are free. But because fine-tuned derivatives of models are easily made proprietary, a project may prefer a copyleft licence for its own model.
+**Copyleft is recommended, not required.** As in free software, both non-copyleft and copyleft licences are free. But because fine-tuned derivatives of models are easily made proprietary, a project may prefer a copyleft licence for its own model.
 
 **Toolchain:** Training and inference must be possible over at least one fully free software path (for example on CPU or with AMD ROCm). Proprietary tools such as CUDA or Apple Metal may be used for acceleration, but cannot be the system's only path. This is the counterpart of the "system library" exception in the GPL. A CPU build linked against a proprietary maths library (for example Intel oneMKL) does not count as a fully free stack.
 

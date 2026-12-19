@@ -6,8 +6,8 @@ Girdiler (salt okunur, sha256'lar `girdi_dogrulama.json`): v2 birleşik metin (4
 
 | | Değer |
 |---|---|
-| Debian izinli dosya | 3.600.324 / 7.880.669 (28,9 GB); elenen 4.280.345, 1.149 lisans ifadesi |
-| Türkçe .po | 1.185; izinli 39, elenen 1.146; örnekte 7 |
+| Debian copyleft olmayan dosya | 3.600.324 / 7.880.669 (28,9 GB); elenen 4.280.345, 1.149 lisans ifadesi |
+| Türkçe .po | 1.185; copyleft olmayan 39, elenen 1.146; örnekte 7 |
 | Debian örneği | 653.623 belge, 5,24 GB; v2+v3'e karşı birebir atılan 461; tohum 20261109 |
 | Eğitim baytı (Türkçe ×5) | 71,54 GB |
 | train.bin | 20.942.697.855 token, `ea227782…` |

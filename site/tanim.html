@@ -19,7 +19,7 @@
 <p><em>Sürüm 0.2 (29 Kasım 2026):</em> platformlar arası ölçüt ±2σ yerine %95 kestirim aralığı oldu ve birincil ölçüt ilan ediliyor. İstatistiksel uyumun kaynak doğrulaması olmadığı ve özel mülk matematik kütüphanesi notu eklendi. <em>Sürüm 0.1:</em> 8 Ekim 2026.</p>
 <p>Bir yapay zeka sistemi, kullanıcılarına onu çalıştırma, inceleme, değiştirme ve paylaşma özgürlüklerini <strong>ve bu özgürlükleri anlamlı kılan her şeyi</strong> (eğitim verisi dahil) veriyorsa özgürdür. Bu taslak, FSF'nin özgür yazılım tanımını temel alır. OSI'nin Açık Kaynak Yapay Zeka Tanımı'nı (OSAID 1.0) yalnız karşılaştırma için kullanır.</p>
 <h2>Amaç ve kapsam</h2>
-<p>Özgür yazılımda kullanıcıyı özgür kılan şey ikili dosya değil, kaynak koddur. Yapay zekada model ağırlıkları ikili dosyaya benzer: çalıştırılabilir, ama tek başına incelenemez ve kökten değiştirilemez. Bu yüzden ağırlıkları serbest bir lisansla yayınlamak, sistemi özgür yapmaya yetmez.</p>
+<p>Özgür yazılımda kullanıcıyı özgür kılan şey ikili dosya değil, kaynak koddur. Yapay zekada model ağırlıkları ikili dosyaya benzer: çalıştırılabilir, ama tek başına incelenemez ve kökten değiştirilemez. Bu yüzden ağırlıkları özgür bir lisansla yayınlamak, sistemi özgür yapmaya yetmez.</p>
 <p>Bu tanım şunlara uygulanır:</p>
 <ul>
 <li>Dil modelleri ve diğer makine öğrenmesi modelleri (görüntü, ses, çok kipli)</li>
@@ -185,7 +185,7 @@
 <tbody>
 <tr>
 <td>Kod</td>
-<td>GPLv3, AGPLv3, LGPL, Apache-2.0, MIT</td>
+<td>GPLv3, AGPLv3, LGPL, Apache-2.0, Expat (MIT)</td>
 <td>SSPL, BSL, "source available" lisanslar</td>
 </tr>
 <tr>
@@ -202,7 +202,7 @@
 </table></div>
 <p><strong>Kişisel veri:</strong> KVKK, GDPR ve uygulanacak diğer mevzuat neye izin veriyorsa o geçerlidir. Mevzuat verinin yeniden dağıtılmasına izin vermiyorsa o veri eğitimde kullanılmaz, çünkü dağıtılamayan veri sistemi özgür olmaktan çıkarır.</p>
 <p><strong>Sentetik veri:</strong> Başka bir modelin ürettiği veri, ancak o modelin çıktı koşulları bu veriyi yukarıdaki özgür lisanslardan biriyle yayınlamaya izin veriyorsa kabul edilir. Çıktıların başka modelleri eğitmekte kullanılmasını yasaklayan ya da kısıtlayan koşullar kabul edilmez.</p>
-<p><strong>Copyleft önerilir, zorunlu değildir.</strong> Özgür yazılımda olduğu gibi hem izin verici hem copyleft lisanslar özgürdür. Ancak modellerin ince ayarlı türevleri kolayca kapalı hale getirilebildiği için bir proje kendi modeli için copyleft bir lisansı tercih edebilir.</p>
+<p><strong>Copyleft önerilir, zorunlu değildir.</strong> Özgür yazılımda olduğu gibi hem copyleft olmayan hem copyleft lisanslar özgürdür. Ancak modellerin ince ayarlı türevleri kolayca kapalı hale getirilebildiği için bir proje kendi modeli için copyleft bir lisansı tercih edebilir.</p>
 <p><strong>Araç zinciri:</strong> Eğitim ve çıkarım, en az bir tamamen özgür yazılım yolu ile yapılabilmelidir (örneğin CPU üzerinde ya da AMD ROCm ile). CUDA veya Apple Metal gibi özel araçlar hızlandırma için kullanılabilir, ama sistemin tek yolu olamaz. Bu, GPL'deki "sistem kütüphanesi" istisnasının karşılığıdır. Özel mülk bir matematik kütüphanesine (örneğin Intel oneMKL) bağlı bir CPU derlemesi tamamen özgür bir yığın sayılmaz.</p>
 <p><strong>Uzaktan servis:</strong> Model yalnız bir API arkasından sunuluyorsa kullanıcı hiçbir özgürlüğe sahip değildir. AGPL'nin mantığıyla, servis olarak sunulan özgür bir modelin kullanıcıları bileşenlere erişebilmelidir.</p>
 <h2>OSI Açık Kaynak Yapay Zeka Tanımı ile farkı</h2>

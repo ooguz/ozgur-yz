@@ -4,10 +4,10 @@ Ayrım: `~/odak/veri_v2/ayrim/` (BENIOKU.md, SHA256SUMS sha256'sı `etki.json` i
 
 | | Etkilenen belge | Bayt | Tahmini token | Eğitim payı | Lisans |
 |---|---|---|---|---|---|
-| v3, Debian | 0 / 653.623 | 0 | 0 | 0 | yalnız izinli (BSD-3, Apache-2.0, Expat, MIT, BSD-2, ISC, CC0) |
+| v3, Debian | 0 / 653.623 | 0 | 0 | 0 | yalnız copyleft olmayan (BSD-3, Apache-2.0, Expat, MIT, BSD-2, ISC, CC0) |
 | v3, AFP | 253 / 10.231 | 9.808.423 | ≈4,1 M | ≈%0,019 | LGPL-2.1 (253) |
 | v3, mathlib4 / Metamath | 0 | 0 | 0 | 0 | Apache-2.0 / CC0-1.0 |
-| kod-v1, Debian | 0 / 1.339.609 (val: 0 / 13.420) | 0 | 0 | 0 | yalnız izinli |
+| kod-v1, Debian | 0 / 1.339.609 (val: 0 / 13.420) | 0 | 0 | 0 | yalnız copyleft olmayan |
 | kod-v1, AFP (x2) | 253 / 10.231 | 9.808.423 (x2) | ≈7,0 M | ≈%0,13 | LGPL-2.1 (253) |
 | kod-v1, mathlib4 / Metamath | 0 | 0 | 0 | 0 | Apache-2.0 / CC0-1.0 |
 

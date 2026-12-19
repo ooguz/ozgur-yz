@@ -1,10 +1,11 @@
-Kaynak: ozgur-yapay-zeka (özel) commit d3dc8686377963d6b6964e424ea748061ddec926
+Kaynak: ozgur-yapay-zeka (özel) commit 640f84d54c410e97e9c326f6c9fc8c64c9ce3388
 Biçim: açık yol ← özel yol, sha256
 
+.github/FUNDING.yml ← yayin_taslak/.github/FUNDING.yml, 001974963a8341adbb3519318665e5aca2b13ddc3551a4dd8f557ae3525c7745
 .github/ISSUE_TEMPLATE/config.yml ← yayin_taslak/.github/ISSUE_TEMPLATE/config.yml, 020ddbbbe940b8acda4d9afafa7616644a436c62f0c04c33832ac08791978109
 .github/ISSUE_TEMPLATE/hak_sahibi.yml ← yayin_taslak/.github/ISSUE_TEMPLATE/hak_sahibi.yml, a1e12c7b7355829c4b35ec00df26a58363b60c02d3b75a4d7b495eb24c22722b
 .gitignore ← .gitignore, 6d06651304d4e4783b304ec24aaa0a75e90a885fd343bfcffec88d9f69b8d8e8
-.gitleaksignore ← yayin_taslak/.gitleaksignore, c13955de8a6e8f375071b5e08e7f006d6cca6f0888f8b28bd492fe6d3bc8c334 (KAYNAK.txt satır numaraları güncellendi)
+.gitleaksignore ← yayin_taslak/.gitleaksignore, ebaeb9b84084d947bd4e3f92dbcb8aebec24aac55ba563adb7105bb08c103cf7 (KAYNAK.txt satır numaraları güncellendi)
 CITATION.cff ← yayin_taslak/CITATION.cff, 061e61f92501e5c3d5455082c0751e9cee04a3213aeffad35c9ea2fc5fd4c593
 LICENSE ← LICENSE, 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
 LICENSE-AGIRLIKLAR ← LICENSE-AGIRLIKLAR, 28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5
@@ -14,12 +15,12 @@ LICENSES/CC-BY-4.0.txt ← (üretildi), d557539df68e771cc1eedcc91d13f70fca930e50
 LICENSES/CC-BY-SA-4.0.txt ← (üretildi), 28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5
 LICENSES/GPL-3.0-or-later.txt ← (üretildi), 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
 LICENSES/MIT.txt ← (üretildi), b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5
-MODEL_KARTI.md ← yayin_taslak/MODEL_KARTI.md, 51f5b9391c1f4a3ebc9e5aa0cbb4ff9cf2377a4143537969b22a6eda85fa612c
-README.en.md ← yayin_taslak/README.en.md, 25ed8fba1d66428bc6880d70dc142bf986fc1dca779a6544dcbaca0cf6c8395b
-README.md ← yayin_taslak/README.md, 71cb0021ffea66cbb4344f39ddf53daeae9708cfc50fb1f7132db8825cd49be8
+MODEL_KARTI.md ← yayin_taslak/MODEL_KARTI.md, 9b973ae7bade6f0305baa587ed888a6a0531fa43528f93a9d6b562c3f19345b3
+README.en.md ← yayin_taslak/README.en.md, 68df0c7d4d6fabd1edc6b2dc6b53cf40cc8e8bf526d501fe14aed35c14f3f43e
+README.md ← yayin_taslak/README.md, 3db57641b8f6f678774f362abb94276668f581e96c25288542f9edacd37c1ddd
 REUSE.toml ← (üretildi), 1431767bb235fec067bdb55cc9337f18bbc7104d243e24cd6b776444e56b3ce0
-TANIM.en.md ← yayin_taslak/TANIM.en.md, 8ba68cbe1bed6401062c049a4aec4e3fa9cb85d6b6833b4709f708c27f201d49
-TANIM.md ← yayin_taslak/TANIM.md, d2300fd5c5b94882d6408f8b59cab08cf1f0b4506d67597392154b0fd0c464ca
+TANIM.en.md ← yayin_taslak/TANIM.en.md, eb5aaf1567f73d065b3904358bf3e03d78263e99519d0693e395e46a600440e0
+TANIM.md ← yayin_taslak/TANIM.md, 36f1c8febe70be9c9e196b482875d84356483d332249caa003bd736dfac181ba
 araclar/README.md ← yayin_taslak/araclar/README.md, 5ef2e0ff4797f8ddd2dad724a52161faf0a9cdf01cb411f382808a35cb746103
 araclar/dene.sh ← yayin_taslak/araclar/dene.sh, 97e13a2d774a5379a48e090e626816abcce8fff5cfb0606e829ac773b2b19e4c
 araclar/gguf_aktar.py ← yayin_taslak/araclar/gguf_aktar.py (özel depodaki araclar/gguf_aktar.py + qk_norm denetimi (QK-norm'lu config'te açık hatayla durur)), 8a1bd396b8277757244345c78f75a73548eb8a01ce409cc946a13f604052e28c
@@ -60,7 +61,7 @@ config_v2_es_24m.json ← config_v2_es_24m.json, 9d23fefd61995ad815517f84d2ef0bd
 degerlendirme/README.md ← degerlendirme/README.md, 99f7bca8e7c9b46e85e647e72885ffec31770b03c6102a99b4b439ddc960e179
 degerlendirme/belebele.py ← degerlendirme/belebele.py, 7c7715728457383bae90929a0131b4e11980f5ad72902032b2ebb87f4de83b08
 degerlendirme/fim_test.py ← degerlendirme/fim_test.py, 6499badc8e27bb465bf68c3d8542d3489d4726d049992317d6ed9e5f8e477b66
-degerlendirme/kalibrasyon/RAPOR.md ← degerlendirme/kalibrasyon/RAPOR.md, f07817855f64eaf68c58549e86b9adf0a6ccdc74f692aacd0d10a42c442c58d9
+degerlendirme/kalibrasyon/RAPOR.md ← yayin_taslak/degerlendirme/kalibrasyon/RAPOR.md, b389c7e97c787c0f63e15ba555dbbd9bbd8253441706fbc96c9439de4e8a1446
 degerlendirme/kalibrasyon/gpt2/config_ctx1024.json ← degerlendirme/kalibrasyon/gpt2/config_ctx1024.json, 85ee0fc44ac3ed58ce84b38cb4029d25c0ec1e5c5b1d8b76fdfca5a4d9c66a28
 degerlendirme/kalibrasyon/gpt2/config_ctx256.json ← degerlendirme/kalibrasyon/gpt2/config_ctx256.json, 08615da725b754a9c45bcb420f918bf686d646066c9aa68bec3548faaec8ecf8
 degerlendirme/kalibrasyon/gpt2/donustur.py ← degerlendirme/kalibrasyon/gpt2/donustur.py, f90883b2da35709ab035edc0244d7e337ef8b29028885aa255a8d3a9a9bb983e
@@ -220,7 +221,7 @@ egitim/v3/sonuc_1234b/log_sha256.txt ← egitim/v3/sonuc_1234b/log_sha256.txt, f
 egitim/v3/sonuc_1234b/qk_izle.jsonl ← egitim/v3/sonuc_1234b/qk_izle.jsonl, e4423fe23d03cd21e46942a2702580e7e17f028a8e6079a855db0dae25093d86
 egitim/v3/sonuc_1234b/rapor.json ← egitim/v3/sonuc_1234b/rapor.json, b73231d177518c0b16ebdf4007872d19c186f33159b2ea53cb919a4a076a7325
 egitim/v3/sonuc_1234b/sabit_v3_218m_qkn_1234b.json ← egitim/v3/sonuc_1234b/sabit_v3_218m_qkn_1234b.json, 57153d853884059aa4efe949219c81806bcff97068f83b003d24c2462617a002
-fosdem/evidence.md ← fosdem/evidence.md, 44a1d9ef533e18c7c0c5627920c559127f7408a97d81d8677f8befa12c46f240
+fosdem/evidence.md ← yayin_taslak/fosdem/evidence.md, ca2a6ce88ddbd0850a56e71076de974ae1ae08d376859aac5a1c4e2d448be4dc
 fosdem/osaid.md ← fosdem/osaid.md, 28916dce846ad23932904191f744c12b2d93794efe2c6d2a91099a6d409c49eb
 kod_ana/egit/config_kod_235m.json ← kod_ana/egit/config_kod_235m.json, 06396bb930e21d3f770d139ceda42e965640cd936b9f987eda98644acdcf120c
 kod_ana/egit/config_kod_es.json ← kod_ana/egit/config_kod_es.json, 1543d66a987c4111072207516172aa0d65f46cea4aad7741de5c0653acdf988e
@@ -242,7 +243,7 @@ kod_pilot/gguf_llama.py ← kod_pilot/gguf_llama.py, e9fa8603a4c5edfa3a42ff717c0
 kod_pilot/kod_test.py ← kod_pilot/kod_test.py, 4b627db77761dd24726fbc9f050d2705e39c95c6da23e5fa32ea5f87dc56928a
 kod_pilot/veri_hazirla.py ← kod_pilot/veri_hazirla.py, 8744bb7e442f7a1228301300e5d7a95a8a5363f53152fd781051a168fa1c2a66
 kod_pilot/yukle.sh ← kod_pilot/yukle.sh, d42ec0e1e8010539f2fda7e1c96e9843176ea2ceb9eda9c1cae4d6460c354cf3
-kod_sft/BENIOKU.md ← kod_sft/BENIOKU.md, 6a027fc98d9d2ff60aab4547f3e14fee3bbf2fd1c6cae5e48fea14cb28ecf3e1
+kod_sft/BENIOKU.md ← yayin_taslak/kod_sft/BENIOKU.md, a353bc0b3d90aa07a7ff0fa1166a274ddb352634fdedaa85f1f0099afcaaab23
 kod_sft/KOD_SHA256SUMS ← yayin_taslak/kod_sft/KOD_SHA256SUMS (özel depodakiyle aynı, yalnız degerlendir.py satırı 061a67a8…; Spark koşusu a129b85b… ile doğrulandı), 311d615dd58525b368ca313bfe65e326e72ef84faa8620e343b837d5b5d3453e
 kod_sft/cikti/SHA256SUMS ← kod_sft/cikti/SHA256SUMS, 751348166adda1ae7b72e21de51bfc4f436e68f3aa2e74d5fac538d269f3e8f9
 kod_sft/cikti/deg/exercism_py.jsonl ← kod_sft/cikti/deg/exercism_py.jsonl, be76f29adc44206ff55ae7c4badebde91816a864811ce5e0d1956cf70c4443d6
@@ -293,8 +294,8 @@ requirements.txt ← requirements.txt, 781aa63001ed990231504a7e65f0eab2b451de453
 site/dogrula.html ← yayin_taslak/site/dogrula.html, f60d81b1d2d0ed31671aba836f0daa91819f4768b121959eb5ff523db9cc7aa2
 site/en/dogrula.html ← yayin_taslak/site/en/dogrula.html, 3a1b8d18b1164b0fbda8519bf4850571d63400fe2005041cf9a4faa89eeeb726
 site/en/index.html ← yayin_taslak/site/en/index.html, eb3523208bb01d321b7026821cc8341935d2c83ec6b75309bd04bca343bdd001
-site/en/modeller.html ← yayin_taslak/site/en/modeller.html, 5e9ec3126b1d1de96d9ca786d3ab245b5dc7a22977b7211a4b762e62002abfbf
-site/en/tanim.html ← yayin_taslak/site/en/tanim.html, 5440dbb7e31b02527ddcb8561370bbf36b1a05dbf782f925d710aa6ffd76355c
+site/en/modeller.html ← yayin_taslak/site/en/modeller.html, e916ba54aa0b346362a1687c19aa0d7c4c16b356acbce7f3e95cd7fbb020c690
+site/en/tanim.html ← yayin_taslak/site/en/tanim.html, 1e410a0546fb7ccaa390c539d42491f876a933a503e52771c7773330f13624d6
 site/en/veri.html ← yayin_taslak/site/en/veri.html, e40134b86e29daf0bb2c4c83a3a5a470e0d6c39d46497af3f9fe6b06c80eeb06
 site/hak-sahipleri/index.html ← yayin_taslak/site/hak-sahipleri/index.html, 214438b00caf02c61c7b1de9e5ab351e926d60e031d2ddccebaa27e697b63c7f
 site/hak-sahipleri/vendor/KAYNAK.txt ← yayin_taslak/site/hak-sahipleri/vendor/KAYNAK.txt, a50ca579925f9fea820cd06c2ca800a29c61e020af9d5f9decf5b612cd3d62e4
@@ -304,10 +305,10 @@ site/hak-sahipleri/vendor/index.js ← yayin_taslak/site/hak-sahipleri/vendor/in
 site/hak-sahipleri/vendor/sql-wasm.wasm ← yayin_taslak/site/hak-sahipleri/vendor/sql-wasm.wasm, f71cee54ad1d4cccb781aad1fa79aa245a47fd3bd5172bb9f0d0897d47c7df15
 site/hak-sahipleri/vendor/sqlite.worker.js ← yayin_taslak/site/hak-sahipleri/vendor/sqlite.worker.js, e48eea05c22fb0a9eee181c249488ac498899d58ccde20c17d223218416ef49d
 site/index.html ← yayin_taslak/site/index.html, a5ef442b8c7c18e5aac07da96e09b318e24e9f02488c2fcdc19a0ef1305d2136
-site/modeller.html ← yayin_taslak/site/modeller.html, d54f2f0501a1d2949236a43e57e0337fd86c82451a4471764196277a1b5e2871
+site/modeller.html ← yayin_taslak/site/modeller.html, 1c778434f79e179a042a8770dfec1b428f11ec94dd79370970e5c1ecf735b534
 site/simge.svg ← yayin_taslak/site/simge.svg, 82a32e3efaf9bbc456dbf4daec3f065e2f628e645aa946734454b2f96b02bdb4
 site/stil.css ← yayin_taslak/site/stil.css, c3c2268f62c7748d6813f31556a5bd10b605ac349a703b34915c574bc407b9e3
-site/tanim.html ← yayin_taslak/site/tanim.html, 231d441db0aaccc54e93f5b6ada70e4d7af679809fecb1bfeff6aeb67a810736
+site/tanim.html ← yayin_taslak/site/tanim.html, 3813a41bde0333f5e5f0d6a2013fe80cc32db750ebdf654581fd1afe38e4c5cc
 site/veri.html ← yayin_taslak/site/veri.html, ace2e04105ea614e479fc6cfed2b1411ac20869e8d681baf18bd49670c193dfb
 sohbet.py ← sohbet.py, ff97ae36b4e7d0c6c42df0261ca8299896a55d257b57b8002af22cc961813c1a
 sonuclar/coklu_tohum.json ← sonuclar/coklu_tohum.json, 523179ef76c76962717d957d8cca2f6f0752c7a02c3076e7d5620d22191dc586
@@ -348,7 +349,7 @@ sonuclar/colab_t4_v0/testler/t300_kesik/rapor.json ← yayin_taslak/sonuclar/col
 sonuclar/colab_t4_v0/testler/t300_kesintisiz/log.jsonl ← yayin_taslak/sonuclar/colab_t4_v0/testler/t300_kesintisiz/log.jsonl, 9f4cc574cd13261eb248cd27823e24399354eaa9509af91e14c814c0f8e8a94c
 sonuclar/colab_t4_v0/testler/t300_kesintisiz/rapor.json ← yayin_taslak/sonuclar/colab_t4_v0/testler/t300_kesintisiz/rapor.json, 0ba402e00f8b1616d79aaca67864a1744db678eeb07e08ad721e5b170fa617cc
 sonuclar/colab_t4_v0/veri/manifest.json ← yayin_taslak/sonuclar/colab_t4_v0/veri/manifest.json, 973fb09171e94b7c39dc7262cc37c6a56f612858ee6c06e529bf1030d5b98225
-sonuclar/copyleft_etki/README.md ← sonuclar/copyleft_etki/README.md, 29e6e89658f35c37a8cbb97d5ae7974ca996befa5950821c2b6d2779930add95
+sonuclar/copyleft_etki/README.md ← yayin_taslak/sonuclar/copyleft_etki/README.md, 4988ff7f8d2a33e8987275a3c2741cc77a0382f417da743ec382e93b26d0c3ee
 sonuclar/copyleft_etki/afp_copyleft_egitimde.tsv ← sonuclar/copyleft_etki/afp_copyleft_egitimde.tsv, 1aaf547f90f8e3e8c0815db4d36b023bea7e5f4542251ce6e3cdee1164da1cc9
 sonuclar/copyleft_etki/etki.json ← sonuclar/copyleft_etki/etki.json, bb0feda1880a7b080108178d8dd25c7f16ad9dbd56854dd00c52d75edb009169
 sonuclar/copyleft_etki/etki.py ← sonuclar/copyleft_etki/etki.py, c422dfd0c192f4f2d78c0a283996bdd6766ad6257d42b85009e4a89f8195bc88
@@ -370,9 +371,9 @@ sonuclar/kod_v2_veri/girdi_dogrulama.json ← sonuclar/kod_v2_veri/girdi_dogrula
 sonuclar/kod_v2_veri/girdi_dogrulama_ek.json ← sonuclar/kod_v2_veri/girdi_dogrulama_ek.json, 7e9eab9dc445f8baafc27b1d1d12780884b7dcba65353ea6d3906687becd071e
 sonuclar/kod_v2_veri/kodla_ozet.json ← sonuclar/kod_v2_veri/kodla_ozet.json, dda3fbd11e800f0605f6d3a4e637869de516926add572358799e1c8d56e788f7
 sonuclar/kod_v2_veri/manifest.json ← sonuclar/kod_v2_veri/manifest.json, f14d04e24e54e2f4534b6f95c5ba1308e3649c0b16c3f911fd26cddd4a4fb411
-sonuclar/kod_v2_veri/ozet.md ← sonuclar/kod_v2_veri/ozet.md, 96e69379869ca9145dd87859537da8c3cc262acc3b2be8e4eeaaba0412bac2d4
+sonuclar/kod_v2_veri/ozet.md ← yayin_taslak/sonuclar/kod_v2_veri/ozet.md, 51eca381e06efd3f77caad20fd83e96e1c33b317573c4de6d685781f55673216
 sonuclar/kod_v2_veri/sha_ozet.json ← sonuclar/kod_v2_veri/sha_ozet.json, 0a513ba366b4c60aa96cfcee1eded58c1b2dab23e76e66719d946e027ae3c0d3
-sonuclar/kod_v2_veri/tablo.md ← sonuclar/kod_v2_veri/tablo.md, 207c7b19331fe344fce0f7ecc9744cec2b0af06b8f7c040e5f2c25917f781cbf
+sonuclar/kod_v2_veri/tablo.md ← yayin_taslak/sonuclar/kod_v2_veri/tablo.md, 0a8400cb621d83e5686b5d150f24a2bc2962104ca77f3121fc1478476b6efc7b
 sonuclar/kod_v2_veri/yukleme_SHA256SUMS ← sonuclar/kod_v2_veri/yukleme_SHA256SUMS, fe853738674f6334554bf5e827c1cd9e6812a90b3155f1fa51e1380af5e7d149
 sonuclar/kosu1/log.jsonl ← sonuclar/kosu1/log.jsonl, b6f8c45cc4a63828c25b8a3cbe5a2330a69af056f4a0d50112c6d17d93774ea0
 sonuclar/kosu1/rapor.json ← sonuclar/kosu1/rapor.json, 1c5de999fee843f8ea8d987c54a7bc5509a05f7832467c90832abb4bdf7c7b68
@@ -652,7 +653,7 @@ sonuclar/v3_test/tekrar_olc.py ← sonuclar/v3_test/tekrar_olc.py, e91bc360f49ec
 sonuclar/v3_test/uret_v3.sh ← sonuclar/v3_test/uret_v3.sh (depo kökü: $O/ozgur-yapay-zeka → git rev-parse), 96ed76650325fe635c15594a610d19c930a312ff8cdef044b3c839e17c37bb60
 sonuclar/v3_test/uretim/v3_218m_1234_tur1.jsonl ← sonuclar/v3_test/uretim/v3_218m_1234_tur1.jsonl, 6ea7a49950ca93bc7f4c71f37b2c87b134f3204592b3804c17bf24eb25ced63d
 sonuclar/v3_test/yan_yana.md ← sonuclar/v3_test/yan_yana.md, 8e2153466dbfab1d3390aacd3cd5428883cf87f1672962e04c711ed9cace2256
-sonuclar/v3_veri/README.md ← sonuclar/v3_veri/README.md, 7d79b677dfde4a63d1f93fbf56841bd5c2f6d3cde70991bba0093229c4dd8d57
+sonuclar/v3_veri/README.md ← yayin_taslak/sonuclar/v3_veri/README.md, b2bc908be21e7cfe9e27f14ea65ab7e3ce5aba58b1b5e05443040a7bedfdd5f2
 sonuclar/v3_veri/SHA256SUMS ← sonuclar/v3_veri/SHA256SUMS, 20f58b0f3ed6ad175cdbcf4d517fb958554cbf4682ec7699839d9a7b9f3614ae
 sonuclar/v3_veri/debian_ozet.json ← sonuclar/v3_veri/debian_ozet.json, fcb5bdc43d5994336a20e6ae66b531b9c90985330a57799c2d346b3656aba8fb
 sonuclar/v3_veri/deneme1_bayt_0085/bpe.json ← sonuclar/v3_veri/deneme1_bayt_0085/bpe.json, 1e3fad61c1af3f24115ce241955cb39d5be153ef1e46d6ef0a954c39df6b2ee2
@@ -696,7 +697,7 @@ sonuclar/v3_veri_tr6/val_kod.bin.bilgi.json ← sonuclar/v3_veri_tr6/val_kod.bin
 sonuclar/v3_veri_tr6/val_paralel.bin.bilgi.json ← sonuclar/v3_veri_tr6/val_paralel.bin.bilgi.json, 29303d0a6c9c546cbd350a71e5e53a4aa75adcf0158c82251bd72cd6143b4c3f
 sonuclar/v3_veri_tr6/val_tr.bin.bilgi.json ← sonuclar/v3_veri_tr6/val_tr.bin.bilgi.json, b62f145e3f0a6e41da9730014a63bf38de541c6bac9b4f83b579fd819e732fbf
 sonuclar/v4_kod_sayim/ozet.json ← sonuclar/v4_kod_sayim/ozet.json, fee5d74b37bc77019b69b9561b9251fc7e5b52df3a8f1395e58dfad39e03c9c9
-sonuclar/v4_kod_sayim/ozet.md ← sonuclar/v4_kod_sayim/ozet.md, fe6fb161457bc296f3d27c76f3c3e6d6debd3fc4ecaae0074b83f7eaf4083052
+sonuclar/v4_kod_sayim/ozet.md ← yayin_taslak/sonuclar/v4_kod_sayim/ozet.md, ed34073914cd6c23fca1f5acc582ea057ac6e5ecc55511dafb43c28c7e963231
 sonuclar/v4_kod_sayim/sayim.py ← sonuclar/v4_kod_sayim/sayim.py, 6239fdd640bd7895268e0ab439d2b7be0584cd1f385bd9871ed22d6240670d53
 sonuclar/v4_kod_sayim/sayim.tsv ← sonuclar/v4_kod_sayim/sayim.tsv, e94cd7b1e9d3fa87c4598b3c397b990c2519f43e2e7671b6c60728159beb4e43
 sonuclar/veri_bpe_manifest.json ← sonuclar/veri_bpe_manifest.json, 25cd5b0531386f8c901debd2d8e4d71b1a825df3cd5a49079c0a409e4b76f79d
@@ -736,7 +737,7 @@ spark/v1_akis/akisli_hat.py ← spark/v1_akis/akisli_hat.py, c7e3ced78e9f968cefa
 spark/v1_akis/beklenen_v1.json ← spark/v1_akis/beklenen_v1.json, eace8e08d11d5878902d07071fabc5c2ed085ed7168d37d79b697c448027f269
 spark/v1_akis/calistir.sh ← spark/v1_akis/calistir.sh, f477561cc3c9225e1794d4bae10194b22d77b28f883f1a982c242c66be45a4e9
 spark/v1_akis/depo_kur.sh ← spark/v1_akis/depo_kur.sh, 1b9c6dad3000866620d4e7923bab13e6d1e6fbb5dc3b527d668fdbd3583f9213
-sunum_modeli/BENIOKU.md ← sunum_modeli/BENIOKU.md, 8a5560a734fdc89b336b4da0377980fa1945dc06ffaa891747753fb5eecf0ba5
+sunum_modeli/BENIOKU.md ← yayin_taslak/sunum_modeli/BENIOKU.md, f9c912cfdbd42210a4636ad370dfee611355c8d45f8115e1dbd88f1a58da2a14
 sunum_modeli/YAYIN_NOTU.md ← yayin_taslak/sunum_modeli/YAYIN_NOTU.md, a1812f9781328471685abefa33a050798c2d925c8d1c5594eca1ed525b73b785
 sunum_modeli/anahat.py ← sunum_modeli/anahat.py, 81452cfc928c3c3444c4704546b6af5eb9932db6c1c665ad9bbe11e35f69cb34
 sunum_modeli/atif_uret.py ← yayin_taslak/sunum_modeli/atif_uret.py, d8fecfc7c443a05773f571bbf6f094c4c826ad81ee7b9eb93b008568fa9154d9
@@ -879,7 +880,7 @@ tokenizer/README.md ← tokenizer/README.md, 7e411498835d52f8a70e86bf6b0c916091e
 tokenizer/bpe.py ← tokenizer/bpe.py, 6e689356170e8ee797d052345e4cce045fc02f2687f4144b3c2cd8a36d86bde6
 uret.py ← uret.py, 9ea09c84b0fcd23d8ffbec740432d74fac184fc00f7b460c311c6b37609bf91f
 veri_hazirla.py ← veri_hazirla.py, c7345a958f6daef2010423347a80a3aa1533e6765609f8da83eb1933f4858546
-veri_seti/KAYNAKLAR.md ← veri_seti/KAYNAKLAR.md, 34a7374706b32ac3fd0a24fea0c5fc2b4b7325e8deecfdaa1bea87c788f3b7a1
+veri_seti/KAYNAKLAR.md ← yayin_taslak/veri_seti/KAYNAKLAR.md, bf513ea02796eb6a4c9580cfb8e39198f00bf09570a860ae5acfb0519f02ee2c
 veri_seti/ai_kaliplar.py ← veri_seti/ai_kaliplar.py, 9d983476e58ccb5f0a2717ca0b91c588aaa0b7f1b85960669436eda89b64b262
 veri_seti/cirrus_metin.py ← veri_seti/cirrus_metin.py, 1e82b03ab722e51caf9437a6e7ca075f80411c552e3fbc0aae3a97751fc5f91d
 veri_seti/fim_hazirla.py ← veri_seti/fim_hazirla.py, ec59800ed69c2b77fb2818b5e6f03c86806315e2ac09eaa1cb9e8015be6cae62

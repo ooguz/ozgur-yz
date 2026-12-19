@@ -21,8 +21,8 @@ başlayacağı dosya öneki verilmiş olur (HumanEval biçimi).
 | Kaynak | Lisans | Örnek | Not |
 |---|---|---|---|
 | tldr-pages `152f82ea` | CC BY 4.0 | 35.834 (Türkçe 2.204) | açıklama → komut; `{{[-o\|--output]}}` → `--output` |
-| Exercism 6 dil izi + problem-specifications | MIT | 675 eğitim, 145 ayrılmış | alıştırma metni → örnek çözüm; ayrılmış alıştırmalar tüm dillerde dışarıda |
-| Debian izinli Python (kod-v1 kaynağı) | MIT/BSD/Apache-2.0/ISC/CC0 | en çok 60.000 (Z240'ta üretilecek) | docstring → fonksiyon (yaz) ya da imza+docstring → gövde; paket başına ≤40 |
+| Exercism 6 dil izi + problem-specifications | Expat (MIT) | 675 eğitim, 145 ayrılmış | alıştırma metni → örnek çözüm; ayrılmış alıştırmalar tüm dillerde dışarıda |
+| Debian copyleft olmayan Python (kod-v1 kaynağı) | Expat (MIT)/BSD/Apache-2.0/ISC/CC0 | en çok 60.000 (Z240'ta üretilecek) | docstring → fonksiyon (yaz) ya da imza+docstring → gövde; paket başına ≤40 |
 | Ön eğitim tekrarı (kod-v1 train.bin) | kod-v1 ile aynı | kayıp token'larının %20'si | 1025 token'lık pencereler, yarısı FIM (SPM); FIM yeteneği unutulmasın |
 
 Elenenler: dil modeli üretimi setler (Magicoder, Evol-Instruct, Code Alpaca), makine çevirisi, GFDL (Rosetta Code),
@@ -42,8 +42,8 @@ Tahmini boyut ~30M token/devir; Spark'ta koşu başına ~2 saat (kod modeli koş
 
 ## Değerlendirme (`degerlendirme/`)
 
-- Çalıştırarak puanlama, açgözlü pass@1: HumanEval 164 (MIT), MBPP sanitized 427 (CC BY 4.0),
-  Exercism Python ayrılmış 22 (MIT, kendi testleri). Başvuru çözümleri üçünde de %100 geçiyor.
+- Çalıştırarak puanlama, açgözlü pass@1: HumanEval 164 (Expat (MIT)), MBPP sanitized 427 (CC BY 4.0),
+  Exercism Python ayrılmış 22 (Expat (MIT), kendi testleri). Başvuru çözümleri üçünde de %100 geçiyor.
 - Başvuru cevabı kaybı (aynı kümelerde), SFT doğrulama kaybı.
 - Karşılaştırma: temel model (yalnız dosya öneki), temel model SFT istemiyle, SFT modeli.
 - FIM gerilemesi: mevcut `kod_test_ana.py` (500 madde) SFT modelinin GGUF'u ile; soldan sağa ve FIM tam eşleşme
